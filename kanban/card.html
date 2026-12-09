@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Card detail · BB-214 · Blockboard</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+
+  <aside class="sidenav" aria-label="Blockboard navigation">
+    <a class="wordmark" href="index.html"><span class="mark" aria-hidden="true">B</span>Blockboard</a>
+
+    <div>
+      <p class="nav-label">Board views</p>
+      <a class="nav-board" href="index.html"><span class="glyph g-yellow" aria-hidden="true"></span>Board <span class="n">12</span></a>
+      <a class="nav-board" href="card.html" aria-current="page"><span class="glyph g-blue" aria-hidden="true"></span>Card detail</a>
+      <a class="nav-board" href="filters.html"><span class="glyph g-red" aria-hidden="true"></span>Filters</a>
+      <a class="nav-board" href="backlog.html"><span class="glyph g-green" aria-hidden="true"></span>Backlog <span class="n">5</span></a>
+    </div>
+
+    <div>
+      <p class="nav-label">On this card</p>
+      <a class="nav-board" href="#checklist"><span class="glyph" aria-hidden="true"></span>Checklist 6/9</a>
+      <a class="nav-board" href="#attachments"><span class="glyph" aria-hidden="true"></span>Attachments 3</a>
+      <a class="nav-board" href="#comments"><span class="glyph" aria-hidden="true"></span>Comments 7</a>
+    </div>
+
+    <div class="nav-foot">
+      <span class="avatar a1" aria-hidden="true">RD</span>
+      Rafa Duarte
+      <button type="button" aria-label="Account menu">&#8942;</button>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topstrip">
+      <button class="switcher" type="button">
+        Checkout rebuild
+        <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="#111" stroke-width="2"/></svg>
+      </button>
+
+      <nav class="views" aria-label="Board views">
+        <a class="view-tab" href="index.html">Board</a>
+        <a class="view-tab" href="filters.html">Filters</a>
+        <a class="view-tab" href="backlog.html">Backlog</a>
+      </nav>
+
+      <div class="strip-right">
+        <span class="sync"><span class="pip" aria-hidden="true"></span>Synced 12 s ago</span>
+        <div class="stack" aria-label="Board members">
+          <span class="avatar a2" title="Hana Sato">HS</span>
+          <span class="avatar a3" title="Nina Kowalski">NK</span>
+          <span class="avatar a4" title="Owen Pike">OP</span>
+          <span class="avatar a1" title="Rafa Duarte">RD</span>
+          <span class="avatar a5" title="Milo Grant">MG</span>
+        </div>
+        <a class="btn dark" href="index.html">Back to board</a>
+      </div>
+    </header>
+
+    <div class="page" style="padding-top:16px">
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Board</a><span class="sep" aria-hidden="true"></span>
+        <a href="filters.html">In progress</a><span class="sep" aria-hidden="true"></span>
+        <span>BB-214</span>
+      </nav>
+
+      <div class="alert" role="alert">
+        <span class="badge">WIP</span>
+        <div>
+          <strong>In progress is over its limit: 4 of 3 cards.</strong>
+          <p>Moving this card forward is blocked until the column drops back under its WIP limit. Drag one of the other three to Done or Review first.</p>
+        </div>
+      </div>
+
+      <div class="detail">
+
+        <div>
+          <div class="panel card-title-block">
+            <span class="tag" style="margin-bottom:8px;display:inline-flex">BB-214</span>
+            <span class="tag b">Payments</span>
+            <span class="tag y">High priority</span>
+            <h1 style="margin-top:10px">Guest checkout drops the saved card on step 2</h1>
+            <div class="desc">
+              <p>When a signed-in customer checks out as a guest, the card they used last time is listed on step 1 and then silently unselected on step 2. They re-enter the number and the flow completes, so it only shows up as a 14% drop at the payment step.</p>
+              <p>Reproduced on staging with the seed account <code>guest-flow-3</code> at 1440 and 390 wide. The token is still present in <code>sessionStorage</code> after the step change, so this looks like the step-2 render reading the wrong payment source list.</p>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px">
+              <button class="btn primary" type="button">Edit description</button>
+              <button class="btn" type="button">Copy link</button>
+              <button class="btn" type="button">Duplicate</button>
+              <button class="btn danger" type="button">Archive</button>
+            </div>
+          </div>
+
+          <section class="panel" id="checklist" aria-labelledby="checklist-h">
+            <h2 id="checklist-h">Checklist <span class="n">6/9</span></h2>
+            <div class="progress" role="img" aria-label="6 of 9 checklist items done">
+              <span style="width:66.6%"></span>
+            </div>
+            <p class="progress-meta"><span>6 done</span><span>3 remaining · 8 pts estimated</span></p>
+            <ul class="checklist">
+              <li class="done"><input type="checkbox" id="c1" checked><label for="c1">Write a failing test for the step-2 payment source list</label><span class="pts">2</span></li>
+              <li class="done"><input type="checkbox" id="c2" checked><label for="c2">Confirm the token survives the step change in staging</label><span class="pts">1</span></li>
+              <li class="done"><input type="checkbox" id="c3" checked><label for="c3">Trace the source list request in the HAR capture</label><span class="pts">2</span></li>
+              <li class="done"><input type="checkbox" id="c4" checked><label for="c4">Fix the guest flag fallback in <code>usePaymentSources</code></label><span class="pts">2</span></li>
+              <li class="done"><input type="checkbox" id="c5" checked><label for="c5">Re-run the seed account at 390 wide</label><span class="pts">1</span></li>
+              <li class="done"><input type="checkbox" id="c6" checked><label for="c6">Post the before and after capture on the card</label><span class="pts">1</span></li>
+              <li><input type="checkbox" id="c7"><label for="c7">Add a regression test for guest checkout with a saved card</label><span class="pts">2</span></li>
+              <li><input type="checkbox" id="c8"><label for="c8">Check the same path in the iOS webview build 241</label><span class="pts">1</span></li>
+              <li><input type="checkbox" id="c9"><label for="c9">Hand the capture to Nina so BB-219 can be re-pointed</label><span class="pts">1</span></li>
+            </ul>
+            <div style="display:flex;gap:8px;margin-top:12px">
+              <label class="sr-only" for="new-item">New checklist item</label>
+              <input class="input" id="new-item" name="new-item" type="text" placeholder="Add an item">
+              <button class="btn" type="button">Add item</button>
+            </div>
+          </section>
+
+          <section class="panel" id="attachments" aria-labelledby="att-h">
+            <h2 id="att-h">Attachments <span class="n">3</span></h2>
+            <table class="attach">
+              <caption class="sr-only">Files attached to BB-214</caption>
+              <thead>
+                <tr><th scope="col">File</th><th scope="col">Added by</th><th scope="col">Size</th><th scope="col">Preview</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>cart-step2-repro.mp4</td><td>Hana Sato</td><td class="mono">4.1 MB</td><td><button class="btn sm" type="button">Open</button></td></tr>
+                <tr><td>guest-checkout.har</td><td>Hana Sato</td><td class="mono">812 KB</td><td><button class="btn sm" type="button">Open</button></td></tr>
+                <tr><td>saved-card-flow-v3.png</td><td>Owen Pike</td><td class="mono">286 KB</td><td><button class="btn sm" type="button">Open</button></td></tr>
+              </tbody>
+            </table>
+            <div style="display:flex;gap:8px;margin-top:12px">
+              <button class="btn" type="button">Upload a file</button>
+              <button class="btn" type="button" disabled aria-describedby="upload-why">Attach from Figma</button>
+            </div>
+            <p class="field-hint" id="upload-why">Figma linking is off for this board.</p>
+          </section>
+
+          <section class="panel" id="comments" aria-labelledby="com-h">
+            <h2 id="com-h">Comments <span class="n">7</span></h2>
+
+            <div class="comment">
+              <span class="avatar a1" aria-hidden="true">RD</span>
+              <div>
+                <span class="who">Rafa Duarte</span><span class="at">2 Mar 10:14</span>
+                <p>14% abandon at payment is our worst number this quarter. Putting this on Hana, it is the guest flag in the source list, not the card vault.</p>
+              </div>
+            </div>
+
+            <div class="comment">
+              <span class="avatar a2" aria-hidden="true">HS</span>
+              <div>
+                <span class="who">Hana Sato</span><span class="at">3 Mar 16:02</span>
+                <p>Confirmed. The fallback reads <code>isGuest</code> before the source list loads, so the saved card is filtered out one render too early. Patch is on the branch, capture attached.</p>
+              </div>
+            </div>
+
+            <div class="comment">
+              <span class="avatar a3" aria-hidden="true">NK</span>
+              <div>
+                <span class="who">Nina Kowalski</span><span class="at">4 Mar 08:47</span>
+                <p>Once this lands I can re-point BB-219 at the same fixture, the tax rounding only shows up on the guest path today.</p>
+              </div>
+            </div>
+
+            <p class="field-hint">4 older comments are collapsed on this card.</p>
+
+            <form action="card.html" method="post" style="margin-top:14px">
+              <div class="field">
+                <label for="comment-body">Write a comment</label>
+                <textarea id="comment-body" name="comment" aria-invalid="true" aria-describedby="comment-error">ok</textarea>
+                <span class="field-error" id="comment-error" role="alert">Comments need at least 3 characters. You have 2.</span>
+                <span class="field-hint">Markdown is allowed. Teammates get pinged with @name.</span>
+              </div>
+              <div style="display:flex;gap:8px">
+                <button class="btn primary" type="submit">Post comment</button>
+                <button class="btn" type="button" disabled aria-describedby="comment-lock">Comment as guest</button>
+              </div>
+              <p class="field-hint" id="comment-lock">Guests cannot comment while the board is in sprint lockdown.</p>
+            </form>
+          </section>
+
+          <section class="panel" aria-labelledby="act-h">
+            <h2 id="act-h">Activity</h2>
+            <ul class="activity">
+              <li><time>4 Mar</time><span><b>Hana Sato</b> ticked &ldquo;Post the before and after capture on the card&rdquo;.</span></li>
+              <li><time>3 Mar</time><span><b>Hana Sato</b> moved this card from Backlog to In progress.</span></li>
+              <li><time>3 Mar</time><span><b>Rafa Duarte</b> added the label <b>Payments</b> and set priority to High.</span></li>
+              <li><time>2 Mar</time><span><b>Rafa Duarte</b> added the blocking flag <b>Blocks BB-219</b>.</span></li>
+              <li><time>1 Mar</time><span><b>Rafa Duarte</b> created this card with an estimate of 8 pts.</span></li>
+            </ul>
+          </section>
+        </div>
+
+        <aside aria-label="Card fields">
+          <div class="panel">
+            <h2>Fields</h2>
+
+            <div class="meta-row">
+              <label for="status">Status</label>
+              <select id="status" name="status">
+                <option>Backlog</option>
+                <option selected>In progress</option>
+                <option>Review</option>
+                <option>Done</option>
+              </select>
+            </div>
+
+            <div class="meta-row">
+              <label for="assignee">Assignee</label>
+              <select id="assignee" name="assignee">
+                <option>Rafa Duarte</option>
+                <option selected>Hana Sato</option>
+                <option>Nina Kowalski</option>
+                <option>Owen Pike</option>
+                <option>Milo Grant</option>
+              </select>
+            </div>
+
+            <div class="meta-row">
+              <label for="priority">Priority</label>
+              <select id="priority" name="priority">
+                <option>Low</option>
+                <option>Medium</option>
+                <option selected>High</option>
+                <option>Urgent</option>
+              </select>
+            </div>
+
+            <div class="meta-row">
+              <label for="estimate">Estimate</label>
+              <input id="estimate" name="estimate" type="number" min="1" max="13" value="8">
+            </div>
+
+            <div class="meta-row">
+              <label for="due">Due</label>
+              <input id="due" name="due" type="date" value="2025-03-11">
+            </div>
+
+            <div class="meta-row">
+              <span>Reporter</span>
+              <span class="val">Rafa Duarte</span>
+            </div>
+
+            <div class="meta-row">
+              <span>Sprint</span>
+              <span class="val">Sprint 24 · ends 14 Mar</span>
+            </div>
+
+            <div style="display:flex;gap:8px;margin-top:12px">
+              <button class="btn wide" type="button" disabled aria-describedby="move-why">Move to review</button>
+            </div>
+            <p class="field-hint" id="move-why">Blocked: In progress has 4 cards and a WIP limit of 3.</p>
+            <div style="display:flex;gap:8px;margin-top:10px">
+              <button class="btn wide" type="button">Save fields</button>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h2>Labels</h2>
+            <div class="labels" style="display:flex;flex-wrap:wrap;gap:6px">
+              <span class="label pay">Payments</span>
+              <span class="label front">Frontend</span>
+            </div>
+            <div class="labels" style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px">
+              <button class="label" type="button" style="cursor:pointer;background:#fff">+ Add label</button>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h2>Linked cards</h2>
+            <ul class="inbox-list">
+              <li><a class="t" href="card.html">BB-219 Tax line rounds down a cent</a><span class="pts">5</span></li>
+              <li><a class="t" href="card.html">BB-241 Cart badge disappears</a><span class="pts">3</span></li>
+            </ul>
+            <button class="btn wide" type="button" style="margin-top:10px">Link another card</button>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

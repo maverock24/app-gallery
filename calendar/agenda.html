@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agenda · September 2026 · Afterglow Schedule</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Afterglow</a>
+
+  <div class="month-switch">
+    <button class="step-btn" type="button" aria-label="Previous week">&#8249;</button>
+    <span class="label" aria-live="polite">September 2026</span>
+    <button class="step-btn" type="button" aria-label="Next week">&#8250;</button>
+    <button class="today-btn" type="button">Today</button>
+  </div>
+
+  <nav class="segmented" aria-label="Calendar views">
+    <a href="index.html">Month</a>
+    <a href="day.html">Day</a>
+    <a href="agenda.html" aria-current="page">Agenda</a>
+  </nav>
+
+  <div class="top-right">
+    <button class="btn btn-primary" type="button">Add event</button>
+    <button class="avatar-btn" type="button" aria-label="Signed in as Nika Aslanova, open account menu">
+      <span class="avatar" aria-hidden="true">NA</span>
+      Nika
+    </button>
+  </div>
+</header>
+
+<main class="agenda-wrap">
+
+  <div>
+    <div class="agenda-toolbar">
+      <h1>Agenda · 14 Sep – 4 Oct</h1>
+      <select aria-label="Filter by calendar" style="width:auto;padding:6px 9px;font-size:12px">
+        <option>All calendars</option>
+        <option selected>Gold · customer</option>
+        <option>Pink · design</option>
+        <option>Cyan · team</option>
+      </select>
+      <div class="density" role="group" aria-label="Row density">
+        <button type="button" data-density="comfortable" aria-pressed="true">Comfortable</button>
+        <button type="button" data-density="compact" aria-pressed="false">Compact</button>
+      </div>
+    </div>
+
+    <section class="panel week-block" aria-labelledby="week-this">
+      <header>
+        <h2 id="week-this">This week</h2>
+        <span class="tag pink">8 events</span>
+        <span class="range">14 – 20 Sep</span>
+      </header>
+      <ul class="rows">
+        <li class="row">
+          <span class="time">Mon 14 · 10:00</span>
+          <span class="bar"></span>
+          <span>
+            <h3><a href="event.html">Sprint 41 kickoff</a></h3>
+            <span class="meta">Studio A · 6 people · 1h</span>
+          </span>
+          <span class="dur">60m</span>
+        </li>
+        <li class="row">
+          <span class="time">Wed 16 · 09:30</span>
+          <span class="bar pink"></span>
+          <span>
+            <h3><a href="event.html">Design crit: player chrome</a></h3>
+            <span class="meta">Studio A · Nika, Tomás, Ines · 1h</span>
+          </span>
+          <span class="dur">60m</span>
+        </li>
+        <li class="row">
+          <span class="time">Wed 16 · 11:00</span>
+          <span class="bar"></span>
+          <span>
+            <h3><a href="event.html">Focus block · no bookings</a></h3>
+            <span class="meta">Nika only · headphones on · 1h 30m</span>
+          </span>
+          <span class="dur">90m</span>
+        </li>
+        <li class="row">
+          <span class="time">Wed 16 · 13:00</span>
+          <span class="bar"></span>
+          <span>
+            <h3><a href="event.html">Growth standup</a></h3>
+            <span class="meta">Meet · 6 people · 30m</span>
+          </span>
+          <span class="dur">30m</span>
+        </li>
+        <li class="row">
+          <span class="time">Wed 16 · 15:30</span>
+          <span class="bar gold"></span>
+          <span>
+            <h3><a href="event.html">Customer call · Halberd</a></h3>
+            <span class="meta">Room 3 · Kofi, Dev, Ines, 2 Halberd guests · 45m</span>
+          </span>
+          <span class="dur">45m</span>
+        </li>
+        <li class="row">
+          <span class="time">Wed 16 · 15:45</span>
+          <span class="bar"></span>
+          <span>
+            <h3><a href="event.html">Office hours · Dev</a></h3>
+            <span class="meta">Drop-in · 3 queued · 45m</span>
+          </span>
+          <span class="dur">45m</span>
+        </li>
+        <li class="row">
+          <span class="time">Thu 17 · 12:00</span>
+          <span class="bar"></span>
+          <span>
+            <h3><a href="event.html">Lunch &amp; learn: motion tokens</a></h3>
+            <span class="meta">Kitchen table · Tomás presenting · 1h</span>
+          </span>
+          <span class="dur">60m</span>
+        </li>
+        <li class="row">
+          <span class="time">Fri 18 · 17:00</span>
+          <span class="bar gold"></span>
+          <span>
+            <h3><a href="event.html">Release cut 4.8</a></h3>
+            <span class="meta">Build freeze · needs one approver · 30m</span>
+          </span>
+          <span class="dur">30m</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="panel week-block" aria-labelledby="week-next">
+      <header>
+        <h2 id="week-next">Next week</h2>
+        <span class="tag">0 events</span>
+        <span class="range">21 – 27 Sep</span>
+      </header>
+      <div class="empty">
+        <div class="glyph" aria-hidden="true">···</div>
+        <h3>Nothing booked</h3>
+        <p>The team is on the offsite planning week, so no meetings are scheduled between 21 and 27 September. Halberd has already asked for a session on 28 September.</p>
+        <button class="btn btn-ghost" type="button">Suggest a slot</button>
+      </div>
+    </section>
+
+    <section class="panel week-block" aria-labelledby="week-later">
+      <header>
+        <h2 id="week-later">Later in September</h2>
+        <span class="tag cyan">3 events</span>
+        <span class="range">28 – 30 Sep</span>
+      </header>
+      <ul class="rows">
+        <li class="row">
+          <span class="time">Mon 28 · 09:00</span>
+          <span class="bar"></span>
+          <span>
+            <h3><a href="event.html">Sprint 42 planning</a></h3>
+            <span class="meta">Studio A · 6 people · 1h 30m</span>
+          </span>
+          <span class="dur">90m</span>
+        </li>
+        <li class="row">
+          <span class="time">Tue 29 · 13:00</span>
+          <span class="bar pink"></span>
+          <span>
+            <h3><a href="event.html">Interview: motion designer</a></h3>
+            <span class="meta">Room 2 · Nika, Tomás · second round · 45m</span>
+          </span>
+          <span class="dur">45m</span>
+        </li>
+        <li class="row">
+          <span class="time">Wed 30 · 16:00</span>
+          <span class="bar gold"></span>
+          <span>
+            <h3><a href="event.html">Month close</a></h3>
+            <span class="meta">Finance handover with Rae · 1h</span>
+          </span>
+          <span class="dur">60m</span>
+        </li>
+      </ul>
+    </section>
+  </div>
+
+  <aside style="display:flex;flex-direction:column;gap:18px">
+
+    <section class="panel side-card" aria-labelledby="sum-heading">
+      <h2 id="sum-heading">September so far</h2>
+      <div style="padding:12px 14px 14px">
+        <p class="hint" style="margin-top:0">16 events, 15h 00m in meetings across the month so far.</p>
+        <div class="bar-row">
+          <span style="font-family:var(--mono);font-size:10.5px;color:var(--muted);width:56px">Customer</span>
+          <span class="bar-track"><span class="bar-fill" style="width:32%;display:block"></span></span>
+        </div>
+        <div class="bar-row">
+          <span style="font-family:var(--mono);font-size:10.5px;color:var(--muted);width:56px">Design</span>
+          <span class="bar-track"><span class="bar-fill" style="width:46%;display:block;background:linear-gradient(90deg,#ff5cf0,#ffd166)"></span></span>
+        </div>
+        <div class="bar-row" style="margin-bottom:0">
+          <span style="font-family:var(--mono);font-size:10.5px;color:var(--muted);width:56px">Internal</span>
+          <span class="bar-track"><span class="bar-fill" style="width:22%;display:block;background:var(--gold)"></span></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel side-card" aria-labelledby="filter-heading">
+      <h2 id="filter-heading">Only show</h2>
+      <div style="padding:12px 14px 14px">
+        <div class="field">
+          <label class="lbl" for="person">Person</label>
+          <select id="person">
+            <option>Everyone</option>
+            <option selected>Nika Aslanova</option>
+            <option>Tomás Ferreira</option>
+            <option>Ines Duarte</option>
+            <option>Kofi Mensah</option>
+            <option>Dev Raman</option>
+            <option>Rae Whitfield</option>
+          </select>
+        </div>
+        <div class="field">
+          <label class="lbl" for="from-date">From</label>
+          <input id="from-date" name="from" type="date" value="2026-09-14">
+        </div>
+        <label class="lbl" for="hide-declined" style="display:flex;align-items:center;gap:8px;text-transform:none;letter-spacing:0;font-size:12px;color:var(--text)">
+          <input id="hide-declined" type="checkbox" checked style="width:auto"> Hide events I declined
+        </label>
+        <div class="inline-actions">
+          <button class="btn btn-primary" type="button">Apply</button>
+          <button class="btn btn-ghost" type="button">Reset</button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="panel" aria-labelledby="jump-heading">
+      <div class="panel-head">
+        <h2 id="jump-heading">Open a screen</h2>
+      </div>
+      <ul class="rows">
+        <li class="row"><span class="time">Month</span><span class="bar"></span><span><h3><a href="index.html">September grid</a></h3><span class="meta">7 by 5 grid with event pills</span></span></li>
+        <li class="row"><span class="time">Day</span><span class="bar pink"></span><span><h3><a href="day.html">Wednesday 16 Sep</a></h3><span class="meta">Hour timeline with two overlapping events</span></span></li>
+        <li class="row"><span class="time">Event</span><span class="bar gold"></span><span><h3><a href="event.html">Customer call · Halberd</a></h3><span class="meta">Attendees, RSVP, agenda notes</span></span></li>
+      </ul>
+    </aside>
+
+  </aside>
+
+</main>
+
+<footer class="footer-note">Afterglow Schedule · agenda grouped by week · times Europe/Helsinki</footer>
+<script src="app.js" defer></script>
+</body>
+</html>

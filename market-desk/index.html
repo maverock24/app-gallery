@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Market overview · Market Desk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to market data</a>
+
+  <header class="topbar">
+    <div class="brand">Market<span>Desk</span></div>
+    <form class="sym-search" role="search" onsubmit="return false">
+      <label class="sr-only" for="sym-search">Search symbols</label>
+      <input id="sym-search" type="search" placeholder="Search symbol or name   /" autocomplete="off" data-filter-target=".wl-list .wl-item">
+      <button class="btn sm" type="submit">Go</button>
+    </form>
+    <div class="acct">
+      <span class="chip"><span class="lbl">Acct</span> 8841 · MARGIN</span>
+      <span class="chip"><span class="lbl">NAV</span> <strong>819,402.65</strong></span>
+      <div class="clock"><div class="t">15:42:07</div><div class="d">Mon 18 Nov 2024 · UTC</div></div>
+    </div>
+  </header>
+
+  <nav class="tabbar" aria-label="Market Desk screens">
+    <a href="index.html" aria-current="page">Overview <span class="kbd">1</span></a>
+    <a href="instrument.html">Instrument <span class="kbd">2</span></a>
+    <a href="watchlist.html">Watchlist <span class="kbd">3</span></a>
+    <a href="orders.html">Orders <span class="kbd">4</span></a>
+    <a href="positions.html">Positions <span class="kbd">5</span></a>
+    <div class="tab-right">
+      <span class="market-open">US session open</span>
+      <span>NYSE · NASDAQ · LSE</span>
+    </div>
+  </nav>
+
+  <div class="shell">
+    <aside class="watchcol" aria-label="Watchlist">
+      <div class="watchcol-head">
+        <h2>Watchlist · Core</h2>
+        <span class="count">12/12</span>
+      </div>
+      <ul class="wl-list">
+        <li class="wl-item" data-symbol="NVDA NVIDIA">
+          <a class="s" href="instrument.html">NVDA</a>
+          <a class="nm" href="instrument.html">NVIDIA Corp</a>
+          <span class="p">138.42</span><span class="c up">2.84%</span>
+        </li>
+        <li class="wl-item" data-symbol="AAPL Apple">
+          <a class="s" href="instrument.html">AAPL</a>
+          <a class="nm" href="instrument.html">Apple Inc</a>
+          <span class="p">232.17</span><span class="c up">0.61%</span>
+        </li>
+        <li class="wl-item" data-symbol="MSFT Microsoft">
+          <a class="s" href="instrument.html">MSFT</a>
+          <a class="nm" href="instrument.html">Microsoft Corp</a>
+          <span class="p">421.88</span><span class="c down">0.42%</span>
+        </li>
+        <li class="wl-item" data-symbol="TSLA Tesla">
+          <a class="s" href="instrument.html">TSLA</a>
+          <a class="nm" href="instrument.html">Tesla Inc</a>
+          <span class="p">248.09</span><span class="c down">1.87%</span>
+        </li>
+        <li class="wl-item" data-symbol="AMD Advanced Micro Devices">
+          <a class="s" href="instrument.html">AMD</a>
+          <a class="nm" href="instrument.html">Advanced Micro Devices</a>
+          <span class="p">156.34</span><span class="c up">1.12%</span>
+        </li>
+        <li class="wl-item" data-symbol="ASML ASML Holding">
+          <a class="s" href="instrument.html">ASML</a>
+          <a class="nm" href="instrument.html">ASML Holding NV</a>
+          <span class="p">742.90</span><span class="c down">0.68%</span>
+        </li>
+        <li class="wl-item" data-symbol="GOOGL Alphabet">
+          <a class="s" href="instrument.html">GOOGL</a>
+          <a class="nm" href="instrument.html">Alphabet Inc Cl A</a>
+          <span class="p">176.32</span><span class="c up">0.18%</span>
+        </li>
+        <li class="wl-item" data-symbol="META Meta Platforms">
+          <a class="s" href="instrument.html">META</a>
+          <a class="nm" href="instrument.html">Meta Platforms Inc</a>
+          <span class="p">588.14</span><span class="c up">1.42%</span>
+        </li>
+        <li class="wl-item" data-symbol="AVGO Broadcom">
+          <a class="s" href="instrument.html">AVGO</a>
+          <a class="nm" href="instrument.html">Broadcom Inc</a>
+          <span class="p">172.65</span><span class="c up">1.05%</span>
+        </li>
+        <li class="wl-item" data-symbol="SHEL Shell">
+          <a class="s" href="instrument.html">SHEL</a>
+          <a class="nm" href="instrument.html">Shell plc</a>
+          <span class="p">67.18</span><span class="c down">0.24%</span>
+        </li>
+        <li class="wl-item" data-symbol="JPM JPMorgan">
+          <a class="s" href="instrument.html">JPM</a>
+          <a class="nm" href="instrument.html">JPMorgan Chase &amp; Co</a>
+          <span class="p">241.08</span><span class="c down">0.12%</span>
+        </li>
+        <li class="wl-item" data-symbol="UNH UnitedHealth">
+          <a class="s" href="instrument.html">UNH</a>
+          <a class="nm" href="instrument.html">UnitedHealth Group</a>
+          <span class="p">512.44</span><span class="c down">2.31%</span>
+        </li>
+      </ul>
+      <div class="watchcol-foot">
+        <dl>
+          <div class="kv"><dt>Equity</dt><dd>819,402.65</dd></div>
+          <div class="kv"><dt>Day P&amp;L</dt><dd class="up">+5,175.40</dd></div>
+          <div class="kv"><dt>Buying power</dt><dd>418,204.55</dd></div>
+        </dl>
+        <a class="manage-link" href="watchlist.html">Manage watchlist →</a>
+      </div>
+    </aside>
+
+    <main id="main">
+      <div class="page-head">
+        <div>
+          <h1>Market overview</h1>
+          <p class="sub">Mon 18 Nov 2024 · 15:42:07 UTC · US cash session 10:42 ET</p>
+        </div>
+        <div class="head-actions">
+          <button class="btn" type="button" disabled title="Export is available after the 21:00 UTC close">Export snapshot</button>
+          <a class="btn" href="orders.html">Trade ticket</a>
+          <a class="btn primary" href="watchlist.html">Manage lists</a>
+        </div>
+      </div>
+
+      <section class="index-strip" aria-label="Index strip">
+        <div class="idx">
+          <div class="n">S&amp;P 500 · SPX</div>
+          <div class="v">5,684.22</div>
+          <div class="c up">+0.42%&nbsp; +23.71</div>
+        </div>
+        <div class="idx">
+          <div class="n">Nasdaq 100 · NDX</div>
+          <div class="v">20,118.44</div>
+          <div class="c up">+0.87%&nbsp; +173.06</div>
+        </div>
+        <div class="idx">
+          <div class="n">Euro Stoxx 50 · SX5E</div>
+          <div class="v">4,972.16</div>
+          <div class="c down">−0.31%&nbsp; −15.44</div>
+        </div>
+        <div class="idx">
+          <div class="n">FTSE 100 · UKX</div>
+          <div class="v">8,241.08</div>
+          <div class="c up">+0.11%&nbsp; +9.12</div>
+        </div>
+        <div class="idx">
+          <div class="n">DAX · DAX</div>
+          <div class="v">18,336.40</div>
+          <div class="c down">−0.24%&nbsp; −44.21</div>
+        </div>
+      </section>
+
+      <div class="cols cols-2">
+        <section class="panel" aria-labelledby="movers-h">
+          <div class="panel-head">
+            <h2 id="movers-h">Session movers · Core 12</h2>
+            <span class="meta">vs VWAP · 15:42 UTC</span>
+          </div>
+          <div class="panel-body flush">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Symbol</th>
+                  <th scope="col" class="num">Last</th>
+                  <th scope="col" class="num">Chg</th>
+                  <th scope="col" class="num">vs VWAP</th>
+                  <th scope="col" class="num">Volume</th>
+                  <th scope="col">Session</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="row-flagged">
+                  <th scope="row" class="sym-cell"><a href="instrument.html">NVDA</a><span class="ex">NSQ</span><span class="sm">NVIDIA Corp</span></th>
+                  <td class="num price">138.42</td>
+                  <td class="num up">2.84%</td>
+                  <td class="num up">0.95%</td>
+                  <td class="num">214.6M</td>
+                  <td><span class="pill up">Gaining</span></td>
+                </tr>
+                <tr>
+                  <th scope="row" class="sym-cell"><a href="instrument.html">META</a><span class="ex">NSQ</span><span class="sm">Meta Platforms</span></th>
+                  <td class="num price">588.14</td>
+                  <td class="num up">1.42%</td>
+                  <td class="num up">0.50%</td>
+                  <td class="num">18.7M</td>
+                  <td><span class="pill up">Gaining</span></td>
+                </tr>
+                <tr>
+                  <th scope="row" class="sym-cell"><a href="instrument.html">AMD</a><span class="ex">NSQ</span><span class="sm">Advanced Micro Devices</span></th>
+                  <td class="num price">156.34</td>
+                  <td class="num up">1.12%</td>
+                  <td class="num up">0.48%</td>
+                  <td class="num">46.2M</td>
+                  <td><span class="pill up">Gaining</span></td>
+                </tr>
+                <tr>
+                  <th scope="row" class="sym-cell"><a href="instrument.html">AVGO</a><span class="ex">NSQ</span><span class="sm">Broadcom Inc</span></th>
+                  <td class="num price">172.65</td>
+                  <td class="num up">1.05%</td>
+                  <td class="num up">0.44%</td>
+                  <td class="num">22.4M</td>
+                  <td><span class="pill up">Gaining</span></td>
+                </tr>
+                <tr>
+                  <th scope="row" class="sym-cell"><a href="instrument.html">AAPL</a><span class="ex">NSQ</span><span class="sm">Apple Inc</span></th>
+                  <td class="num price">232.17</td>
+                  <td class="num up">0.61%</td>
+                  <td class="num up">0.38%</td>
+                  <td class="num">38.2M</td>
+                  <td><span class="pill up">Gaining</span></td>
+                </tr>
+                <tr>
+                  <th scope="row" class="sym-cell"><a href="instrument.html">SHEL</a><span class="ex">NYS</span><span class="sm">Shell plc</span></th>
+                  <td class="num price">67.18</td>
+                  <td class="num down">0.24%</td>
+                  <td class="num down">0.18%</td>
+                  <td class="num">6.8M</td>
+                  <td><span class="pill muted">Soft</span></td>
+                </tr>
+                <tr>
+                  <th scope="row" class="sym-cell"><a href="instrument.html">MSFT</a><span class="ex">NSQ</span><span class="sm">Microsoft Corp</span></th>
+                  <td class="num price">421.88</td>
+                  <td class="num down">0.42%</td>
+                  <td class="num down">0.13%</td>
+                  <td class="num">19.4M</td>
+                  <td><span class="pill muted">Soft</span></td>
+                </tr>
+                <tr>
+                  <th scope="row" class="sym-cell"><a href="instrument.html">ASML</a><span class="ex">NSQ</span><span class="sm">ASML Holding NV</span></th>
+                  <td class="num price">742.90</td>
+                  <td class="num down">0.68%</td>
+                  <td class="num down">0.30%</td>
+                  <td class="num">1.3M</td>
+                  <td><span class="pill down">Weak</span></td>
+                </tr>
+                <tr>
+                  <th scope="row" class="sym-cell"><a href="instrument.html">TSLA</a><span class="ex">NSQ</span><span class="sm">Tesla Inc</span></th>
+                  <td class="num price">248.09</td>
+                  <td class="num down">1.87%</td>
+                  <td class="num down">0.81%</td>
+                  <td class="num">61.7M</td>
+                  <td><span class="pill down">Weak</span></td>
+                </tr>
+                <tr>
+                  <th scope="row" class="sym-cell"><a href="instrument.html">UNH</a><span class="ex">NYS</span><span class="sm">UnitedHealth Group</span></th>
+                  <td class="num price">512.44</td>
+                  <td class="num down">2.31%</td>
+                  <td class="num down">1.32%</td>
+                  <td class="num">4.9M</td>
+                  <td><span class="pill down">Weak</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <div>
+          <section class="panel" aria-labelledby="breadth-h">
+            <div class="panel-head">
+              <h2 id="breadth-h">Market breadth · S&amp;P 500</h2>
+              <span class="meta">500 issues</span>
+            </div>
+            <div class="breadth-legend">
+              <span><i class="sw" style="background:#2fd08a"></i>Advancing <b>298</b> · 59.6%</span>
+              <span><i class="sw" style="background:#ff5f6d"></i>Declining <b>174</b> · 34.8%</span>
+              <span><i class="sw" style="background:#6b7688"></i>Unchanged <b>28</b> · 5.6%</span>
+            </div>
+            <div class="panel-body" style="padding-top:2px">
+              <div class="bar-row"><span class="lb">Advancing</span><span class="tr"><span class="fl up" style="width:59.6%"></span></span><span class="vv">59.6%</span></div>
+              <div class="bar-row"><span class="lb">Declining</span><span class="tr"><span class="fl down" style="width:34.8%"></span></span><span class="vv">34.8%</span></div>
+              <div class="bar-row"><span class="lb">Unchanged</span><span class="tr"><span class="fl" style="width:5.6%;background:#6b7688"></span></span><span class="vv">5.6%</span></div>
+            </div>
+            <div class="panel-head" style="border-top:1px solid var(--rule)">
+              <h2>Sector breadth</h2>
+              <span class="meta">1-day</span>
+            </div>
+            <div class="panel-body" style="padding-top:3px">
+              <div class="bar-row"><span class="lb">Technology</span><span class="tr"><span class="fl up" style="width:82%"></span></span><span class="vv up">+1.24%</span></div>
+              <div class="bar-row"><span class="lb">Comm. svcs</span><span class="tr"><span class="fl up" style="width:62%"></span></span><span class="vv up">+0.68%</span></div>
+              <div class="bar-row"><span class="lb">Energy</span><span class="tr"><span class="fl up" style="width:38%"></span></span><span class="vv up">+0.31%</span></div>
+              <div class="bar-row"><span class="lb">Financials</span><span class="tr"><span class="fl down" style="width:24%"></span></span><span class="vv down">−0.18%</span></div>
+              <div class="bar-row"><span class="lb">Cons. disc.</span><span class="tr"><span class="fl down" style="width:46%"></span></span><span class="vv down">−0.42%</span></div>
+              <div class="bar-row"><span class="lb">Health care</span><span class="tr"><span class="fl down" style="width:78%"></span></span><span class="vv down">−0.96%</span></div>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="vol-h">
+            <div class="panel-head">
+              <h2 id="vol-h">Consolidated volume</h2>
+              <span class="meta">5-min buckets · 1.42B sh</span>
+            </div>
+            <div class="spark-wrap">
+              <svg viewBox="0 0 320 86" role="img" aria-label="Consolidated tape volume rising through the session, with a burst in the last thirty minutes">
+                <defs>
+                  <linearGradient id="volfill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#ffb454" stop-opacity=".28"/>
+                    <stop offset="100%" stop-color="#ffb454" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <line x1="0" y1="21" x2="320" y2="21" stroke="#232833" stroke-width="1"/>
+                <line x1="0" y1="43" x2="320" y2="43" stroke="#232833" stroke-width="1"/>
+                <line x1="0" y1="65" x2="320" y2="65" stroke="#232833" stroke-width="1"/>
+                <path d="M0 70 L12 64 L24 67 L36 58 L48 61 L60 52 L72 56 L84 47 L96 50 L108 42 L120 46 L132 37 L144 41 L156 33 L168 38 L180 29 L192 34 L204 26 L216 31 L228 24 L240 28 L252 21 L264 26 L276 18 L288 23 L300 12 L312 16 L320 8 L320 86 L0 86 Z" fill="url(#volfill)"/>
+                <polyline points="0,70 12,64 24,67 36,58 48,61 60,52 72,56 84,47 96,50 108,42 120,46 132,37 144,41 156,33 168,38 180,29 192,34 204,26 216,31 228,24 240,28 252,21 264,26 276,18 288,23 300,12 312,16 320,8" fill="none" stroke="#ffb454" stroke-width="1.5"/>
+                <circle cx="320" cy="8" r="2.5" fill="#ffb454"/>
+              </svg>
+            </div>
+            <div class="spark-note"><span>09:30 ET</span><span>12:00</span><span>15:42 ET</span></div>
+          </section>
+        </div>
+      </div>
+
+      <div class="cols cols-2b">
+        <section class="panel" aria-labelledby="news-h">
+          <div class="panel-head">
+            <h2 id="news-h">Tape headlines</h2>
+            <span class="meta">Delayed 2 min · internal wire</span>
+          </div>
+          <div class="panel-body flush">
+            <ul class="news">
+              <li><time>15:36</time><div><div class="hl">NVIDIA lifts Q4 data-centre guide, suppliers rally into the close</div><div class="src">Desk wire · Semiconductors</div></div></li>
+              <li><time>15:21</time><div><div class="hl">Fed's Kaskari: patience warranted into the December meeting</div><div class="src">Macro desk · Rates</div></div></li>
+              <li><time>14:58</time><div><div class="hl">ASML books €2.1bn of EUV orders from two foundries</div><div class="src">Company filing · Amsterdam</div></div></li>
+              <li><time>14:12</time><div><div class="hl">Shell trims upstream capex guidance for 2025 by $1.2bn</div><div class="src">Company filing · London</div></div></li>
+              <li><time>13:47</time><div><div class="hl">Tesla Berlin output halted three days for line retool</div><div class="src">Desk wire · Autos</div></div></li>
+              <li><time>13:05</time><div><div class="hl">Treasury 10-year yield slips 4bp to 4.31% after soft claims</div><div class="src">Macro desk · Rates</div></div></li>
+            </ul>
+          </div>
+        </section>
+
+        <div>
+          <section class="panel" aria-labelledby="watch-h">
+            <div class="panel-head">
+              <h2 id="watch-h">Book snapshot</h2>
+              <span class="meta">Acct 8841 · margin</span>
+            </div>
+            <div class="panel-body">
+              <dl>
+                <div class="kv"><dt>Net asset value</dt><dd>819,402.65</dd></div>
+                <div class="kv"><dt>Day P&amp;L</dt><dd class="up">+5,175.40 (0.63%)</dd></div>
+                <div class="kv"><dt>Unrealised P&amp;L</dt><dd class="up">+23,402.70</dd></div>
+                <div class="kv"><dt>Gross exposure</dt><dd>525,243.10</dd></div>
+                <div class="kv"><dt>Net exposure</dt><dd>401,198.10</dd></div>
+                <div class="kv"><dt>Cash</dt><dd>418,204.55</dd></div>
+                <div class="kv"><dt>Margin used</dt><dd>40.0%</dd></div>
+              </dl>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="alerts-h">
+            <div class="panel-head">
+              <h2 id="alerts-h">Triggered alerts</h2>
+              <span class="meta">Today</span>
+            </div>
+            <div class="empty">
+              <div class="big">— NONE —</div>
+              <p>No watchlist threshold has been breached today. Alerts fire on last trade, not indicative price.</p>
+              <p><a href="watchlist.html">Edit alert thresholds</a></p>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <footer class="statusbar">
+    <span class="conn">CONNECTED</span>
+    <span>ARCA · 14 ms</span>
+    <span>Feed 15:42:07 UTC</span>
+    <span class="warn">LSE delayed 15 min</span>
+    <div class="r">
+      <span>Entitlements: US L1, EU L1</span>
+      <button type="button" disabled title="No open orders are selected for cancellation">Cancel all</button>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flag detail · new_hype_player · Switchboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to flag detail</a>
+
+  <header class="topbar">
+    <a class="wordmark" href="index.html"><span class="glyph" aria-hidden="true"></span>Switchboard <small>flags</small></a>
+    <span class="plate"><span class="plate-tag">env</span><span class="plate-val">production</span></span>
+    <form class="searchbox" role="search" action="index.html" method="get">
+      <label for="q">find</label>
+      <input id="q" type="search" name="q" placeholder="flag key, owner, tag" autocomplete="off">
+    </form>
+    <span class="spacer"></span>
+    <span class="person"><span class="sig" aria-hidden="true"></span>a.osei · approver</span>
+  </header>
+
+  <div class="shell">
+    <nav class="rail" aria-label="Sections">
+      <div class="rail-title">Drawing set</div>
+      <a href="index.html"><span class="idx">01</span>Flags</a>
+      <a href="flag.html" aria-current="page"><span class="idx">02</span>Flag detail</a>
+      <a href="audit.html"><span class="idx">03</span>Audit log</a>
+      <a href="environments.html"><span class="idx">04</span>Environments</a>
+      <div class="measure rail-measure"><span>25%</span><span class="line" aria-hidden="true"></span><span>prod</span></div>
+      <p class="rail-note">Workspace <b>helm / web</b>. Schema v14. Last promote <b>12 Mar 11:22</b> by t.lindqvist. Approvals required for production: <b>2</b>.</p>
+    </nav>
+
+    <main class="sheet" id="main">
+      <div class="sec-head">
+        <span class="idx">02</span>
+        <div>
+          <h1>Flag detail</h1>
+          <div class="sub">new_hype_player · prod 25% · stg 100% · dev 100% · owner t.lindqvist · updated 12 Mar 11:02</div>
+        </div>
+        <div class="right">
+          <a class="btn" href="audit.html">History</a>
+          <a class="btn" href="environments.html">Environments</a>
+        </div>
+      </div>
+      <div class="measure">
+        <span>key new_hype_player</span>
+        <span class="line" aria-hidden="true"></span>
+        <span class="val">4 rules</span>
+        <span class="line" aria-hidden="true"></span>
+        <span>3 variants</span>
+      </div>
+
+      <div class="msg error" role="alert">
+        <span class="tag">blocked</span>
+        <p>Guardrail <b>checkout-failure-rate</b> is 1.8% in staging against a 1.0% ceiling, measured 11 Mar 09:00 to 12 Mar 14:00. Publishing this flag to production is blocked until the guardrail clears, even with two approvals.</p>
+      </div>
+
+      <div class="detail-grid">
+        <div>
+          <section class="panel" aria-labelledby="var-h">
+            <div class="panel-head">
+              <h2 id="var-h"><span class="idx">02.1</span>Variants and weights</h2>
+              <span class="meta">weights must total 100</span>
+            </div>
+            <table class="flags">
+              <caption class="sr">Variants of new_hype_player with allocation weights</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Variant</th>
+                  <th scope="col">Weight</th>
+                  <th scope="col">Assignment</th>
+                  <th scope="col" class="right">Bucket range</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="key">control<span>existing player, 4.8.2</span></td>
+                  <td><label class="sr" for="w-control">Control weight</label>
+                    <input id="w-control" type="number" min="0" max="100" value="50" style="width:64px;height:24px;font:11px var(--mono);color:var(--ink);background:rgba(9,21,36,.7);border:1px solid var(--rule);padding:0 6px"></td>
+                  <td class="num">1,284,410 users</td>
+                  <td class="right num">0000–4999</td>
+                </tr>
+                <tr>
+                  <td class="key">treatment_a<span>new player, autoplay off</span></td>
+                  <td><label class="sr" for="w-a">Treatment A weight</label>
+                    <input id="w-a" type="number" min="0" max="100" value="25" style="width:64px;height:24px;font:11px var(--mono);color:var(--ink);background:rgba(9,21,36,.7);border:1px solid var(--rule);padding:0 6px"></td>
+                  <td class="num">642,205 users</td>
+                  <td class="right num">5000–7499</td>
+                </tr>
+                <tr>
+                  <td class="key">treatment_b<span>new player, autoplay on</span></td>
+                  <td><label class="sr" for="w-b">Treatment B weight</label>
+                    <input id="w-b" type="number" min="0" max="100" value="25" style="width:64px;height:24px;font:11px var(--mono);color:var(--ink);background:rgba(9,21,36,.7);border:1px solid var(--rule);padding:0 6px"></td>
+                  <td class="num">642,205 users</td>
+                  <td class="right num">7500–9999</td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="tbl-foot">
+              <span>sum 100 · deterministic on user_id</span>
+              <div class="right">
+                <button class="btn small" type="button">Add variant</button>
+                <button class="btn small" type="button">Normalise weights</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="rules-h">
+            <div class="panel-head">
+              <h2 id="rules-h"><span class="idx">02.2</span>Targeting rules</h2>
+              <span class="meta">evaluated top down, first match wins</span>
+            </div>
+            <div class="rule-block">
+              <div class="n">01</div>
+              <div class="rule-main"><code>audience.country in ["FI", "SE", "DK"]</code>
+                <span class="note">Nordic rollout only. Editing this rule needs a data-protection sign-off.</span></div>
+              <span class="incl">include</span>
+            </div>
+            <div class="rule-block">
+              <div class="n">02</div>
+              <div class="rule-main"><code>user.plan == "pro"</code>
+                <span class="note">Pro and trial accounts, 2.5M of 4.1M monthly active users.</span></div>
+              <span class="incl">include</span>
+            </div>
+            <div class="rule-block">
+              <div class="n">03</div>
+              <div class="rule-main"><code>account.age_days &lt; 14</code>
+                <span class="note">New accounts stay on the old player until 14 days old. This is the rule under edit.</span></div>
+              <span class="incl exclude">exclude</span>
+            </div>
+            <div class="rule-block">
+              <div class="n">04</div>
+              <div class="rule-main"><code>device.os in ["android", "ios"]</code>
+                <span class="note">Web TV is excluded; the new player has no TV surface yet.</span></div>
+              <span class="incl">include</span>
+            </div>
+            <div class="panel-body" style="border-top:1px solid var(--rule)">
+              <div class="field">
+                <label for="expr">Rule expression (03)</label>
+                <textarea id="expr" aria-invalid="true" aria-describedby="expr-err">account.age_days &lt; 14 and account.plan_tier != "free"</textarea>
+                <span class="errline" id="expr-err">account.plan_tier is not registered for this flag in schema v14. Did you mean user.plan_tier?</span>
+              </div>
+              <div style="display:flex;gap:8px;margin-top:9px;align-items:center">
+                <button class="btn small primary" type="button">Validate expression</button>
+                <button class="btn small" type="button">Add rule</button>
+                <a class="btn small" href="audit.html">See rule changes</a>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="roll-h">
+            <div class="panel-head">
+              <h2 id="roll-h"><span class="idx">02.3</span>Rollout</h2>
+              <span class="meta">production · applies after rules</span>
+            </div>
+            <div class="slider">
+              <div class="readout num">25<small>% of matched users</small></div>
+              <label class="sr" for="rollout">Production rollout percentage</label>
+              <input id="rollout" type="range" min="0" max="100" step="5" value="25" aria-describedby="rollout-note">
+              <div class="ticks" aria-hidden="true">
+                <span>0</span><span>25</span><span>50</span><span>75</span><span>100</span>
+              </div>
+              <p class="hint" id="rollout-note" style="margin-top:10px">Held at 25% since 12 Mar 11:02. The ramp stops at 50% without a second approver: a.osei approved 12 Mar 11:22, t.lindqvist approved 11 Mar 09:00, and the guardrail holds the rest.</p>
+              <div style="display:flex;gap:8px;margin-top:4px">
+                <button class="btn primary" type="button">Apply rollout</button>
+                <button class="btn" type="button">Freeze at 25%</button>
+                <button class="btn" type="button" disabled aria-describedby="pub-why">Publish to production</button>
+              </div>
+              <p class="hint" id="pub-why" style="margin-top:8px">Publish to production is disabled: guardrail breached and 0 of 2 approvals are valid while it is breached. Staging publishing is unaffected.</p>
+            </div>
+          </section>
+        </div>
+
+        <div>
+          <section class="panel" aria-labelledby="facts-h">
+            <div class="panel-head"><h2 id="facts-h"><span class="idx">02.4</span>Facts</h2></div>
+            <div class="panel-body">
+              <div class="kv">
+                <div><div class="k">Key</div><div class="v">new_hype_player</div></div>
+                <div><div class="k">Owner</div><div class="v">t.lindqvist</div></div>
+                <div><div class="k">Created</div><div class="v">03 Feb 2025</div></div>
+                <div><div class="k">Type</div><div class="v">multivariate</div></div>
+                <div><div class="k">Prod rollout</div><div class="v">25%</div></div>
+                <div><div class="k">Exposure</div><div class="v">2.57M users</div></div>
+                <div><div class="k">Evaluations</div><div class="v">41M / day</div></div>
+                <div><div class="k">SDK</div><div class="v">helm-flags 3.2</div></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="kill-h">
+            <div class="panel-head"><h2 id="kill-h"><span class="idx">02.5</span>Kill switch</h2></div>
+            <div class="toggle-row">
+              <div class="txt">
+                <b>Kill switch</b>
+                <span>Serves control to every user in every environment within 30 seconds. Cannot be overridden by targeting or rollout.</span>
+              </div>
+              <label class="switch" for="kill">off
+                <input id="kill" type="checkbox" aria-describedby="kill-note">
+              </label>
+            </div>
+            <div class="toggle-row">
+              <div class="txt">
+                <b>Pause evaluations</b>
+                <span>Shadow mode: evaluates rules and logs exposure without changing what users see.</span>
+              </div>
+              <label class="switch" for="pause">on
+                <input id="pause" type="checkbox" checked aria-describedby="kill-note">
+              </label>
+            </div>
+            <div class="panel-body" style="border-top:1px solid var(--rule)">
+              <p class="hint" id="kill-note">Kill switch last pulled on ai_caption_beta at 05 Mar 09:48 by d.okonkwo. A kill switch event pages the on-call team and writes an audit entry that cannot be deleted.</p>
+              <a class="btn small" href="audit.html">Kill switch history</a>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="chg-h">
+            <div class="panel-head"><h2 id="chg-h"><span class="idx">02.6</span>Recent changes</h2></div>
+            <div class="panel-body" style="font-size:10px;line-height:1.6">
+              <p><b>12 Mar 11:02</b> · t.lindqvist<br>rollout 10% → 25% in production</p>
+              <p><b>12 Mar 10:48</b> · t.lindqvist<br>rule 04 added: device.os in (android, ios)</p>
+              <p><b>10 Mar 16:40</b> · a.osei<br>guardrail checkout-failure-rate ceiling set to 1.0%</p>
+              <p style="margin-bottom:0"><b>03 Feb 2025</b> · t.lindqvist<br>flag created with 3 variants</p>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <div class="foot">
+        <span>key new_hype_player</span>
+        <a href="index.html">flags</a>
+        <a href="audit.html">audit log</a>
+        <a href="environments.html">environments</a>
+        <span>drawn 12 Mar 2025 · 14:22</span>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

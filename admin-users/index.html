@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Users · Helm Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brandmark" aria-hidden="true">H</span>Helm <span class="brand-sub">Admin</span></a>
+    <nav class="crumb" aria-label="Breadcrumb">
+      <a href="index.html">Helm Workspace</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <strong aria-current="page">Users</strong>
+    </nav>
+    <form class="gsearch" role="search" action="index.html" method="get">
+      <label class="sr" for="global-q">Search people, roles and invitations</label>
+      <input id="global-q" type="search" name="q" placeholder="Search people, roles, invitations" autocomplete="off">
+      <kbd aria-hidden="true">/</kbd>
+    </form>
+    <span class="who"><span class="avatar" aria-hidden="true">AO</span>Amara Osei</span>
+  </header>
+
+  <div class="shell">
+    <aside class="tree" aria-label="Admin sections">
+      <div class="tree-group">
+        <div class="tree-label">People</div>
+        <a href="index.html" aria-current="page">All users <span class="count">10</span></a>
+        <a href="user.html" class="sub">Priya Raman</a>
+        <a href="invites.html">Invitations <span class="count">2</span></a>
+      </div>
+      <div class="tree-group">
+        <div class="tree-label">Access</div>
+        <a href="roles.html">Roles and permissions <span class="count">5</span></a>
+        <a href="roles.html#matrix">Permission matrix</a>
+      </div>
+      <div class="tree-group">
+        <div class="tree-label">Workspace</div>
+        <span class="tree-item"><span class="dot" aria-hidden="true"></span>SSO enforcement <span class="count">On</span></span>
+        <span class="tree-item"><span class="dot" aria-hidden="true"></span>Audit log <span class="count">30d</span></span>
+        <span class="tree-item"><span class="dot" aria-hidden="true"></span>API keys <span class="count">4</span></span>
+      </div>
+      <p class="tree-note">Signed in as <b>Amara Osei</b>, Owner. Seat usage <b>10 of 25</b>. Billing renews 1 Apr 2025.</p>
+    </aside>
+
+    <main class="main" id="main">
+      <div class="page-head">
+        <div>
+          <h1>Users</h1>
+          <p class="lede">10 users · 6 active · 2 invited · 1 suspended · 1 deactivated · 10 of 25 seats used</p>
+        </div>
+        <div class="right">
+          <button class="btn" type="button">Export CSV</button>
+          <a class="btn primary" href="invites.html">Invite people</a>
+        </div>
+      </div>
+
+      <div class="note" role="status">
+        <span class="tag">Provisioning</span>
+        <p>Accounts are created by SCIM from Entra ID. Role changes made here are written back on the next sync, at 15 minutes past the hour.</p>
+      </div>
+
+      <div class="savedviews">
+        <span class="label">Saved views</span>
+        <a class="chip" href="index.html" aria-current="true">All users</a>
+        <a class="chip" href="index.html#invited" aria-current="false">Invited</a>
+        <a class="chip" href="#empty-view" aria-current="false">Access expiring in 7 days</a>
+        <a class="chip" href="roles.html#matrix" aria-current="false">Admin coverage</a>
+        <button class="linkish" type="button">Save current filter</button>
+      </div>
+
+      <form class="filterbar" action="index.html" method="get" aria-label="Filter users">
+        <div class="field search">
+          <label for="uq">Name or email</label>
+          <input id="uq" type="search" name="q" placeholder="e.g. priya.raman" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="role-f">Role</label>
+          <select id="role-f" name="role">
+            <option selected>All roles</option>
+            <option>Owner</option>
+            <option>Admin</option>
+            <option>Editor</option>
+            <option>Analyst</option>
+            <option>Viewer</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="status-f">Status</label>
+          <select id="status-f" name="status">
+            <option selected>All statuses</option>
+            <option>Active</option>
+            <option>Invited</option>
+            <option>Suspended</option>
+            <option>Deactivated</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="mfa-f">MFA</label>
+          <select id="mfa-f" name="mfa">
+            <option selected>Any</option>
+            <option>Enforced and enrolled</option>
+            <option>Not enrolled</option>
+            <option>Exempt</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="sort-f">Sort</label>
+          <select id="sort-f" name="sort">
+            <option selected>Last active, newest</option>
+            <option>Last active, oldest</option>
+            <option>Name A to Z</option>
+            <option>Role</option>
+          </select>
+        </div>
+        <div class="push"></div>
+        <button class="btn primary" type="submit">Apply filters</button>
+        <button class="linkish" type="reset">Reset</button>
+      </form>
+
+      <div class="tablewrap">
+        <div class="bulkbar">
+          <span class="sel num">0 selected</span>
+          <span>Select users to run a bulk action.</span>
+          <div class="group">
+            <button class="btn small" type="button" disabled>Change role</button>
+            <button class="btn small" type="button" disabled>Suspend</button>
+            <button class="btn small danger" type="button" disabled>Remove</button>
+          </div>
+        </div>
+        <table class="users">
+          <thead>
+            <tr>
+              <th scope="col" class="chk">
+                <input type="checkbox" id="sel-all" aria-label="Select all users on this page">
+              </th>
+              <th scope="col">User</th>
+              <th scope="col">Role</th>
+              <th scope="col">Status</th>
+              <th scope="col">MFA</th>
+              <th scope="col">Last active</th>
+              <th scope="col" class="actions">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="chk"><input type="checkbox" id="u1" aria-label="Select Amara Osei"></td>
+              <td>
+                <div class="user-cell">
+                  <span class="avatar" aria-hidden="true">AO</span>
+                  <span><b>Amara Osei</b><span>amara.osei@helmworks.io</span></span>
+                </div>
+              </td>
+              <td><span class="pill owner">Owner</span></td>
+              <td><span class="status active"><span class="dot" aria-hidden="true"></span>Active</span></td>
+              <td class="num">On</td>
+              <td class="when">2 min ago</td>
+              <td class="actions"><button class="btn small ghost" type="button" aria-label="Actions for Amara Osei">···</button></td>
+            </tr>
+            <tr>
+              <td class="chk"><input type="checkbox" id="u2" aria-label="Select Tomas Lindqvist"></td>
+              <td>
+                <div class="user-cell">
+                  <span class="avatar" aria-hidden="true">TL</span>
+                  <span><b>Tomas Lindqvist</b><span>tomas.lindqvist@helmworks.io</span></span>
+                </div>
+              </td>
+              <td><span class="pill admin">Admin</span></td>
+              <td><span class="status active"><span class="dot" aria-hidden="true"></span>Active</span></td>
+              <td class="num">On</td>
+              <td class="when">14 min ago</td>
+              <td class="actions"><button class="btn small ghost" type="button" aria-label="Actions for Tomas Lindqvist">···</button></td>
+            </tr>
+            <tr>
+              <td class="chk"><input type="checkbox" id="u3" aria-label="Select Priya Raman"></td>
+              <td>
+                <div class="user-cell">
+                  <span class="avatar" aria-hidden="true">PR</span>
+                  <span><b><a href="user.html">Priya Raman</a></b><span>priya.raman@helmworks.io</span></span>
+                </div>
+              </td>
+              <td><span class="pill editor">Editor</span></td>
+              <td><span class="status active"><span class="dot" aria-hidden="true"></span>Active</span></td>
+              <td class="num">On</td>
+              <td class="when">41 min ago</td>
+              <td class="actions"><button class="btn small ghost" type="button" aria-label="Actions for Priya Raman">···</button></td>
+            </tr>
+            <tr>
+              <td class="chk"><input type="checkbox" id="u4" aria-label="Select Elena Voss"></td>
+              <td>
+                <div class="user-cell">
+                  <span class="avatar" aria-hidden="true">EV</span>
+                  <span><b>Elena Voss</b><span>elena.voss@helmworks.io</span></span>
+                </div>
+              </td>
+              <td><span class="pill editor">Editor</span></td>
+              <td><span class="status active"><span class="dot" aria-hidden="true"></span>Active</span></td>
+              <td class="num">On</td>
+              <td class="when">2 h ago</td>
+              <td class="actions"><button class="btn small ghost" type="button" aria-label="Actions for Elena Voss">···</button></td>
+            </tr>
+            <tr>
+              <td class="chk"><input type="checkbox" id="u5" aria-label="Select Sofia Marchetti"></td>
+              <td>
+                <div class="user-cell">
+                  <span class="avatar" aria-hidden="true">SM</span>
+                  <span><b>Sofia Marchetti</b><span>sofia.marchetti@helmworks.io</span></span>
+                </div>
+              </td>
+              <td><span class="pill analyst">Analyst</span></td>
+              <td><span class="status active"><span class="dot" aria-hidden="true"></span>Active</span></td>
+              <td class="num">On</td>
+              <td class="when">3 h ago</td>
+              <td class="actions"><button class="btn small ghost" type="button" aria-label="Actions for Sofia Marchetti">···</button></td>
+            </tr>
+            <tr>
+              <td class="chk"><input type="checkbox" id="u6" aria-label="Select Hana Sato"></td>
+              <td>
+                <div class="user-cell">
+                  <span class="avatar" aria-hidden="true">HS</span>
+                  <span><b>Hana Sato</b><span>hana.sato@helmworks.io</span></span>
+                </div>
+              </td>
+              <td><span class="pill viewer">Viewer</span></td>
+              <td><span class="status active"><span class="dot" aria-hidden="true"></span>Active</span></td>
+              <td class="num">On</td>
+              <td class="when">6 h ago</td>
+              <td class="actions"><button class="btn small ghost" type="button" aria-label="Actions for Hana Sato">···</button></td>
+            </tr>
+            <tr>
+              <td class="chk"><input type="checkbox" id="u7" aria-label="Select Ruben Delacroix"></td>
+              <td>
+                <div class="user-cell">
+                  <span class="avatar" aria-hidden="true">RD</span>
+                  <span><b>Ruben Delacroix</b><span>ruben.delacroix@helmworks.io</span></span>
+                </div>
+              </td>
+              <td><span class="pill analyst">Analyst</span></td>
+              <td><span class="status suspended"><span class="dot" aria-hidden="true"></span>Suspended</span></td>
+              <td class="num">On</td>
+              <td class="when">6 days ago</td>
+              <td class="actions"><button class="btn small ghost" type="button" aria-label="Actions for Ruben Delacroix">···</button></td>
+            </tr>
+            <tr>
+              <td class="chk"><input type="checkbox" id="u8" aria-label="Select Marcus Feld"></td>
+              <td>
+                <div class="user-cell">
+                  <span class="avatar" aria-hidden="true">MF</span>
+                  <span><b>Marcus Feld</b><span>marcus.feld@helmworks.io</span></span>
+                </div>
+              </td>
+              <td><span class="pill viewer">Viewer</span></td>
+              <td><span class="status deactivated"><span class="dot" aria-hidden="true"></span>Deactivated</span></td>
+              <td class="num">Off</td>
+              <td class="when">12 days ago</td>
+              <td class="actions"><button class="btn small ghost" type="button" aria-label="Actions for Marcus Feld">···</button></td>
+            </tr>
+            <tr>
+              <td class="chk"><input type="checkbox" id="u9" aria-label="Select Daniel Okonkwo"></td>
+              <td>
+                <div class="user-cell">
+                  <span class="avatar" aria-hidden="true">DO</span>
+                  <span><b>Daniel Okonkwo</b><span>daniel.okonkwo@helmworks.io</span></span>
+                </div>
+              </td>
+              <td><span class="pill editor">Editor</span></td>
+              <td><span class="status invited"><span class="dot" aria-hidden="true"></span>Invited</span></td>
+              <td class="num">Not set</td>
+              <td class="when">never</td>
+              <td class="actions"><button class="btn small ghost" type="button" aria-label="Actions for Daniel Okonkwo">···</button></td>
+            </tr>
+            <tr>
+              <td class="chk"><input type="checkbox" id="u10" aria-label="Select Jon Halvorsen"></td>
+              <td>
+                <div class="user-cell">
+                  <span class="avatar" aria-hidden="true">JH</span>
+                  <span><b>Jon Halvorsen</b><span>jon.halvorsen@helmworks.io</span></span>
+                </div>
+              </td>
+              <td><span class="pill viewer">Viewer</span></td>
+              <td><span class="status invited"><span class="dot" aria-hidden="true"></span>Invited</span></td>
+              <td class="num">Not set</td>
+              <td class="when">never</td>
+              <td class="actions"><button class="btn small ghost" type="button" aria-label="Actions for Jon Halvorsen">···</button></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="pager">
+          <span class="num">Showing 1–10 of 10 users</span>
+          <span>·</span>
+          <a href="index.html?sort=last_active&page=1">Sort by last active</a>
+          <div class="pages">
+            <button class="pg" type="button" disabled aria-label="Previous page">‹</button>
+            <button class="pg" type="button" aria-current="true" aria-label="Page 1">1</button>
+            <button class="pg" type="button" disabled aria-label="Next page">›</button>
+          </div>
+        </div>
+      </div>
+
+      <section class="panel" id="empty-view" style="margin-top:16px">
+        <div class="panel-head">
+          <h2>Saved view: Access expiring in 7 days</h2>
+          <span class="meta">0 of 10 users match · evaluated 12 Mar 2025, 14:30</span>
+        </div>
+        <div class="panel-body">
+          <div class="empty">
+            <span class="empty-art" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <circle cx="7" cy="7" r="4.5"></circle><path d="M10.5 10.5 14 14"></path>
+              </svg>
+            </span>
+            <h3>No users match this view</h3>
+            <p>Every active account has access through at least 30 April 2025. The view applies to time-boxed guest access only, and there are no guests in this workspace.</p>
+            <div>
+              <button class="btn" type="button">Edit saved view</button>
+              <button class="btn ghost" type="button">Delete saved view</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <p class="footnote">
+        <span>Workspace ID ws_helm_9f21</span>
+        <span>SCIM sync 14:15</span>
+        <span>Roles snapshot 12 Mar 2025</span>
+        <a href="roles.html">Review role coverage</a>
+        <a href="invites.html">Manage invitations</a>
+      </p>
+    </main>
+  </div>
+</body>
+</html>

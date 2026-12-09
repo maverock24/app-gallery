@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>User detail · Priya Raman · Helm Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brandmark" aria-hidden="true">H</span>Helm <span class="brand-sub">Admin</span></a>
+    <nav class="crumb" aria-label="Breadcrumb">
+      <a href="index.html">Helm Workspace</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <a href="index.html">Users</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <strong aria-current="page">Priya Raman</strong>
+    </nav>
+    <form class="gsearch" role="search" action="index.html" method="get">
+      <label class="sr" for="global-q">Search people, roles and invitations</label>
+      <input id="global-q" type="search" name="q" placeholder="Search people, roles, invitations" autocomplete="off">
+      <kbd aria-hidden="true">/</kbd>
+    </form>
+    <span class="who"><span class="avatar" aria-hidden="true">AO</span>Amara Osei</span>
+  </header>
+
+  <div class="shell">
+    <aside class="tree" aria-label="Admin sections">
+      <div class="tree-group">
+        <div class="tree-label">People</div>
+        <a href="index.html">All users <span class="count">10</span></a>
+        <a href="user.html" class="sub" aria-current="page">Priya Raman</a>
+        <a href="invites.html">Invitations <span class="count">2</span></a>
+      </div>
+      <div class="tree-group">
+        <div class="tree-label">Access</div>
+        <a href="roles.html">Roles and permissions <span class="count">5</span></a>
+        <a href="roles.html#matrix">Permission matrix</a>
+      </div>
+      <div class="tree-group">
+        <div class="tree-label">Workspace</div>
+        <span class="tree-item"><span class="dot" aria-hidden="true"></span>SSO enforcement <span class="count">On</span></span>
+        <span class="tree-item"><span class="dot" aria-hidden="true"></span>Audit log <span class="count">30d</span></span>
+        <span class="tree-item"><span class="dot" aria-hidden="true"></span>API keys <span class="count">4</span></span>
+      </div>
+      <p class="tree-note">Signed in as <b>Amara Osei</b>, Owner. Seat usage <b>10 of 25</b>. Billing renews 1 Apr 2025.</p>
+    </aside>
+
+    <main class="main" id="main">
+      <div class="page-head">
+        <div>
+          <h1>Priya Raman</h1>
+          <p class="lede">Editor · Active · priya.raman@helmworks.io · last active 41 minutes ago</p>
+        </div>
+        <div class="right">
+          <button class="btn" type="button">Send password reset</button>
+          <button class="btn" type="button">Suspend account</button>
+        </div>
+      </div>
+
+      <div class="detail">
+        <aside>
+          <section class="panel profile" aria-labelledby="profile-h">
+            <span class="big" aria-hidden="true">PR</span>
+            <h2 id="profile-h">Priya Raman</h2>
+            <p class="email">priya.raman@helmworks.io</p>
+            <div class="tags">
+              <span class="pill editor">Editor</span>
+              <span class="status active"><span class="dot" aria-hidden="true"></span>Active</span>
+            </div>
+            <dl>
+              <dt>User ID</dt><dd class="num">usr_8841_pr</dd>
+              <dt>Joined</dt><dd class="num">14 Aug 2024</dd>
+              <dt>Last active</dt><dd class="num">12 Mar 2025, 13:41</dd>
+              <dt>Timezone</dt><dd>Europe/Helsinki (UTC+2)</dd>
+              <dt>Manager</dt><dd>Tomas Lindqvist</dd>
+              <dt>MFA</dt><dd>Authenticator app, enrolled</dd>
+              <dt>Source</dt><dd>Entra ID · group helm-editors</dd>
+            </dl>
+          </section>
+
+          <section class="panel" aria-labelledby="groups-h">
+            <div class="panel-head"><h2 id="groups-h">Synced groups</h2><span class="meta">SCIM</span></div>
+            <div class="panel-body">
+              <div class="tags" style="display:flex;gap:6px;flex-wrap:wrap">
+                <span class="chip">helm-editors</span>
+                <span class="chip">atlas-project</span>
+                <span class="chip">emea</span>
+              </div>
+              <p class="hint" style="margin-top:10px">Group membership is read from Entra ID. Remove the user from a group there to revoke inherited access.</p>
+            </div>
+          </section>
+        </aside>
+
+        <div>
+          <section class="panel" aria-labelledby="role-h">
+            <div class="panel-head">
+              <h2 id="role-h">Role assignment</h2>
+              <span class="meta">Saved 09 Mar 2025 by Amara Osei</span>
+            </div>
+            <div class="panel-body">
+              <div class="note error">
+                <span class="tag">Blocked</span>
+                <p>Owner cannot be assigned here. SSO enforcement is on and Owner requires a password credential, so ownership must be moved through the <b>helm-owners</b> group in Entra ID.</p>
+              </div>
+              <fieldset style="border:0;padding:0;margin:0">
+                <legend class="field" style="padding:0 0 8px">
+                  <span style="font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);font-weight:600">Workspace role</span>
+                </legend>
+                <div class="radios">
+                  <label class="radio-row" for="r-admin">
+                    <input type="radio" id="r-admin" name="role" value="Admin">
+                    <span><b>Admin</b><span>Manages users, roles and workspace settings. 1 user holds this role.</span></span>
+                  </label>
+                  <label class="radio-row" for="r-editor">
+                    <input type="radio" id="r-editor" name="role" value="Editor" checked>
+                    <span><b>Editor</b><span>Creates and publishes content, invites viewers. 3 users hold this role.</span></span>
+                  </label>
+                  <label class="radio-row" for="r-analyst">
+                    <input type="radio" id="r-analyst" name="role" value="Analyst">
+                    <span><b>Analyst</b><span>Read access plus exports and reports. 2 users hold this role.</span></span>
+                  </label>
+                  <label class="radio-row" for="r-viewer">
+                    <input type="radio" id="r-viewer" name="role" value="Viewer">
+                    <span><b>Viewer</b><span>Read access only. 3 users hold this role.</span></span>
+                  </label>
+                </div>
+                <div class="field" style="margin-top:14px;max-width:340px">
+                  <label for="scope">Project scope</label>
+                  <select id="scope" name="scope">
+                    <option selected>Whole workspace</option>
+                    <option>Atlas project only</option>
+                    <option>Billing workspace only</option>
+                  </select>
+                </div>
+                <div style="display:flex;gap:8px;margin-top:14px;align-items:center">
+                  <button class="btn primary" type="button">Save role</button>
+                  <button class="btn" type="button">Cancel</button>
+                  <span class="hint" style="margin-left:auto">Effective from the next SCIM sync.</span>
+                </div>
+              </fieldset>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="perm-h">
+            <div class="panel-head">
+              <h2 id="perm-h">Effective permissions</h2>
+              <span class="meta">1 inherited, 7 from Editor</span>
+            </div>
+            <table class="plain-table">
+              <thead>
+                <tr>
+                  <th scope="col">Permission</th>
+                  <th scope="col">Granted by</th>
+                  <th scope="col">Scope</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><code>content.publish</code></td><td>Editor</td><td>Workspace</td></tr>
+                <tr><td><code>content.archive</code></td><td>Editor</td><td>Workspace</td></tr>
+                <tr><td><code>invites.send</code></td><td>Editor</td><td>Workspace</td></tr>
+                <tr><td><code>users.read</code></td><td>Editor</td><td>Workspace</td></tr>
+                <tr><td><code>reports.view</code></td><td>Editor</td><td>Atlas project</td></tr>
+                <tr><td><code>exports.create</code></td><td>Editor</td><td>Atlas project</td></tr>
+                <tr><td><code>assets.upload</code></td><td>Editor</td><td>Workspace</td></tr>
+                <tr><td><code>audit.read</code></td><td>helm-editors group</td><td>Workspace</td></tr>
+              </tbody>
+            </table>
+          </section>
+
+          <section class="panel" aria-labelledby="sess-h">
+            <div class="panel-head">
+              <h2 id="sess-h">Sessions</h2>
+              <span class="meta">3 devices · 1 current</span>
+              <button class="btn small" type="button" style="margin-left:12px">Sign out other sessions</button>
+            </div>
+            <div class="sessions">
+              <div class="session">
+                <div>
+                  <div class="dev">Chrome 133 on macOS 15</div>
+                  <div class="sub">192.0.2.44 · Helsinki, FI · started 12 Mar 2025, 08:57</div>
+                </div>
+                <div class="right">
+                  <span class="tag-current">Current</span>
+                  <button class="btn small" type="button" disabled>Revoke</button>
+                </div>
+              </div>
+              <div class="session">
+                <div>
+                  <div class="dev">Firefox 136 on Windows 11</div>
+                  <div class="sub">192.0.2.117 · Espoo, FI · started 12 Mar 2025, 11:20</div>
+                </div>
+                <div class="right">
+                  <button class="btn small" type="button">Revoke</button>
+                </div>
+              </div>
+              <div class="session">
+                <div>
+                  <div class="dev">Helm iOS 3.8</div>
+                  <div class="sub">198.51.100.62 · Tampere, FI · started 11 Mar 2025, 19:04</div>
+                </div>
+                <div class="right">
+                  <button class="btn small" type="button">Revoke</button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="act-h">
+            <div class="panel-head">
+              <h2 id="act-h">Activity</h2>
+              <span class="meta">Last 30 days · 6 events</span>
+            </div>
+            <div class="panel-body">
+              <ul class="timeline">
+                <li class="blue">
+                  <div class="what">Exported 412 rows from Billing &rsaquo; Invoices</div>
+                  <div class="when">12 Mar 2025, 13:41 · 192.0.2.44</div>
+                </li>
+                <li>
+                  <div class="what">Signed in with authenticator app</div>
+                  <div class="when">12 Mar 2025, 08:57 · 192.0.2.44</div>
+                </li>
+                <li>
+                  <div class="what">Resent invitation to jon.halvorsen@helmworks.io</div>
+                  <div class="when">11 Mar 2025, 16:18</div>
+                </li>
+                <li>
+                  <div class="what">Changed API key <code>helm-ci</code> scope from write to read-only</div>
+                  <div class="when">10 Mar 2025, 11:47</div>
+                </li>
+                <li>
+                  <div class="what">Enrolled authenticator app and enabled MFA</div>
+                  <div class="when">04 Mar 2025, 08:12</div>
+                </li>
+                <li>
+                  <div class="what">Joined workspace from Entra ID group helm-editors</div>
+                  <div class="when">14 Aug 2024, 15:30</div>
+                </li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="panel danger" aria-labelledby="danger-h">
+            <div class="panel-head"><h2 id="danger-h">Danger zone</h2></div>
+            <div class="row">
+              <div><b>Suspend account</b><span>Blocks sign-in immediately. Sessions are revoked and seats are freed at the next billing cycle.</span></div>
+              <div class="act"><button class="btn small" type="button">Suspend</button></div>
+            </div>
+            <div class="row">
+              <div><b>Transfer workspace ownership</b><span>Moves billing and the Owner role to another admin. Only the current Owner (Amara Osei) can do this.</span></div>
+              <div class="act"><button class="btn small" type="button">Transfer</button></div>
+            </div>
+            <div class="row">
+              <div><b>Delete user</b><span>Unavailable: this account is provisioned by SCIM. Deactivate Priya Raman in Entra ID and the account is removed on the next sync at 15 minutes past the hour.</span></div>
+              <div class="act"><button class="btn small danger" type="button" disabled aria-describedby="del-reason">Delete user</button></div>
+            </div>
+          </section>
+          <p class="hint" id="del-reason">Delete is disabled for SCIM-provisioned accounts. Open a request if the account must be erased under a data-subject request.</p>
+
+          <p class="footnote">
+            <span>usr_8841_pr</span>
+            <a href="invites.html">Invitations</a>
+            <a href="roles.html#matrix">What Editor can do</a>
+            <a href="index.html">Back to all users</a>
+          </p>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

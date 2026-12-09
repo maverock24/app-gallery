@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Service detail · payments-gateway · Sentinel Ops</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <nav class="rail" aria-label="Sentinel screens">
+    <div class="rail-mark" aria-hidden="true">◆</div>
+    <a href="index.html" aria-label="Fleet overview" title="Fleet overview">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+    </a>
+    <a href="service.html" aria-current="page" aria-label="Service detail" title="Service detail">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></svg>
+    </a>
+    <a href="incident.html" aria-label="Incident timeline" title="Incident timeline">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.5 21 19.5H3z"/><path d="M12 9.5v4.5"/><path d="M12 17h.01"/></svg>
+    </a>
+    <a href="alerts.html" aria-label="Alert rules" title="Alert rules">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 15V10a6 6 0 1 0-12 0v5l-2 3h16z"/><path d="M10 21h4"/></svg>
+    </a>
+    <div class="rail-foot" aria-hidden="true">v3</div>
+  </nav>
+  <header class="cmdbar">
+    <span class="brand">SENTINEL <span>OPS</span></span>
+    <span class="sep" aria-hidden="true"></span>
+    <div class="field">
+      <label for="env">env</label>
+      <select id="env" aria-label="Environment">
+        <option selected>prod · eu-north-1</option>
+        <option>prod · us-east-1</option>
+        <option>staging · eu-north-1</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="range">range</label>
+      <select id="range" aria-label="Time range">
+        <option>Last 15m</option>
+        <option selected>Last 1h</option>
+        <option>Last 6h</option>
+        <option>Last 24h</option>
+      </select>
+    </div>
+    <div class="search">
+      <label class="sr-only" for="q">Search services, incidents and alert rules</label>
+      <input id="q" type="search" name="q" placeholder="Search services, incidents, rules" autocomplete="off">
+    </div>
+    <button class="btn ghost" type="button" aria-label="Open command palette">⌘K</button>
+    <span class="spacer"></span>
+    <div class="clock" aria-label="Current time">14:32:08 <b>UTC</b></div>
+    <div class="who"><span class="av" aria-hidden="true">AF</span><span>ana.ferreira</span></div>
+    <a class="btn ghost" href="alerts.html#editor">Alert policy</a>
+  </header>
+  <main id="main" class="main">
+    <div class="page-hd">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Fleet</a> <span aria-hidden="true">/</span> payments-gateway</nav>
+        <h1>payments-gateway <span class="pill crit">critical</span></h1>
+      </div>
+      <span class="spacer"></span>
+      <span class="stamp">owner payments-platform · on-call Marcus Webb</span>
+      <button class="btn" type="button" disabled title="Change freeze until 16:00 UTC">Deploy</button>
+      <button class="btn" type="button">Silence alerts</button>
+      <a class="btn primary" href="incident.html">INC-4471</a>
+    </div>
+
+    <div class="meta-strip" aria-label="Service metadata">
+      <span>version <b>v3.08.2</b></span>
+      <span>runtime <b>go1.23</b></span>
+      <span>instances <b>8</b></span>
+      <span>region <b>eu-north-1</b></span>
+      <span>tier <b>1</b></span>
+      <span>last deploy <b>14:12 UTC</b></span>
+    </div>
+
+    <section class="kpis" aria-label="Health metrics">
+      <article class="kpi crit">
+        <div class="k">5xx ratio</div>
+        <div class="v">2.84<small>%</small></div>
+        <div class="d">SLO 0.5% · budget exhausted</div>
+      </article>
+      <article class="kpi warn">
+        <div class="k">p95 latency</div>
+        <div class="v">312<small>ms</small></div>
+        <div class="d">SLO 400 ms · 1 instance slow</div>
+      </article>
+      <article class="kpi">
+        <div class="k">Requests / sec</div>
+        <div class="v">182</div>
+        <div class="d">10,900 / min across 8 instances</div>
+      </article>
+      <article class="kpi">
+        <div class="k">Saturation</div>
+        <div class="v">71<small>%</small></div>
+        <div class="d">cpu 60% · mem 52% · pools 71%</div>
+      </article>
+    </section>
+
+    <div class="cols wide-left">
+      <div class="stack">
+      <section class="panel" aria-labelledby="err-h">
+        <div class="panel-hd">
+          <h2 id="err-h">5xx ratio · last 60 min</h2>
+          <div class="tools">
+            <div class="seg" role="group" aria-label="Chart range">
+              <button type="button" aria-pressed="true">1h</button>
+              <button type="button" aria-pressed="false">6h</button>
+              <button type="button" aria-pressed="false">24h</button>
+            </div>
+          </div>
+        </div>
+        <div class="panel-bd">
+          <svg class="chart tall" viewBox="0 0 640 112" role="img" aria-label="Area chart of payments-gateway 5xx ratio rising from 0.06 percent at 13:32 to 8.42 percent at 13:52, falling to 2.84 percent at 14:32, with a 0.5 percent SLO line">
+            <defs>
+              <linearGradient id="errfill" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#ff5d5d" stop-opacity="0.32"></stop>
+                <stop offset="1" stop-color="#ff5d5d" stop-opacity="0"></stop>
+              </linearGradient>
+            </defs>
+            <line class="grid-line" x1="36" y1="6" x2="636" y2="6"></line>
+            <line class="grid-line" x1="36" y1="36" x2="636" y2="36"></line>
+            <line class="grid-line" x1="36" y1="66" x2="636" y2="66"></line>
+            <line class="grid-line" x1="36" y1="96" x2="636" y2="96"></line>
+            <text class="axis" x="30" y="9" text-anchor="end">9%</text>
+            <text class="axis" x="30" y="39" text-anchor="end">6%</text>
+            <text class="axis" x="30" y="69" text-anchor="end">3%</text>
+            <text class="axis" x="30" y="99" text-anchor="end">0%</text>
+            <line x1="36" y1="91.0" x2="636" y2="91.0" stroke="#f5b544" stroke-width="1" stroke-dasharray="3 3"></line>
+            <text class="axis" x="40" y="88.0" fill="#f5b544">SLO 0.5%</text>
+            <path d="M36.0 95.4 L56.7 95.6 L77.4 95.2 L98.1 95.3 L118.8 95.5 L139.4 95.1 L160.1 94.8 L180.8 92.9 L201.5 81.8 L222.2 58.4 L242.9 34.9 L263.6 11.8 L284.3 12.4 L305.0 16.6 L325.7 14.2 L346.3 19.8 L367.0 27.2 L387.7 22.9 L408.4 34.6 L429.1 45.8 L449.8 51.9 L470.5 56.8 L491.2 53.2 L511.9 59.9 L532.6 64.8 L553.2 66.6 L573.9 65.2 L594.6 67.4 L615.3 68.1 L636.0 67.6 L636 96 L36 96 Z" fill="url(#errfill)"></path>
+            <path class="series" d="M36.0 95.4 L56.7 95.6 L77.4 95.2 L98.1 95.3 L118.8 95.5 L139.4 95.1 L160.1 94.8 L180.8 92.9 L201.5 81.8 L222.2 58.4 L242.9 34.9 L263.6 11.8 L284.3 12.4 L305.0 16.6 L325.7 14.2 L346.3 19.8 L367.0 27.2 L387.7 22.9 L408.4 34.6 L429.1 45.8 L449.8 51.9 L470.5 56.8 L491.2 53.2 L511.9 59.9 L532.6 64.8 L553.2 66.6 L573.9 65.2 L594.6 67.4 L615.3 68.1 L636.0 67.6" stroke="#ff5d5d"></path>
+          </svg>
+          <div class="xaxis" aria-hidden="true"><span>13:32</span><span>13:44</span><span>13:56</span><span>14:08</span><span>14:20</span><span>14:32</span></div>
+          <div class="legend" style="margin-top:6px">
+            <span><i style="background:#ff5d5d"></i>5xx ratio</span>
+            <span><i style="background:#f5b544"></i>SLO threshold 0.5%</span>
+            <span class="dim">mitigation at 14:04, noted by Marcus Webb</span>
+          </div>
+        </div>
+        <div class="panel-ft"><span>peak 8.42% at 13:52</span><span class="spacer"></span><a href="incident.html">Open INC-4471 timeline</a></div>
+      </section>
+
+      <section class="panel" aria-labelledby="hot-h">
+        <div class="panel-hd"><h2 id="hot-h">Slowest endpoints</h2><span class="stamp">p95, last 15m</span></div>
+        <table class="table">
+          <caption>Share of the 10,900 requests per minute this service receives</caption>
+          <thead>
+            <tr>
+              <th scope="col">Endpoint</th>
+              <th scope="col" class="num">Req / min</th>
+              <th scope="col" class="num">5xx</th>
+              <th scope="col" class="num">p95</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="name">POST /v3/authorise</td>
+              <td class="num">4,180</td>
+              <td class="num trend-up">6.92%</td>
+              <td class="num">1,842 ms</td>
+            </tr>
+            <tr>
+              <td class="name">POST /v3/capture</td>
+              <td class="num">2,240</td>
+              <td class="num">0.44%</td>
+              <td class="num">318 ms</td>
+            </tr>
+            <tr>
+              <td class="name">GET /v3/payment/{id}</td>
+              <td class="num">3,840</td>
+              <td class="num">0.08%</td>
+              <td class="num">210 ms</td>
+            </tr>
+            <tr>
+              <td class="name">POST /v3/refund</td>
+              <td class="num">640</td>
+              <td class="num">1.20%</td>
+              <td class="num">640 ms</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      </div>
+
+      <div class="stack">
+        <section class="panel" aria-labelledby="dep-h">
+          <div class="panel-hd"><h2 id="dep-h">Dependencies</h2><span class="stamp">p95 upstream</span></div>
+          <div>
+            <div class="dep"><span class="nm">ledger-db</span><span class="lat">24 ms</span><span class="pill ok">ok</span></div>
+            <div class="dep"><span class="nm">event-bus</span><span class="lat">12 ms</span><span class="pill ok">ok</span></div>
+            <div class="dep"><span class="nm">auth-service</span><span class="lat">96 ms</span><span class="pill ok">ok</span></div>
+            <div class="dep"><span class="nm">psp-relay-eu</span><span class="lat">1,240 ms</span><span class="pill crit">degraded</span></div>
+            <div class="dep"><span class="nm">notification-worker</span><span class="lat">1,200 ms</span><span class="pill ok">ok</span></div>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="trace-h">
+          <div class="panel-hd"><h2 id="trace-h">Attached traces</h2></div>
+          <div class="panel-bd">
+            <div class="empty">
+              <strong>No trace samples</strong>
+              Sampling was disabled at 14:20 UTC after the cardinality budget was exhausted. Transaction traces for INC-4471 are still held on the collector for 72 hours.
+            </div>
+            <button class="btn" type="button" style="margin-top:8px">Enable sampling</button>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="tail-h">
+          <div class="panel-hd"><h2 id="tail-h">Log tail</h2><span class="live"><span class="live-dot" aria-hidden="true"></span>streaming</span></div>
+          <div class="panel-bd">
+            <div class="busy-note" role="status">attaching to 8 pods…</div>
+            <div class="skel w80" style="margin-top:8px"></div>
+            <div class="skel w60"></div>
+            <div class="skel w80"></div>
+            <div class="skel w40"></div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <section class="panel" aria-labelledby="inst-h">
+      <div class="panel-hd">
+        <h2 id="inst-h">Instances · eu-north-1</h2>
+        <div class="tools"><button class="btn sm" type="button">Restart selected</button><button class="btn sm" type="button">Export CSV</button></div>
+      </div>
+      <table class="table">
+        <caption>Eight pods, rolling deploy v3.08.2 finished at 14:15 UTC</caption>
+        <thead>
+          <tr>
+            <th scope="col">Instance</th>
+            <th scope="col">Zone</th>
+            <th scope="col">State</th>
+            <th scope="col" class="num">CPU</th>
+            <th scope="col" class="num">Memory</th>
+            <th scope="col" class="num">Req / s</th>
+            <th scope="col" class="num">p95</th>
+            <th scope="col">Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="name">pay-gw-7c9f-01</td>
+            <td class="mono dim">eu-north-1a</td>
+            <td><span class="pill ok">running</span></td>
+            <td class="num">62%</td>
+            <td class="num">4.1 GB</td>
+            <td class="num">26</td>
+            <td class="num">296 ms</td>
+            <td><button class="btn sm" type="button">Drain</button></td>
+          </tr>
+          <tr>
+            <td class="name">pay-gw-7c9f-02</td>
+            <td class="mono dim">eu-north-1a</td>
+            <td><span class="pill ok">running</span></td>
+            <td class="num">58%</td>
+            <td class="num">3.9 GB</td>
+            <td class="num">26</td>
+            <td class="num">301 ms</td>
+            <td><button class="btn sm" type="button">Drain</button></td>
+          </tr>
+          <tr>
+            <td class="name">pay-gw-7c9f-03</td>
+            <td class="mono dim">eu-north-1a</td>
+            <td><span class="pill ok">running</span></td>
+            <td class="num">64%</td>
+            <td class="num">4.2 GB</td>
+            <td class="num">25</td>
+            <td class="num">288 ms</td>
+            <td><button class="btn sm" type="button">Drain</button></td>
+          </tr>
+          <tr>
+            <td class="name">pay-gw-7c9f-04</td>
+            <td class="mono dim">eu-north-1b</td>
+            <td><span class="pill crit">degraded</span></td>
+            <td class="num">91%</td>
+            <td class="num">7.6 GB</td>
+            <td class="num">20</td>
+            <td class="num">1842 ms</td>
+            <td><button class="btn sm" type="button">Drain</button></td>
+          </tr>
+          <tr>
+            <td class="name">pay-gw-7c9f-05</td>
+            <td class="mono dim">eu-north-1b</td>
+            <td><span class="pill ok">running</span></td>
+            <td class="num">61%</td>
+            <td class="num">4 GB</td>
+            <td class="num">26</td>
+            <td class="num">294 ms</td>
+            <td><button class="btn sm" type="button">Drain</button></td>
+          </tr>
+          <tr>
+            <td class="name">pay-gw-7c9f-06</td>
+            <td class="mono dim">eu-north-1b</td>
+            <td><span class="pill ok">running</span></td>
+            <td class="num">59%</td>
+            <td class="num">3.8 GB</td>
+            <td class="num">25</td>
+            <td class="num">302 ms</td>
+            <td><button class="btn sm" type="button">Drain</button></td>
+          </tr>
+          <tr>
+            <td class="name">pay-gw-7c9f-07</td>
+            <td class="mono dim">eu-north-1c</td>
+            <td><span class="pill mute">draining</span></td>
+            <td class="num">12%</td>
+            <td class="num">1.1 GB</td>
+            <td class="num">8</td>
+            <td class="num">310 ms</td>
+            <td><button class="btn sm" type="button" disabled title="Instance is already draining">Drain</button></td>
+          </tr>
+          <tr>
+            <td class="name">pay-gw-7c9f-08</td>
+            <td class="mono dim">eu-north-1c</td>
+            <td><span class="pill ok">running</span></td>
+            <td class="num">63%</td>
+            <td class="num">4.1 GB</td>
+            <td class="num">26</td>
+            <td class="num">299 ms</td>
+            <td><button class="btn sm" type="button">Drain</button></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="panel-ft"><span>8 instances · 1 degraded · 1 draining</span><span class="spacer"></span><a href="alerts.html">Rules covering this service</a></div>
+    </section>
+
+    <div class="cols wide-right">
+      <section class="panel" aria-labelledby="dep2-h">
+        <div class="panel-hd"><h2 id="dep2-h">Service ownership</h2></div>
+        <div class="panel-bd">
+          <dl class="kv">
+            <dt>team</dt><dd>payments-platform</dd>
+            <dt>primary on-call</dt><dd>Marcus Webb</dd>
+            <dt>secondary</dt><dd>Priya Raman</dd>
+            <dt>runbook</dt><dd>rb-payments-5xx</dd>
+            <dt>change freeze</dt><dd>today 16:00 UTC</dd>
+          </dl>
+          <button class="btn" type="button" style="margin-top:8px" disabled title="You are not in the payments-platform rotation">Take pager</button>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="deploy-h">
+        <div class="panel-hd"><h2 id="deploy-h">Recent deploys</h2><span class="stamp">main · a1f9c3d</span></div>
+        <table class="table">
+          <caption>Five most recent releases for payments-gateway</caption>
+          <thead>
+            <tr>
+              <th scope="col">Version</th>
+              <th scope="col">Commit</th>
+              <th scope="col">By</th>
+              <th scope="col" class="num">Finished</th>
+              <th scope="col">Result</th>
+            </tr>
+          </thead>
+          <tbody>
+          <tr>
+            <td class="name">v3.08.2</td>
+            <td class="mono dim">a1f9c3d</td>
+            <td>Marcus Webb</td>
+            <td class="num dim">14:12</td>
+            <td><span class="pill ok">succeeded · 3m 12s</span></td>
+          </tr>
+          <tr>
+            <td class="name">v3.08.1</td>
+            <td class="mono dim">7be24a0</td>
+            <td>Priya Raman</td>
+            <td class="num dim">11:48</td>
+            <td><span class="pill ok">succeeded · 2m 54s</span></td>
+          </tr>
+          <tr>
+            <td class="name">v3.08.0</td>
+            <td class="mono dim">4c81ee2</td>
+            <td>Marcus Webb</td>
+            <td class="num dim">09:26</td>
+            <td><span class="pill ok">succeeded · 3m 05s</span></td>
+          </tr>
+          <tr>
+            <td class="name">v3.07.4</td>
+            <td class="mono dim">92fd10b</td>
+            <td>Tomás Vela</td>
+            <td class="num dim">08:03</td>
+            <td><span class="pill crit">rolled back · 1m 41s</span></td>
+          </tr>
+          <tr>
+            <td class="name">v3.07.3</td>
+            <td class="mono dim">1d0ba77</td>
+            <td>Priya Raman</td>
+            <td class="num dim">2025-03-10 22:41</td>
+            <td><span class="pill ok">succeeded · 3m 22s</span></td>
+          </tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+    <p class="stamp">Sentinel Ops · tenant kestrel-prod · data sampled 2025-03-11 14:32:08 UTC · retention 30d</p>
+  </main>
+</body>
+</html>

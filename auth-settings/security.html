@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings: security · Halo Account</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="orb orb-a" aria-hidden="true"></div>
+<div class="orb orb-b" aria-hidden="true"></div>
+
+<div class="shell">
+  <div class="crumbbar">
+    <span class="dot" aria-hidden="true"></span>
+    <a href="signin.html">Halo</a>
+    <span class="sep" aria-hidden="true">/</span>
+    <span>Northlight Studio</span>
+    <span class="sep" aria-hidden="true">/</span>
+    <span>Settings</span>
+    <div class="right">
+      <span style="color:#7cf9d8;">All systems normal</span>
+      <a class="btn btn-ghost btn-sm" href="signin.html">Sign out</a>
+    </div>
+  </div>
+
+  <div class="glass settings">
+    <aside class="side">
+      <div class="brandline">
+        <span class="mark" role="img" aria-label="Halo">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="2.4"/>
+            <circle cx="12" cy="12" r="2.4" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brandname">Halo<span>Account</span></span>
+      </div>
+
+      <div class="who">
+        <span class="avatar" aria-hidden="true">EK</span>
+        <span>
+          <span class="who-name">Emil Karhu</span>
+          <span class="who-mail">northlight.studio</span>
+        </span>
+      </div>
+
+      <nav class="menu" aria-label="Account settings">
+        <p class="menu-title">Configure</p>
+        <a href="profile.html">Profile <span class="kbd">P</span></a>
+        <a href="security.html" aria-current="page">Security <span class="kbd">S</span></a>
+        <a href="notifications.html">Notifications <span class="kbd">N</span></a>
+        <a href="billing.html">Billing <span class="kbd">B</span></a>
+        <p class="menu-title" style="margin-top:14px;">Session</p>
+        <a href="signin.html">Sign in</a>
+        <a href="verify.html">Two-factor</a>
+      </nav>
+
+      <div class="plan-box">
+        <strong><span class="plan-dot" aria-hidden="true"></span>Studio plan</strong>
+        12 of 15 seats · renews 12 Apr 2025<br>
+        nl_studio_8f21
+      </div>
+    </aside>
+
+    <section class="content">
+      <header class="page-head">
+        <div>
+          <h1>Security</h1>
+          <p>Password, second factor, live sessions and API keys for <strong>emil.karhu@northlight.studio</strong>. Changes here apply immediately to every device.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-ghost btn-sm" href="verify.html">Test two-factor</a>
+        </div>
+      </header>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Password</h2>
+            <p class="sub" style="margin:0;">Last changed 11 Feb 2025. A strong password is at least 12 characters and is checked against known breaches.</p>
+          </div>
+          <span class="pill pill-ok">Strong</span>
+        </div>
+
+        <form novalidate>
+          <div class="field">
+            <label for="current-password">Current password</label>
+            <input id="current-password" name="current-password" type="password" value="correct-horse-battery" autocomplete="current-password">
+          </div>
+          <div class="field-pair">
+            <div class="field field-invalid">
+              <label for="new-password">New password</label>
+              <input id="new-password" name="new-password" type="password" value="vaahtera" autocomplete="new-password"
+                     aria-invalid="true" aria-describedby="password-error password-strength">
+              <div class="strength" id="password-strength" aria-hidden="true">
+                <i class="on"></i><i></i><i></i><i></i>
+              </div>
+              <p class="err" id="password-error">
+                <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.4"/>
+                  <path d="M8 4.4v4.4M8 11.4v.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                </svg>
+                Needs 12 characters. This one is 8.
+              </p>
+            </div>
+            <div class="field">
+              <label for="confirm-password">Confirm new password</label>
+              <input id="confirm-password" name="confirm-password" type="password" value="vaahtera" autocomplete="new-password">
+              <p class="hint">Both fields must match.</p>
+            </div>
+          </div>
+          <div class="row-split">
+            <label class="check"><input type="checkbox" name="signout-all"> Sign out of other sessions when saving</label>
+            <button class="btn btn-primary btn-sm" type="submit">Update password</button>
+          </div>
+          <p class="busy" role="status"><span class="spinner" aria-hidden="true"></span> Checking the new password against 1.2 billion breached records…</p>
+        </form>
+      </div>
+
+      <div class="grid2" style="margin-top:16px;">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>Two-factor authentication</h2>
+              <p class="sub" style="margin:0;">Authenticator app · TOTP</p>
+            </div>
+            <span class="pill pill-ok">Enabled</span>
+          </div>
+          <table class="tbl">
+            <caption class="sr-only">Two-factor status</caption>
+            <tbody>
+              <tr><th scope="row">Primary factor</th><td class="mono">Halo Authenticator · iOS</td></tr>
+              <tr><th scope="row">Recovery codes</th><td>8 of 10 unused</td></tr>
+              <tr><th scope="row">Fallback number</th><td class="mono">+358 40 552 0184</td></tr>
+              <tr><th scope="row">Enforced by</th><td>Workspace policy (Owner)</td></tr>
+            </tbody>
+          </table>
+          <div class="section-foot">
+            <button class="btn btn-ghost btn-sm" type="button">View recovery codes</button>
+            <button class="btn btn-ghost btn-sm" type="button" disabled title="Owners cannot disable 2FA while workspace policy enforces it.">Disable 2FA</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Recovery codes</h2>
+          <p class="sub">Each code signs you in once, then stops working. Store them away from this browser.</p>
+          <div class="callout">
+            <p>Two codes were used on 2 Mar 2025 from Tallinn, EE. Regenerate to replace the whole set.</p>
+            <div class="keyline" id="recovery-codes" aria-label="Recovery codes example">halo-4f2c-9b17<span class="dim"> · </span>halo-8d10-3ae6<span class="dim"> · and 6 more</span></div>
+          </div>
+          <div class="section-foot">
+            <button class="btn btn-ghost btn-sm" type="button">Download as text</button>
+            <button class="btn btn-danger btn-sm" type="button">Regenerate codes</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:16px;">
+        <div class="card-head">
+          <div>
+            <h2>Active sessions</h2>
+            <p class="sub" style="margin:0;">Four devices are signed in to this account. Revoking a session takes effect within a minute.</p>
+          </div>
+          <button class="btn btn-ghost btn-sm" type="button">Revoke all others</button>
+        </div>
+        <table class="tbl">
+          <caption class="sr-only">Active sessions, newest first</caption>
+          <thead>
+            <tr>
+              <th scope="col">Device</th>
+              <th scope="col">Location</th>
+              <th scope="col">IP address</th>
+              <th scope="col">Last active</th>
+              <th scope="col"><span class="sr-only">Action</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <span class="device">
+                  <span class="ico" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                      <rect x="1.6" y="2.4" width="12.8" height="8.4" rx="1.4" stroke="#7cf9d8" stroke-width="1.3"/>
+                      <path d="M5 13.4h6" stroke="#7cf9d8" stroke-width="1.3" stroke-linecap="round"/>
+                    </svg>
+                  </span>
+                  MacBook Pro 16 · Safari 18
+                </span>
+              </td>
+              <td>Helsinki, FI</td>
+              <td class="mono">84.248.19.7</td>
+              <td><span class="pill pill-ok">Active now</span></td>
+              <td style="text-align:right;"><button class="btn btn-ghost btn-sm" type="button" disabled title="This is the session you are using.">Revoke</button></td>
+            </tr>
+            <tr>
+              <td>
+                <span class="device">
+                  <span class="ico" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                      <rect x="4" y="1.4" width="8" height="13.2" rx="2" stroke="#8f7cff" stroke-width="1.3"/>
+                      <path d="M7 12.6h2" stroke="#8f7cff" stroke-width="1.3" stroke-linecap="round"/>
+                    </svg>
+                  </span>
+                  iPhone 15 · Halo iOS 4.2
+                </span>
+              </td>
+              <td>Espoo, FI</td>
+              <td class="mono">91.152.204.33</td>
+              <td>2 hours ago</td>
+              <td style="text-align:right;"><button class="btn btn-ghost btn-sm" type="button">Revoke</button></td>
+            </tr>
+            <tr>
+              <td>
+                <span class="device">
+                  <span class="ico" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                      <rect x="1.6" y="2.4" width="12.8" height="8.4" rx="1.4" stroke="#8f7cff" stroke-width="1.3"/>
+                      <path d="M5 13.4h6" stroke="#8f7cff" stroke-width="1.3" stroke-linecap="round"/>
+                    </svg>
+                  </span>
+                  ThinkPad X1 · Firefox 136
+                </span>
+              </td>
+              <td>Tallinn, EE</td>
+              <td class="mono">194.126.80.11</td>
+              <td>8 Mar 2025</td>
+              <td style="text-align:right;"><button class="btn btn-ghost btn-sm" type="button">Revoke</button></td>
+            </tr>
+            <tr>
+              <td>
+                <span class="device">
+                  <span class="ico" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                      <rect x="1.6" y="2.4" width="12.8" height="8.4" rx="1.4" stroke="#8f7cff" stroke-width="1.3"/>
+                      <path d="M5 13.4h6" stroke="#8f7cff" stroke-width="1.3" stroke-linecap="round"/>
+                    </svg>
+                  </span>
+                  MacBook Air · Chrome 134
+                </span>
+              </td>
+              <td>Helsinki, FI</td>
+              <td class="mono">84.248.19.140</td>
+              <td>2 Mar 2025</td>
+              <td style="text-align:right;"><button class="btn btn-ghost btn-sm" type="button">Revoke</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card" style="margin-top:16px;">
+        <div class="card-head">
+          <div>
+            <h2>API keys</h2>
+            <p class="sub" style="margin:0;">Keys inherit the permissions of your owner role. Rotate the pipeline key before 12 Apr 2025.</p>
+          </div>
+          <button class="btn btn-primary btn-sm" type="button" id="create-key">Create key</button>
+        </div>
+
+        <div class="callout" style="margin-bottom:16px;">
+          <p><strong>Copy this key now.</strong> It is shown once and cannot be retrieved later.</p>
+          <div class="keyline">
+            <span id="new-key" class="mono">halo_live_sk_9d42c81b7e04f6a2c53d</span>
+            <button class="btn btn-ghost btn-sm" type="button" id="copy-key" style="margin-left:auto;">Copy</button>
+          </div>
+        </div>
+
+        <table class="tbl">
+          <caption class="sr-only">API keys for Northlight Studio</caption>
+          <thead>
+            <tr>
+              <th scope="col">Name</th>
+              <th scope="col">Key</th>
+              <th scope="col">Created</th>
+              <th scope="col">Last used</th>
+              <th scope="col"><span class="sr-only">Action</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Build pipeline</th>
+              <td class="mono">halo_live_pk_7f31…</td>
+              <td>4 Jan 2025</td>
+              <td>12 minutes ago</td>
+              <td style="text-align:right;"><button class="btn btn-ghost btn-sm" type="button">Revoke</button></td>
+            </tr>
+            <tr>
+              <th scope="row">Zapier bridge</th>
+              <td class="mono">halo_live_sk_9d42…</td>
+              <td>18 Feb 2025</td>
+              <td>3 days ago</td>
+              <td style="text-align:right;"><button class="btn btn-ghost btn-sm" type="button">Revoke</button></td>
+            </tr>
+            <tr>
+              <th scope="row">Read-only analytics</th>
+              <td class="mono">halo_test_rk_1c08…</td>
+              <td>2 Mar 2025</td>
+              <td>Never</td>
+              <td style="text-align:right;"><button class="btn btn-ghost btn-sm" type="button">Revoke</button></td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="hint" style="margin-top:12px;">Three keys active · scoped to nl_studio_8f21 · rotation reminder 12 Apr 2025.</p>
+      </div>
+    </section>
+  </div>
+</div>
+<script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Watchlist · Market Desk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to watchlist manager</a>
+
+  <header class="topbar">
+    <div class="brand">Market<span>Desk</span></div>
+    <form class="sym-search" role="search" onsubmit="return false">
+      <label class="sr-only" for="sym-search">Search symbols</label>
+      <input id="sym-search" type="search" placeholder="Search symbol or name   /" autocomplete="off" data-filter-target=".wl-mgr tbody tr">
+      <button class="btn sm" type="submit">Go</button>
+    </form>
+    <div class="acct">
+      <span class="chip"><span class="lbl">Acct</span> 8841 · MARGIN</span>
+      <span class="chip"><span class="lbl">NAV</span> <strong>819,402.65</strong></span>
+      <div class="clock"><div class="t">15:42:07</div><div class="d">Mon 18 Nov 2024 · UTC</div></div>
+    </div>
+  </header>
+
+  <nav class="tabbar" aria-label="Market Desk screens">
+    <a href="index.html">Overview <span class="kbd">1</span></a>
+    <a href="instrument.html">Instrument <span class="kbd">2</span></a>
+    <a href="watchlist.html" aria-current="page">Watchlist <span class="kbd">3</span></a>
+    <a href="orders.html">Orders <span class="kbd">4</span></a>
+    <a href="positions.html">Positions <span class="kbd">5</span></a>
+    <div class="tab-right">
+      <span class="market-open">US session open</span>
+      <span>12 symbols · 3 alerts</span>
+    </div>
+  </nav>
+
+  <div class="shell">
+    <aside class="watchcol" aria-label="Watchlist">
+      <div class="watchcol-head">
+        <h2>Watchlist · Core</h2>
+        <span class="count">12/12</span>
+      </div>
+      <ul class="wl-list">
+        <li class="wl-item" data-symbol="NVDA NVIDIA">
+          <a class="s" href="instrument.html">NVDA</a>
+          <a class="nm" href="instrument.html">NVIDIA Corp</a>
+          <span class="p">138.42</span><span class="c up">2.84%</span>
+        </li>
+        <li class="wl-item" data-symbol="AAPL Apple">
+          <a class="s" href="instrument.html">AAPL</a>
+          <a class="nm" href="instrument.html">Apple Inc</a>
+          <span class="p">232.17</span><span class="c up">0.61%</span>
+        </li>
+        <li class="wl-item" data-symbol="MSFT Microsoft">
+          <a class="s" href="instrument.html">MSFT</a>
+          <a class="nm" href="instrument.html">Microsoft Corp</a>
+          <span class="p">421.88</span><span class="c down">0.42%</span>
+        </li>
+        <li class="wl-item" data-symbol="TSLA Tesla">
+          <a class="s" href="instrument.html">TSLA</a>
+          <a class="nm" href="instrument.html">Tesla Inc</a>
+          <span class="p">248.09</span><span class="c down">1.87%</span>
+        </li>
+        <li class="wl-item" data-symbol="AMD Advanced Micro Devices">
+          <a class="s" href="instrument.html">AMD</a>
+          <a class="nm" href="instrument.html">Advanced Micro Devices</a>
+          <span class="p">156.34</span><span class="c up">1.12%</span>
+        </li>
+        <li class="wl-item" data-symbol="ASML ASML Holding">
+          <a class="s" href="instrument.html">ASML</a>
+          <a class="nm" href="instrument.html">ASML Holding NV</a>
+          <span class="p">742.90</span><span class="c down">0.68%</span>
+        </li>
+        <li class="wl-item" data-symbol="GOOGL Alphabet">
+          <a class="s" href="instrument.html">GOOGL</a>
+          <a class="nm" href="instrument.html">Alphabet Inc Cl A</a>
+          <span class="p">176.32</span><span class="c up">0.18%</span>
+        </li>
+        <li class="wl-item" data-symbol="META Meta Platforms">
+          <a class="s" href="instrument.html">META</a>
+          <a class="nm" href="instrument.html">Meta Platforms Inc</a>
+          <span class="p">588.14</span><span class="c up">1.42%</span>
+        </li>
+        <li class="wl-item" data-symbol="AVGO Broadcom">
+          <a class="s" href="instrument.html">AVGO</a>
+          <a class="nm" href="instrument.html">Broadcom Inc</a>
+          <span class="p">172.65</span><span class="c up">1.05%</span>
+        </li>
+        <li class="wl-item" data-symbol="SHEL Shell">
+          <a class="s" href="instrument.html">SHEL</a>
+          <a class="nm" href="instrument.html">Shell plc</a>
+          <span class="p">67.18</span><span class="c down">0.24%</span>
+        </li>
+        <li class="wl-item" data-symbol="JPM JPMorgan">
+          <a class="s" href="instrument.html">JPM</a>
+          <a class="nm" href="instrument.html">JPMorgan Chase &amp; Co</a>
+          <span class="p">241.08</span><span class="c down">0.12%</span>
+        </li>
+        <li class="wl-item" data-symbol="UNH UnitedHealth">
+          <a class="s" href="instrument.html">UNH</a>
+          <a class="nm" href="instrument.html">UnitedHealth Group</a>
+          <span class="p">512.44</span><span class="c down">2.31%</span>
+        </li>
+      </ul>
+      <div class="watchcol-foot">
+        <dl>
+          <div class="kv"><dt>Lists</dt><dd>4</dd></div>
+          <div class="kv"><dt>Instruments</dt><dd>18</dd></div>
+          <div class="kv"><dt>Active alerts</dt><dd>3</dd></div>
+        </dl>
+        <a class="manage-link" href="watchlist.html">Manage lists →</a>
+      </div>
+    </aside>
+
+    <main id="main">
+      <div class="page-head">
+        <div>
+          <h1>Watchlist manager</h1>
+          <p class="sub">Core 12 · edited 15:18 UTC · prices delayed 2 min on LSE</p>
+        </div>
+        <div class="head-actions">
+          <button class="btn" type="button" disabled title="No column changes to save">Save layout</button>
+          <a class="btn" href="orders.html">Trade from list</a>
+          <a class="btn primary" href="index.html">Market overview</a>
+        </div>
+      </div>
+
+      <div class="wl-layout">
+        <div>
+          <section class="panel" aria-labelledby="lists-h">
+            <div class="panel-head">
+              <h2 id="lists-h">Lists</h2>
+              <span class="meta">4</span>
+            </div>
+            <ul class="listnav">
+              <li><a href="watchlist.html" aria-current="true"><span>Core 12</span><span class="cnt">12</span></a></li>
+              <li><a href="watchlist.html"><span>Semiconductors</span><span class="cnt">4</span></a></li>
+              <li><a href="watchlist.html"><span>Energy &amp; rates</span><span class="cnt">2</span></a></li>
+              <li><a href="watchlist.html"><span class="zero">Metals &amp; rates</span><span class="cnt">0</span></a></li>
+            </ul>
+            <div class="panel-body" style="border-top:1px solid var(--rule)">
+              <form onsubmit="return false">
+                <label class="field" for="new-list">
+                  <span>New list name</span>
+                  <input id="new-list" type="text" value="Core 12" autocomplete="off">
+                </label>
+                <div style="display:flex;gap:6px;margin-top:8px">
+                  <button class="btn sm primary" type="submit">Create list</button>
+                  <button class="btn sm" type="button" disabled title="System list cannot be deleted">Delete list</button>
+                </div>
+              </form>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="alert-h">
+            <div class="panel-head">
+              <h2 id="alert-h">Alert thresholds</h2>
+              <span class="meta">3 active</span>
+            </div>
+            <div class="panel-body">
+              <div style="display:flex;flex-direction:column;gap:8px;font-size:10px">
+                <div class="kv"><span><b class="mono">NVDA</b> ≥ 140.00</span><span class="badge">ARMED</span></div>
+                <div class="kv"><span><b class="mono">ASML</b> ≤ 745.00</span><span class="badge">ARMED</span></div>
+                <div class="kv"><span><b class="mono">UNH</b> ≤ 515.00</span><span class="badge off">PAUSED</span></div>
+              </div>
+              <div style="display:flex;gap:6px;margin-top:10px">
+                <button class="btn sm" type="button">Edit NVDA alert</button>
+                <button class="btn sm" type="button">Alert log</button>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <div>
+          <section class="panel" aria-labelledby="tbl-h">
+            <div class="panel-head">
+              <h2 id="tbl-h">Core 12 · columns and alerts</h2>
+              <span class="meta">Drag to reorder · new order saved locally</span>
+            </div>
+            <div class="panel-body" style="display:flex;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--rule)">
+              <span class="field-label">Visible columns</span>
+              <label class="col-toggle"><input type="checkbox" checked> Last</label>
+              <label class="col-toggle"><input type="checkbox" checked> Chg%</label>
+              <label class="col-toggle"><input type="checkbox" checked> Volume</label>
+              <label class="col-toggle"><input type="checkbox" checked> Alert</label>
+              <label class="col-toggle"><input type="checkbox"> Market cap</label>
+              <label class="col-toggle"><input type="checkbox"> 52w range</label>
+            </div>
+            <div class="panel-body flush">
+              <table class="wl-mgr">
+                <thead>
+                  <tr>
+                    <th scope="col"><span class="sr-only">Reorder</span></th>
+                    <th scope="col"><span class="sr-only">Select</span></th>
+                    <th scope="col">Symbol</th>
+                    <th scope="col" class="num">Last</th>
+                    <th scope="col" class="num">Chg%</th>
+                    <th scope="col" class="num">Volume</th>
+                    <th scope="col">Alert</th>
+                    <th scope="col"><span class="sr-only">Remove</span></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-symbol="NVDA NVIDIA Corp">
+                    <td><span class="drag" aria-hidden="true">::</span></td>
+                    <td><input type="checkbox" aria-label="Select NVDA" checked></td>
+                    <th scope="row" class="sym-cell"><a href="instrument.html">NVDA</a><span class="sm">NVIDIA Corp</span></th>
+                    <td class="num price">138.42</td>
+                    <td class="num up">2.84%</td>
+                    <td class="num">214.6M</td>
+                    <td><span class="badge">≥ 140.00</span></td>
+                    <td><button class="linkish" type="button" aria-label="Remove NVDA from Core 12">Remove</button></td>
+                  </tr>
+                  <tr data-symbol="AAPL Apple Inc">
+                    <td><span class="drag" aria-hidden="true">::</span></td>
+                    <td><input type="checkbox" aria-label="Select AAPL"></td>
+                    <th scope="row" class="sym-cell"><a href="instrument.html">AAPL</a><span class="sm">Apple Inc</span></th>
+                    <td class="num price">232.17</td>
+                    <td class="num up">0.61%</td>
+                    <td class="num">38.2M</td>
+                    <td><span class="badge off">none</span></td>
+                    <td><button class="linkish" type="button" aria-label="Remove AAPL from Core 12">Remove</button></td>
+                  </tr>
+                  <tr data-symbol="MSFT Microsoft Corp">
+                    <td><span class="drag" aria-hidden="true">::</span></td>
+                    <td><input type="checkbox" aria-label="Select MSFT"></td>
+                    <th scope="row" class="sym-cell"><a href="instrument.html">MSFT</a><span class="sm">Microsoft Corp</span></th>
+                    <td class="num price">421.88</td>
+                    <td class="num down">0.42%</td>
+                    <td class="num">19.4M</td>
+                    <td><span class="badge off">none</span></td>
+                    <td><button class="linkish" type="button" aria-label="Remove MSFT from Core 12">Remove</button></td>
+                  </tr>
+                  <tr data-symbol="TSLA Tesla Inc">
+                    <td><span class="drag" aria-hidden="true">::</span></td>
+                    <td><input type="checkbox" aria-label="Select TSLA"></td>
+                    <th scope="row" class="sym-cell"><a href="instrument.html">TSLA</a><span class="sm">Tesla Inc</span></th>
+                    <td class="num price">248.09</td>
+                    <td class="num down">1.87%</td>
+                    <td class="num">61.7M</td>
+                    <td><span class="badge off">none</span></td>
+                    <td><button class="linkish" type="button" aria-label="Remove TSLA from Core 12">Remove</button></td>
+                  </tr>
+                  <tr data-symbol="AMD Advanced Micro Devices">
+                    <td><span class="drag" aria-hidden="true">::</span></td>
+                    <td><input type="checkbox" aria-label="Select AMD"></td>
+                    <th scope="row" class="sym-cell"><a href="instrument.html">AMD</a><span class="sm">Advanced Micro Devices</span></th>
+                    <td class="num price">156.34</td>
+                    <td class="num up">1.12%</td>
+                    <td class="num">46.2M</td>
+                    <td><span class="badge off">none</span></td>
+                    <td><button class="linkish" type="button" aria-label="Remove AMD from Core 12">Remove</button></td>
+                  </tr>
+                  <tr data-symbol="ASML ASML Holding NV">
+                    <td><span class="drag" aria-hidden="true">::</span></td>
+                    <td><input type="checkbox" aria-label="Select ASML" checked></td>
+                    <th scope="row" class="sym-cell"><a href="instrument.html">ASML</a><span class="sm">ASML Holding NV</span></th>
+                    <td class="num price">742.90</td>
+                    <td class="num down">0.68%</td>
+                    <td class="num">1.3M</td>
+                    <td><span class="badge">≤ 745.00</span></td>
+                    <td><button class="linkish" type="button" aria-label="Remove ASML from Core 12">Remove</button></td>
+                  </tr>
+                  <tr data-symbol="GOOGL Alphabet Inc">
+                    <td><span class="drag" aria-hidden="true">::</span></td>
+                    <td><input type="checkbox" aria-label="Select GOOGL"></td>
+                    <th scope="row" class="sym-cell"><a href="instrument.html">GOOGL</a><span class="sm">Alphabet Inc Cl A</span></th>
+                    <td class="num price">176.32</td>
+                    <td class="num up">0.18%</td>
+                    <td class="num">21.8M</td>
+                    <td><span class="badge off">none</span></td>
+                    <td><button class="linkish" type="button" aria-label="Remove GOOGL from Core 12">Remove</button></td>
+                  </tr>
+                  <tr data-symbol="META Meta Platforms Inc">
+                    <td><span class="drag" aria-hidden="true">::</span></td>
+                    <td><input type="checkbox" aria-label="Select META"></td>
+                    <th scope="row" class="sym-cell"><a href="instrument.html">META</a><span class="sm">Meta Platforms Inc</span></th>
+                    <td class="num price">588.14</td>
+                    <td class="num up">1.42%</td>
+                    <td class="num">18.7M</td>
+                    <td><span class="badge off">none</span></td>
+                    <td><button class="linkish" type="button" aria-label="Remove META from Core 12">Remove</button></td>
+                  </tr>
+                  <tr data-symbol="AVGO Broadcom Inc">
+                    <td><span class="drag" aria-hidden="true">::</span></td>
+                    <td><input type="checkbox" aria-label="Select AVGO"></td>
+                    <th scope="row" class="sym-cell"><a href="instrument.html">AVGO</a><span class="sm">Broadcom Inc</span></th>
+                    <td class="num price">172.65</td>
+                    <td class="num up">1.05%</td>
+                    <td class="num">22.4M</td>
+                    <td><span class="badge off">none</span></td>
+                    <td><button class="linkish" type="button" aria-label="Remove AVGO from Core 12">Remove</button></td>
+                  </tr>
+                  <tr data-symbol="SHEL Shell plc">
+                    <td><span class="drag" aria-hidden="true">::</span></td>
+                    <td><input type="checkbox" aria-label="Select SHEL"></td>
+                    <th scope="row" class="sym-cell"><a href="instrument.html">SHEL</a><span class="sm">Shell plc</span></th>
+                    <td class="num price">67.18</td>
+                    <td class="num down">0.24%</td>
+                    <td class="num">6.8M</td>
+                    <td><span class="badge off">none</span></td>
+                    <td><button class="linkish" type="button" aria-label="Remove SHEL from Core 12">Remove</button></td>
+                  </tr>
+                  <tr data-symbol="JPM JPMorgan Chase">
+                    <td><span class="drag" aria-hidden="true">::</span></td>
+                    <td><input type="checkbox" aria-label="Select JPM"></td>
+                    <th scope="row" class="sym-cell"><a href="instrument.html">JPM</a><span class="sm">JPMorgan Chase &amp; Co</span></th>
+                    <td class="num price">241.08</td>
+                    <td class="num down">0.12%</td>
+                    <td class="num">7.1M</td>
+                    <td><span class="badge off">none</span></td>
+                    <td><button class="linkish" type="button" aria-label="Remove JPM from Core 12">Remove</button></td>
+                  </tr>
+                  <tr data-symbol="UNH UnitedHealth Group">
+                    <td><span class="drag" aria-hidden="true">::</span></td>
+                    <td><input type="checkbox" aria-label="Select UNH"></td>
+                    <th scope="row" class="sym-cell"><a href="instrument.html">UNH</a><span class="sm">UnitedHealth Group</span></th>
+                    <td class="num price">512.44</td>
+                    <td class="num down">2.31%</td>
+                    <td class="num">4.9M</td>
+                    <td><span class="badge off">paused</span></td>
+                    <td><button class="linkish" type="button" aria-label="Remove UNH from Core 12">Remove</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <form class="add-row" onsubmit="return false">
+              <label class="field" for="add-sym">
+                <span>Add symbol</span>
+                <input id="add-sym" type="text" placeholder="e.g. AMD, SHEL, XAU/USD" autocomplete="off" aria-describedby="add-err">
+              </label>
+              <button class="btn primary" type="submit">Add to list</button>
+              <button class="btn" type="button">Import from CSV</button>
+            </form>
+            <div style="padding:0 10px 10px">
+              <div class="msg err" id="add-err" role="alert">
+                <span class="glyph">✕</span>
+                <span><strong>NVDIA is not a listed symbol.</strong> Closest match: NVDA (NVIDIA Corp). Check the ticker and try again.</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="empty-h">
+            <div class="panel-head">
+              <h2 id="empty-h">Metals &amp; rates · empty list</h2>
+              <span class="meta">0 instruments</span>
+            </div>
+            <div class="empty">
+              <div class="big">— EMPTY —</div>
+              <p>This list has no instruments yet. Add XAU/USD, XAG/USD or a government yield to start tracking it.</p>
+              <p><a href="watchlist.html#add-sym">Add the first instrument</a> · <a href="instrument.html">Browse instruments</a></p>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <footer class="statusbar">
+    <span class="conn">CONNECTED</span>
+    <span>ARCA · 14 ms</span>
+    <span>Feed 15:42:07 UTC</span>
+    <span class="warn">LSE delayed 15 min</span>
+    <div class="r">
+      <span>Layout unsaved</span>
+      <button type="button" disabled title="No open orders are selected for cancellation">Cancel all</button>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Browse rooms · Loom Chat</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Loom</a>
+  <button class="ws-switch" type="button">
+    Loom Studio
+    <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="#241d33" stroke-width="1.6" stroke-linecap="round"/></svg>
+  </button>
+
+  <form class="global-search" role="search" action="search.html" method="get">
+    <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6" fill="none" stroke="#756d87" stroke-width="1.6"/><path d="M10.4 10.4L14 14" stroke="#756d87" stroke-width="1.6" stroke-linecap="round"/></svg>
+    <label class="sr-only" for="workspace-search">Search messages, files and people</label>
+    <input id="workspace-search" name="q" type="search" placeholder="Search messages, files, people">
+    <span class="kbd">Ctrl K</span>
+    <button class="go" type="submit">Go</button>
+  </form>
+
+  <div class="top-right">
+    <div class="presence" aria-label="5 teammates online">
+      <span class="ava v1" title="Priya Raman">PR</span>
+      <span class="ava v2" title="Tobias Lindqvist">TL</span>
+      <span class="ava v3" title="Mei Chen">MC</span>
+      <span class="ava v4" title="Amara Osei">AO</span>
+      <span class="ava v5" title="Jonas Weber">JW</span>
+    </div>
+    <button class="icon-btn" type="button" aria-label="Notifications, 4 unread">
+      <svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8a5 5 0 0110 0v3l1.6 2.6H3.4L5 11V8z" fill="none" stroke="#241d33" stroke-width="1.5" stroke-linejoin="round"/><path d="M8.2 16a1.9 1.9 0 003.6 0" fill="none" stroke="#241d33" stroke-width="1.5"/></svg>
+      <span class="dot" aria-hidden="true"></span>
+    </button>
+    <button class="icon-btn" type="button" aria-label="Your account, Rowan Hale">
+      <span class="ava sm me" aria-hidden="true">RH</span>
+    </button>
+  </div>
+</header>
+
+<main class="shell page-shell">
+
+  <nav class="rail" aria-label="Loom workspace">
+    <div class="rail-block">
+      <p class="rail-label">Workspace <span>24</span></p>
+      <a class="nav-link" href="index.html">
+        <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="2" width="12" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5 6h6M5 9h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        Workspace <span class="count">11</span>
+      </a>
+      <a class="nav-link" href="thread.html">
+        <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6" cy="6" r="2.4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2.4 13c0-2 1.6-3.2 3.6-3.2S9.6 11 9.6 13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="6.6" r="1.8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        Thread and members
+      </a>
+      <a class="nav-link" href="search.html">
+        <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10.2 10.2L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        Search
+      </a>
+      <a class="nav-link" href="rooms.html" aria-current="page">
+        <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="3" width="11" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5.5 6.5h5M5.5 9.5h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        Browse rooms
+      </a>
+    </div>
+
+    <div class="rail-block">
+      <p class="rail-label">Pinned rooms <span>2</span></p>
+      <a class="nav-link" href="thread.html"><span class="ava sm v2" aria-hidden="true">#</span> launch-brief</a>
+      <a class="nav-link" href="thread.html"><span class="ava sm v3" aria-hidden="true">#</span> design-crit</a>
+    </div>
+
+    <div class="rail-foot">
+      <p class="rail-member"><span class="ava sm me" aria-hidden="true">RH</span> Rowan Hale · you</p>
+      <p class="rail-member"><span class="ava sm v1" aria-hidden="true">PR</span> Priya Raman · admin</p>
+      <button class="invite" type="button">+ Invite teammates</button>
+    </div>
+  </nav>
+
+  <div class="page">
+    <div class="page-head">
+      <div>
+        <h1>Browse rooms</h1>
+        <p>6 of 9 rooms joined in Loom Studio · 11 unread across 3 rooms</p>
+      </div>
+      <div class="right">
+        <button class="btn" type="button">Show archived 1</button>
+        <a class="btn" href="index.html">Back to inbox</a>
+      </div>
+    </div>
+
+    <div class="pills" role="group" aria-label="Filter rooms" style="padding:0 0 4px">
+      <button class="pill" type="button" aria-pressed="true">All 9</button>
+      <button class="pill" type="button" aria-pressed="false">Joined 6</button>
+      <button class="pill" type="button" aria-pressed="false">Discover 2</button>
+      <button class="pill" type="button" aria-pressed="false">Archived 1</button>
+    </div>
+
+    <div class="rooms-grid">
+      <article class="room-card">
+        <div class="rc-top"><span class="room-glyph" aria-hidden="true">#</span><h3>#launch-brief</h3></div>
+        <p class="desc">Hero copy, launch dates and the one deck everyone actually reads.</p>
+        <div class="room-meta"><span>12 members</span><span>·</span><span>Updated 09:41</span></div>
+        <div class="rc-foot"><a class="btn" href="thread.html">Open thread</a><span class="joined-tag">Joined</span></div>
+      </article>
+
+      <article class="room-card">
+        <div class="rc-top"><span class="room-glyph g2" aria-hidden="true">#</span><h3>#design-crit</h3></div>
+        <p class="desc">Thursday crits, empty states, and Priya&rsquo;s v4 of everything.</p>
+        <div class="room-meta"><span>9 members</span><span>·</span><span>3 unread</span></div>
+        <div class="rc-foot"><a class="btn" href="thread.html">Open thread</a><span class="joined-tag">Joined</span></div>
+      </article>
+
+      <article class="room-card">
+        <div class="rc-top"><span class="room-glyph g5" aria-hidden="true">#</span><h3>#frontend</h3></div>
+        <p class="desc">Builds, bundle budgets and the clamp hack we finally deleted.</p>
+        <div class="room-meta"><span>14 members</span><span>·</span><span>1 unread</span></div>
+        <div class="rc-foot"><a class="btn" href="thread.html">Open thread</a><span class="joined-tag">Joined</span></div>
+      </article>
+
+      <article class="room-card">
+        <div class="rc-top"><span class="room-glyph g4" aria-hidden="true">#</span><h3>#support-escalations</h3></div>
+        <p class="desc">Tier two queue. Ticket 4471 still needs a second pair of eyes.</p>
+        <div class="room-meta"><span>5 members</span><span>·</span><span>7 unread</span></div>
+        <div class="rc-foot"><a class="btn" href="thread.html">Open thread</a><span class="joined-tag">Joined</span></div>
+      </article>
+
+      <article class="room-card">
+        <div class="rc-top"><span class="room-glyph g3" aria-hidden="true">#</span><h3>#research</h3></div>
+        <p class="desc">Interview transcripts, tagging and the quote bank.</p>
+        <div class="room-meta"><span>6 members</span><span>·</span><span>Updated yesterday</span></div>
+        <div class="rc-foot"><a class="btn" href="thread.html">Open thread</a><span class="joined-tag">Joined</span></div>
+      </article>
+
+      <article class="room-card">
+        <div class="rc-top"><span class="room-glyph g2" aria-hidden="true">#</span><h3>#random</h3></div>
+        <p class="desc">Lunch logistics and the office plant roster.</p>
+        <div class="room-meta"><span>18 members</span><span>·</span><span>Updated Monday</span></div>
+        <div class="rc-foot"><a class="btn" href="thread.html">Open thread</a><span class="joined-tag">Joined</span></div>
+      </article>
+
+      <article class="room-card">
+        <div class="rc-top"><span class="room-glyph g4" aria-hidden="true">#</span><h3>#release-war-room</h3></div>
+        <p class="desc">Open until the 27 March launch date. Status ping daily at 09:30.</p>
+        <div class="room-meta"><span>8 members</span><span>·</span><span>2 guests</span></div>
+        <div class="rc-foot"><button class="btn primary" type="button">Join room</button><button class="btn" type="button">Preview</button></div>
+      </article>
+
+      <article class="room-card">
+        <div class="rc-top"><span class="room-glyph g3" aria-hidden="true">#</span><h3>#brand-voice</h3></div>
+        <p class="desc">Tone of voice, German length limits, the copy deck changelog.</p>
+        <div class="room-meta"><span>11 members</span><span>·</span><span>1 guest</span></div>
+        <div class="rc-foot"><button class="btn primary" type="button">Join room</button><button class="btn" type="button">Preview</button></div>
+      </article>
+
+      <article class="room-card archived">
+        <div class="rc-top"><span class="room-glyph" aria-hidden="true">#</span><h3>#q2-planning</h3></div>
+        <p class="desc">Archived on 28 February when the roadmap moved to Blockboard.</p>
+        <div class="room-meta"><span>Archived</span><span>·</span><span>Read only</span></div>
+        <div class="rc-foot">
+          <button class="btn" type="button" disabled aria-describedby="archived-why">Join room</button>
+          <span class="chip">Read only</span>
+        </div>
+        <p class="field-hint" id="archived-why">Archived rooms cannot be joined or read in this workspace.</p>
+      </article>
+    </div>
+
+    <form class="create-room" action="rooms.html" method="post">
+      <h2>Create a room</h2>
+      <p>Rooms are public to the workspace by default. You can invite guests afterwards.</p>
+      <div class="field">
+        <label for="room-name">Room name</label>
+        <input id="room-name" name="room-name" type="text" value="launch-brief" aria-invalid="true" aria-describedby="room-name-error">
+        <span class="field-error" id="room-name-error" role="alert">#launch-brief already exists. Pick a different name.</span>
+      </div>
+      <div class="field">
+        <label for="room-topic">Topic</label>
+        <input id="room-topic" name="room-topic" type="text" value="Launch comms and dates">
+        <span class="field-ok">Looks good — 28 of 80 characters.</span>
+      </div>
+      <button class="btn primary" type="submit">Create room</button>
+      <button class="btn" type="button" disabled aria-describedby="create-why">Create and invite guests</button>
+      <p class="hint" id="create-why">Guest invitations open once the room exists.</p>
+    </form>
+
+    <p class="page-foot">
+      <span>Showing 9 of 9 rooms</span>
+      <button class="btn" type="button" disabled>Loading more rooms…</button>
+      <a href="search.html" style="margin-left:auto">Search rooms instead</a>
+    </p>
+  </div>
+
+</main>
+</body>
+</html>

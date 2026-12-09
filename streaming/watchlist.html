@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Watchlist · Nocturne</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+
+  <header class="topbar">
+    <a class="brand" href="home.html"><em aria-hidden="true">◆</em> Nocturne</a>
+
+    <nav class="topnav" aria-label="Main">
+      <a href="home.html">Home</a>
+      <a href="title.html">Featured</a>
+      <a href="search.html">Search</a>
+      <a href="watchlist.html" aria-current="page">Watchlist</a>
+    </nav>
+
+    <div class="topbar-right">
+      <form class="nav-search" role="search" action="search.html" method="get">
+        <label class="sr-only" for="nav-q">Search the catalogue</label>
+        <input id="nav-q" name="q" type="search" placeholder="Titles, people, genres">
+        <button type="submit">Go</button>
+      </form>
+      <button class="profile" type="button" aria-label="Your profile, Mira Solberg">M</button>
+    </div>
+  </header>
+
+  <main class="with-bar">
+    <div class="page-head">
+    <p class="eyebrow">Saved titles · <span id="watch-count">8 of 50</span></p>
+    <h1 class="display">Watchlist</h1>
+    <p class="muted" style="max-width:62ch;margin:10px 0 0;">Eight titles saved by Mira Solberg. Two are part-watched, one is downloading for the train.</p>
+    </div>
+
+  <section class="search-results" aria-labelledby="list-title">
+    <h2 id="list-title" class="sr-only">Saved titles</h2>
+
+    <div class="notice" style="margin-bottom:20px;">
+      <span class="kind">Sync</span>
+      <div>
+        <p>Two titles could not be synced with your TV profile at 09:12. They are listed from this device only.</p>
+        <p><button class="btn sm quiet" type="button" style="padding-left:0;">Retry sync</button></p>
+      </div>
+    </div>
+
+    <div class="watch-toolbar">
+      <div class="field" style="min-width:180px;">
+        <label for="w-sort">Sort by</label>
+        <select id="w-sort" name="sort">
+          <option value="added">Recently added</option>
+          <option value="title">Title, A to Z</option>
+          <option value="year">Release year, newest</option>
+          <option value="progress">Progress, unfinished first</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <span id="w-filter-label" style="font-size:10px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:#a89c8b;">Show</span>
+        <div class="chip-row" role="group" aria-labelledby="w-filter-label">
+          <button class="chip" type="button" aria-pressed="true">All 8</button>
+          <button class="chip" type="button" aria-pressed="false">Films</button>
+          <button class="chip" type="button" aria-pressed="false">Series</button>
+          <button class="chip" type="button" aria-pressed="false">Unfinished</button>
+        </div>
+      </div>
+
+      <a class="btn sm push" href="search.html">Browse to add</a>
+    </div>
+
+    <div class="watch-grid" id="watch-grid">
+
+      <article class="watch-item" data-title="The Salt Road" data-year="2023" data-added="2025-12-02" data-progress="62" data-type="film">
+        <a href="title.html">
+          <div class="poster p1">
+            <span class="poster-tag">62% watched</span>
+            <span class="poster-title">The Salt Road</span>
+            <span class="poster-progress" aria-hidden="true"><span style="width:62%"></span></span>
+          </div>
+        </a>
+        <button class="remove" type="button" aria-label="Remove The Salt Road from your watchlist">✕</button>
+        <p class="watch-title"><a href="title.html">The Salt Road</a></p>
+        <p class="watch-meta">Film · 2h 08m · 48 min left<span class="added">Added 2 December</span></p>
+      </article>
+
+      <article class="watch-item" data-title="Harbour Lights" data-year="2019" data-added="2025-12-02" data-progress="40" data-type="series">
+        <a href="title.html">
+          <div class="poster p2">
+            <span class="poster-tag">S2 E4</span>
+            <span class="poster-title">Harbour Lights</span>
+            <span class="poster-progress" aria-hidden="true"><span style="width:40%"></span></span>
+          </div>
+        </a>
+        <button class="remove" type="button" aria-label="Remove Harbour Lights from your watchlist">✕</button>
+        <p class="watch-title"><a href="title.html">Harbour Lights</a></p>
+        <p class="watch-meta">Series · 3 seasons · 31 min left<span class="added">Added 2 December</span></p>
+      </article>
+
+      <article class="watch-item" data-title="Ash &amp; Amber" data-year="2025" data-added="2025-12-04" data-progress="0" data-type="series">
+        <a href="title.html">
+          <div class="poster p14">
+            <span class="poster-tag fresh">New</span>
+            <span class="poster-title">Ash &amp; Amber</span>
+          </div>
+        </a>
+        <button class="remove" type="button" aria-label="Remove Ash and Amber from your watchlist">✕</button>
+        <p class="watch-title"><a href="title.html">Ash &amp; Amber</a></p>
+        <p class="watch-meta">Series · 6 episodes · Not started<span class="added">Added 4 December</span></p>
+      </article>
+
+      <article class="watch-item" data-title="The Long Quiet" data-year="2025" data-added="2025-12-05" data-progress="0" data-type="film">
+        <a href="title.html">
+          <div class="poster p5">
+            <span class="poster-tag">Downloading</span>
+            <span class="poster-title">The Long Quiet</span>
+          </div>
+        </a>
+        <button class="remove" type="button" disabled aria-describedby="dl-note" aria-label="The Long Quiet cannot be removed while downloading">✕</button>
+        <p class="watch-title"><a href="title.html">The Long Quiet</a></p>
+        <p class="watch-meta">Film · 1h 58m · 41% downloaded<span class="added">Added 5 December</span></p>
+      </article>
+
+      <article class="watch-item" data-title="Ten Winters" data-year="2022" data-added="2025-11-21" data-progress="86" data-type="film">
+        <a href="title.html">
+          <div class="poster p4">
+            <span class="poster-tag">86% watched</span>
+            <span class="poster-title">Ten Winters</span>
+            <span class="poster-progress" aria-hidden="true"><span style="width:86%"></span></span>
+          </div>
+        </a>
+        <button class="remove" type="button" aria-label="Remove Ten Winters from your watchlist">✕</button>
+        <p class="watch-title"><a href="title.html">Ten Winters</a></p>
+        <p class="watch-meta">Film · 1h 41m · 14 min left<span class="added">Added 21 November</span></p>
+      </article>
+
+      <article class="watch-item" data-title="The Cartographer's Wife" data-year="2019" data-added="2025-11-28" data-progress="0" data-type="film">
+        <a href="title.html">
+          <div class="poster p10">
+            <span class="poster-tag">Leaving 31 Dec</span>
+            <span class="poster-title">The Cartographer's Wife</span>
+          </div>
+        </a>
+        <button class="remove" type="button" aria-label="Remove The Cartographer's Wife from your watchlist">✕</button>
+        <p class="watch-title"><a href="title.html">The Cartographer's Wife</a></p>
+        <p class="watch-meta">Film · 2h 14m · Not started<span class="added">Added 28 November</span></p>
+      </article>
+
+      <article class="watch-item" data-title="Paper Lanterns" data-year="2024" data-added="2025-11-30" data-progress="0" data-type="film">
+        <a href="title.html">
+          <div class="poster p7">
+            <span class="poster-tag">Film</span>
+            <span class="poster-title">Paper Lanterns</span>
+          </div>
+        </a>
+        <button class="remove" type="button" aria-label="Remove Paper Lanterns from your watchlist">✕</button>
+        <p class="watch-title"><a href="title.html">Paper Lanterns</a></p>
+        <p class="watch-meta">Film · 1h 37m · Not started<span class="added">Added 30 November</span></p>
+      </article>
+
+      <article class="watch-item" data-title="Midnight Clinic" data-year="2023" data-added="2025-11-19" data-progress="0" data-type="series">
+        <a href="title.html">
+          <div class="poster p8">
+            <span class="poster-tag">Series</span>
+            <span class="poster-title">Midnight Clinic</span>
+          </div>
+        </a>
+        <button class="remove" type="button" aria-label="Remove Midnight Clinic from your watchlist">✕</button>
+        <p class="watch-title"><a href="title.html">Midnight Clinic</a></p>
+        <p class="watch-meta">Series · 2 seasons · Not started<span class="added">Added 19 November</span></p>
+      </article>
+
+    </div>
+
+    <div class="watch-aside">
+      <p class="muted" id="dl-note" style="margin:0;font-size:11.5px;">The Long Quiet is downloading for offline viewing. Removal unlocks when the download finishes at 10:34.</p>
+
+      <section class="panel" aria-labelledby="removal-title">
+        <h2 id="removal-title">About removal</h2>
+        <p class="muted" style="margin:0 0 12px;font-size:12.5px;max-width:76ch;">Removing a title clears its download and its progress bar. Your place in a series is kept for 30 days, so you can pick up where you stopped if you add it again. Ratings stay on your profile.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <button class="btn sm" type="button" id="undo-remove" disabled>Undo last removal</button>
+          <button class="btn sm quiet" type="button">Remove all downloads</button>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="removed-title">
+        <h2 id="removed-title">Recently removed</h2>
+        <div class="nothing" style="border:0;padding:6px 0;background:none;">
+          <span class="mark" aria-hidden="true">∅</span>
+          <h3 style="font-size:17px;">Nothing removed this week</h3>
+          <p>Titles you remove land here for seven days, in case you change your mind.</p>
+          <p><a class="btn sm quiet" href="search.html">Find something to save</a></p>
+        </div>
+      </section>
+    </div>
+  </section>
+  </main>
+
+  <footer class="foot">
+    <span>Nocturne · a fictional catalogue</span>
+    <a href="home.html">Home</a>
+    <a href="title.html">Featured</a>
+    <a href="search.html">Search</a>
+    <a href="watchlist.html">Watchlist</a>
+    <span>Design reference, no accounts, no streaming</span>
+  </footer>
+
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <span id="toast-text">Removed from watchlist.</span>
+  <button type="button" id="toast-undo">Undo</button>
+</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>

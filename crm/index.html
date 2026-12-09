@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accounts · Meridian CRM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="wordmark" href="index.html"><span class="mark" aria-hidden="true"></span>Meridian <small>CRM</small></a>
+    <form class="search" role="search" action="index.html" method="get">
+      <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="7" cy="7" r="4.5"></circle><path d="M10.5 10.5 14 14"></path></svg>
+      <label class="sr-only" for="global-q">Search accounts, contacts and deals</label>
+      <input id="global-q" type="search" name="q" placeholder="Search accounts, contacts, deals" autocomplete="off">
+    </form>
+    <span class="spacer"></span>
+    <nav class="util" aria-label="Utilities">
+      <a href="reports.html">Q1 close · 6 days</a>
+      <a href="reports.html#win-rate">Win-rate report</a>
+    </nav>
+    <button class="btn primary" type="button">New account</button>
+    <span class="avatar" title="Signed in as Dana Whitfield">DW</span>
+  </header>
+  <nav class="tabstrip" aria-label="Sections">
+    <a href="index.html" aria-current="page">Accounts</a>
+    <a href="reports.html">Pipeline</a>
+    <div class="tab-meta">
+      <span>FY25 · Q1</span>
+      <span>148 accounts · 62 deals</span>
+    </div>
+  </nav>
+  <main id="main">
+    <div class="wrap">
+      <div class="page-head">
+        <h1>Accounts</h1>
+        <div class="meta">
+          <span>As of 12 Mar 2025, 09:00</span>
+          <span>Pipeline <b>€1,286,950</b></span>
+          <span>Weighted <b>€685,365</b></span>
+        </div>
+      </div>
+
+      <form class="filterbar" action="index.html" method="get" aria-label="Filter accounts">
+        <div class="f">
+          <label class="lbl" for="owner">Owner</label>
+          <select id="owner" name="owner">
+            <option selected>All owners</option>
+            <option>Dana Whitfield</option>
+            <option>Priya Anand</option>
+            <option>Marcus Roe</option>
+            <option>Jonas Berg</option>
+            <option>Sofia Marchetti</option>
+          </select>
+        </div>
+        <div class="f">
+          <label class="lbl" for="stage">Stage</label>
+          <select id="stage" name="stage">
+            <option selected>All stages</option>
+            <option>Discovery</option>
+            <option>Qualified</option>
+            <option>Proposal</option>
+            <option>Negotiation</option>
+            <option>Closed won</option>
+            <option>Closed lost</option>
+          </select>
+        </div>
+        <div class="f">
+          <label class="lbl" for="segment">Segment</label>
+          <select id="segment" name="segment">
+            <option selected>Enterprise and mid-market</option>
+            <option>Enterprise</option>
+            <option>Mid-market</option>
+            <option>Public sector</option>
+          </select>
+        </div>
+        <div class="f grow">
+          <label class="lbl" for="account-q">Search accounts</label>
+          <input id="account-q" type="search" name="q" placeholder="Name, account number or city" value="">
+        </div>
+        <div class="f" style="border-right:0">
+          <span class="lbl" aria-hidden="true">&nbsp;</span>
+          <div style="display:flex;gap:8px">
+            <button class="btn" type="submit">Apply</button>
+            <a class="btn quiet" href="index.html">Reset</a>
+          </div>
+        </div>
+      </form>
+
+      <div class="resultbar">
+        <span><b>12</b> of <b>148</b> accounts</span>
+        <span>Sorted by value, high to low</span>
+        <span class="spacer"></span>
+        <span>0 filters changed</span>
+        <div class="viewtoggle" role="group" aria-label="Layout">
+          <button type="button" aria-pressed="true">List</button>
+          <button type="button" aria-pressed="false">Board</button>
+        </div>
+      </div>
+
+      <div class="bulkbar">
+        <span class="count"><b>0</b> selected</span>
+        <button class="btn sm" type="button" disabled title="Select at least one account first">Assign owner</button>
+        <button class="btn sm" type="button" disabled title="Select at least one account first">Change stage</button>
+        <button class="btn sm" type="button" disabled title="Archiving is restricted to workspace admins">Archive</button>
+        <span class="hint">Select an account to run a bulk action. Changes are written to the activity log.</span>
+      </div>
+
+      <div class="grid">
+        <table class="data">
+          <caption>Accounts in the current filter. Selecting a row enables bulk actions.</caption>
+          <thead>
+            <tr>
+              <th scope="col"><input type="checkbox" aria-label="Select all accounts on this page"></th>
+              <th scope="col"><button class="th-sort" type="button">Account <span aria-hidden="true">↑↓</span></button></th>
+              <th scope="col"><button class="th-sort" type="button">Owner <span aria-hidden="true">↑↓</span></button></th>
+              <th scope="col"><button class="th-sort" type="button">Stage <span aria-hidden="true">↑↓</span></button></th>
+              <th scope="col" class="num" aria-sort="descending"><button class="th-sort" type="button">Annual value <span aria-hidden="true">↓</span></button></th>
+              <th scope="col" class="num"><button class="th-sort" type="button">Close date <span aria-hidden="true">↑↓</span></button></th>
+              <th scope="col" class="num">Last activity</th>
+              <th scope="col"><span class="sr-only">Edit</span></th>
+            </tr>
+          </thead>
+          <tbody>
+          <tr>
+            <td><input type="checkbox" name="account" value="ACC-1042" aria-label="Select Northwind Industrial"></td>
+            <td class="acct"><a href="account.html">Northwind Industrial</a><div class="sub">ACC-1042 · Enterprise</div></td>
+            <td>Dana Whitfield</td>
+            <td><span class="stage negotiation">Negotiation</span></td>
+            <td class="num mono">€184,000</td>
+            <td class="num">28 Mar 2025</td>
+            <td class="num">11 Mar 2025</td>
+            <td><a class="rowlink" href="edit.html">Edit</a></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" name="account" value="ACC-1039" aria-label="Select Kestrel Logistics"></td>
+            <td class="acct"><a href="account.html">Kestrel Logistics</a><div class="sub">ACC-1039 · Enterprise</div></td>
+            <td>Priya Anand</td>
+            <td><span class="stage proposal">Proposal</span></td>
+            <td class="num mono">€96,500</td>
+            <td class="num">24 Mar 2025</td>
+            <td class="num">10 Mar 2025</td>
+            <td><a class="rowlink" href="edit.html">Edit</a></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" name="account" value="ACC-1034" aria-label="Select Halden & Co"></td>
+            <td class="acct"><a href="account.html">Halden & Co</a><div class="sub">ACC-1034 · Enterprise</div></td>
+            <td>Marcus Roe</td>
+            <td><span class="stage qualified">Qualified</span></td>
+            <td class="num mono">€42,000</td>
+            <td class="num">30 Apr 2025</td>
+            <td class="num">09 Mar 2025</td>
+            <td><a class="rowlink" href="edit.html">Edit</a></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" name="account" value="ACC-1031" aria-label="Select Blue Harbor Health"></td>
+            <td class="acct"><a href="account.html">Blue Harbor Health</a><div class="sub">ACC-1031 · Enterprise</div></td>
+            <td>Priya Anand</td>
+            <td><span class="stage negotiation">Negotiation</span></td>
+            <td class="num mono">€212,400</td>
+            <td class="num">21 Mar 2025</td>
+            <td class="num">11 Mar 2025</td>
+            <td><a class="rowlink" href="edit.html">Edit</a></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" name="account" value="ACC-1026" aria-label="Select Tessellate Labs"></td>
+            <td class="acct"><a href="account.html">Tessellate Labs</a><div class="sub">ACC-1026 · Enterprise</div></td>
+            <td>Jonas Berg</td>
+            <td><span class="stage discovery">Discovery</span></td>
+            <td class="num mono">€28,750</td>
+            <td class="num">16 May 2025</td>
+            <td class="num">06 Mar 2025</td>
+            <td><a class="rowlink" href="edit.html">Edit</a></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" name="account" value="ACC-1019" aria-label="Select Orbit Freight"></td>
+            <td class="acct"><a href="account.html">Orbit Freight</a><div class="sub">ACC-1019 · Enterprise</div></td>
+            <td>Dana Whitfield</td>
+            <td><span class="stage won">Closed won</span></td>
+            <td class="num mono">€134,000</td>
+            <td class="num">04 Mar 2025</td>
+            <td class="num">04 Mar 2025</td>
+            <td><a class="rowlink" href="edit.html">Edit</a></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" name="account" value="ACC-1015" aria-label="Select Perrin Foods"></td>
+            <td class="acct"><a href="account.html">Perrin Foods</a><div class="sub">ACC-1015 · Enterprise</div></td>
+            <td>Sofia Marchetti</td>
+            <td><span class="stage proposal">Proposal</span></td>
+            <td class="num mono">€67,200</td>
+            <td class="num">19 Mar 2025</td>
+            <td class="num">10 Mar 2025</td>
+            <td><a class="rowlink" href="edit.html">Edit</a></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" name="account" value="ACC-1011" aria-label="Select Vallila Works"></td>
+            <td class="acct"><a href="account.html">Vallila Works</a><div class="sub">ACC-1011 · Enterprise</div></td>
+            <td>Jonas Berg</td>
+            <td><span class="stage qualified">Qualified</span></td>
+            <td class="num mono">€55,800</td>
+            <td class="num">11 Apr 2025</td>
+            <td class="num">07 Mar 2025</td>
+            <td><a class="rowlink" href="edit.html">Edit</a></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" name="account" value="ACC-1008" aria-label="Select Cobalt Grid Energy"></td>
+            <td class="acct"><a href="account.html">Cobalt Grid Energy</a><div class="sub">ACC-1008 · Enterprise</div></td>
+            <td>Marcus Roe</td>
+            <td><span class="stage negotiation">Negotiation</span></td>
+            <td class="num mono">€310,000</td>
+            <td class="num">31 Mar 2025</td>
+            <td class="num">12 Mar 2025</td>
+            <td><a class="rowlink" href="edit.html">Edit</a></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" name="account" value="ACC-1003" aria-label="Select Sunda Marine"></td>
+            <td class="acct"><a href="account.html">Sunda Marine</a><div class="sub">ACC-1003 · Enterprise</div></td>
+            <td>Sofia Marchetti</td>
+            <td><span class="stage discovery">Discovery</span></td>
+            <td class="num mono">€19,400</td>
+            <td class="num">23 May 2025</td>
+            <td class="num">05 Mar 2025</td>
+            <td><a class="rowlink" href="edit.html">Edit</a></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" name="account" value="ACC-0996" aria-label="Select Arcturus Media"></td>
+            <td class="acct"><a href="account.html">Arcturus Media</a><div class="sub">ACC-0996 · Enterprise</div></td>
+            <td>Dana Whitfield</td>
+            <td><span class="stage lost">Closed lost</span></td>
+            <td class="num mono">€48,000</td>
+            <td class="num">03 Mar 2025</td>
+            <td class="num">03 Mar 2025</td>
+            <td><a class="rowlink" href="edit.html">Edit</a></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" name="account" value="ACC-0991" aria-label="Select Fjordline Analytics"></td>
+            <td class="acct"><a href="account.html">Fjordline Analytics</a><div class="sub">ACC-0991 · Enterprise</div></td>
+            <td>Priya Anand</td>
+            <td><span class="stage proposal">Proposal</span></td>
+            <td class="num mono">€88,900</td>
+            <td class="num">27 Mar 2025</td>
+            <td class="num">11 Mar 2025</td>
+            <td><a class="rowlink" href="edit.html">Edit</a></td>
+          </tr>
+          </tbody>
+        </table>
+        <div class="pagination">
+          <span>Page 1 of 13</span>
+          <span class="rows">
+            <label class="lbl" for="rows">Rows</label>
+            <select id="rows" name="rows">
+              <option selected>25</option>
+              <option>50</option>
+              <option>100</option>
+            </select>
+          </span>
+          <span class="pages">
+            <span class="current" aria-current="page">1</span>
+            <a href="index.html">2</a>
+            <a href="index.html">3</a>
+            <span class="gap">…</span>
+            <a href="index.html">13</a>
+            <a href="index.html">Next</a>
+          </span>
+        </div>
+      </div>
+
+      <p class="footnote">148 accounts include 36 imported from the partner ledger on 27 Feb 2025. Values are annual contract value in euro, excluding VAT. Closed lost accounts stay in the list for 90 days.</p>
+    </div>
+  </main>
+</body>
+</html>

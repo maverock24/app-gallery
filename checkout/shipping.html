@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shipping — Delivery details — Nordhem Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <nav class="topbar__nav" aria-label="Primary">
+      <a href="index.html">Shop</a>
+      <a href="index.html">Journal</a>
+    </nav>
+    <a class="brand" href="index.html">Nordhem <em>Studio</em></a>
+    <div class="topbar__right">
+      <span class="topbar__meta">Malmö · 12 May</span>
+      <a class="bag" href="cart.html">Bag <span class="bag__count">4</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="index.html">Shop</a></li>
+      <li><a href="cart.html">Bag</a></li>
+      <li>Shipping</li>
+    </ol>
+  </nav>
+
+  <ol class="stepper" aria-label="Checkout progress">
+    <li class="is-done"><a href="cart.html">Bag</a></li>
+    <li><a href="shipping.html" aria-current="step">Shipping</a></li>
+    <li><a href="payment.html">Payment</a></li>
+    <li><a href="done.html">Done</a></li>
+  </ol>
+</div>
+
+<main class="wrap main" id="main">
+  <p class="eyebrow">Checkout · step 02</p>
+  <h1 style="font-size:48px">Where should it go?</h1>
+  <p class="lede" style="max-width:52ch;margin-top:14px">Delivery inside Sweden takes 2–4 working days. We pack orders on Tuesdays and Fridays from the Malmö studio.</p>
+
+  <div class="split--checkout split" style="margin-top:40px">
+    <form aria-labelledby="address-heading" novalidate>
+      <h2 id="address-heading" style="font-size:24px;margin-bottom:6px">Delivery address</h2>
+      <p class="small muted" style="margin:0 0 20px">Signed in as ingrid.lindqvist@fastmail.se · <a href="index.html">Not you?</a></p>
+
+      <div class="form-grid">
+        <div class="field">
+          <label class="form-label" for="first-name">First name</label>
+          <input class="input" id="first-name" name="first-name" type="text" autocomplete="given-name" value="Ingrid">
+        </div>
+        <div class="field">
+          <label class="form-label" for="last-name">Last name</label>
+          <input class="input" id="last-name" name="last-name" type="text" autocomplete="family-name" value="Lindqvist">
+        </div>
+        <div class="field field--wide">
+          <label class="form-label" for="email">Email</label>
+          <input class="input" id="email" name="email" type="email" autocomplete="email" value="ingrid.lindqvist@fastmail.se" aria-describedby="email-hint">
+          <p class="hint" id="email-hint">Order confirmation and tracking go here. No newsletter unless you ask.</p>
+        </div>
+        <div class="field field--wide">
+          <label class="form-label" for="address">Street address</label>
+          <input class="input" id="address" name="address" type="text" autocomplete="street-address" value="Norra Skolgatan 14">
+        </div>
+        <div class="field">
+          <label class="form-label" for="apartment">Apartment, floor <span class="muted" style="text-transform:none;letter-spacing:0">(optional)</span></label>
+          <input class="input" id="apartment" name="apartment" type="text" value="3 tr">
+        </div>
+        <div class="field">
+          <label class="form-label" for="postcode">Postal code</label>
+          <input class="input" id="postcode" name="postcode" type="text" inputmode="numeric" autocomplete="postal-code" value="211 34">
+        </div>
+        <div class="field">
+          <label class="form-label" for="city">City</label>
+          <input class="input" id="city" name="city" type="text" autocomplete="address-level2" value="Malmö">
+        </div>
+        <div class="field">
+          <label class="form-label" for="country">Country</label>
+          <select class="select" id="country" name="country" autocomplete="country-name">
+            <option value="se" selected>Sweden</option>
+            <option value="dk">Denmark</option>
+            <option value="fi">Finland</option>
+            <option value="no">Norway</option>
+          </select>
+        </div>
+        <div class="field field--wide">
+          <label class="form-label" for="phone">Mobile</label>
+          <input class="input" id="phone" name="phone" type="tel" autocomplete="tel" value="+46 70 412 88 03" aria-describedby="phone-hint">
+          <p class="hint" id="phone-hint">The courier sends one SMS on the morning of delivery.</p>
+        </div>
+      </div>
+
+      <fieldset style="margin-top:38px">
+        <legend class="form-label">Delivery method</legend>
+        <label class="radio-row" for="delivery-home">
+          <input type="radio" id="delivery-home" name="delivery" value="home" checked>
+          <span class="radio-row__body">
+            <span class="radio-row__title"><strong>Home delivery</strong><span>Free</span></span>
+            <span class="radio-row__meta" style="display:block">2–4 working days · arrives 15–17 May · PostNord, to the door</span>
+          </span>
+        </label>
+        <label class="radio-row" for="delivery-express">
+          <input type="radio" id="delivery-express" name="delivery" value="express">
+          <span class="radio-row__body">
+            <span class="radio-row__title"><strong>Express, next working day</strong><span>kr 149</span></span>
+            <span class="radio-row__meta" style="display:block">Order before 14:00 and it leaves Malmö today · arrives 13 May</span>
+          </span>
+        </label>
+        <label class="radio-row" for="delivery-collect">
+          <input type="radio" id="delivery-collect" name="delivery" value="collect">
+          <span class="radio-row__body">
+            <span class="radio-row__title"><strong>Collect at the studio</strong><span>Free</span></span>
+            <span class="radio-row__meta" style="display:block">Friisgatan 8, Malmö · ready in two hours · Tue–Sat, 11:00–18:00</span>
+          </span>
+        </label>
+        <label class="radio-row" data-disabled="true" for="delivery-evening">
+          <input type="radio" id="delivery-evening" name="delivery" value="evening" disabled aria-describedby="evening-note">
+          <span class="radio-row__body">
+            <span class="radio-row__title"><strong>Evening delivery, 18:00–21:00</strong><span>kr 95</span></span>
+            <span class="radio-row__meta" id="evening-note" style="display:block">Not available for 211 34 · evening routes cover central Malmö only</span>
+          </span>
+        </label>
+      </fieldset>
+
+      <p class="busy" style="margin-top:20px"><span class="busy__dot" aria-hidden="true"></span> Checking service for postcode 211 34</p>
+
+      <div style="display:flex;gap:16px;align-items:center;margin-top:30px;flex-wrap:wrap">
+        <a class="btn" href="payment.html">Continue to payment</a>
+        <a class="quiet-link" href="cart.html">Return to bag</a>
+      </div>
+      <p class="small muted" style="margin-top:14px">Delivery abroad is calculated at the next step. Duties are paid by us.</p>
+    </form>
+
+    <aside class="summary" aria-labelledby="order-heading">
+      <h2 id="order-heading" style="font-size:22px;margin-bottom:18px">Order summary</h2>
+      <div style="display:flex;gap:14px;align-items:center;padding-bottom:18px;border-bottom:1px solid var(--line)">
+        <span class="cart-line__thumb thumb--throw" style="width:62px;flex:none" role="img" aria-label="Undyed linen throw, folded"></span>
+        <span class="small">Vass linen throw, Undyed, 130 × 190 cm, × 2<br><span class="muted">Hage mugs × 1 · Skarv board × 1</span></span>
+      </div>
+      <dl style="margin:14px 0 0">
+        <div class="summary__row"><dt>Subtotal · 4 pieces</dt><dd>kr 4 070</dd></div>
+        <div class="summary__row"><dt>Delivery, home</dt><dd>Free</dd></div>
+        <div class="summary__row"><dt>VAT 25% included</dt><dd>kr 814</dd></div>
+        <div class="summary__row summary__row--total"><dt>Total</dt><dd>kr 4 070</dd></div>
+      </dl>
+      <div class="rule" style="margin:22px 0"></div>
+      <h3 style="font-size:16px;margin-bottom:8px">Packed by hand</h3>
+      <p class="small muted" style="margin:0">Each order is wrapped in unbleached paper and tied with jute. If you added a gift note it is written on card and placed on top.</p>
+      <p class="small muted" style="margin-top:18px"><a href="index.html">Read the delivery notes</a></p>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap" style="display:flex;justify-content:space-between;gap:30px;width:100%;align-items:baseline">
+    <span>Nordhem Studio · Friisgatan 8, Malmö</span>
+    <nav aria-label="Footer">
+      <a href="index.html">Shop</a>
+      <a href="cart.html">Bag</a>
+      <a href="shipping.html" aria-current="page">Shipping</a>
+      <a href="payment.html">Payment</a>
+      <a href="done.html">Orders</a>
+    </nav>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

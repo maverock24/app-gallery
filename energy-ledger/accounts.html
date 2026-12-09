@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accounts · Vaasa Energy Ledger</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the account list</a>
+  <div class="sheet">
+
+    <header class="masthead">
+      <div class="mast-brand">
+        <div class="kicker">Internal reporting · copy 3 of 8</div>
+        <h1>Vaasan Energia Oy</h1>
+        <div class="sub">Electricity · district heating · grid services · Business ID 1734567-8</div>
+      </div>
+      <dl class="mast-meta">
+        <dt>Period</dt><dd>01.07.2024 – 30.09.2024</dd>
+        <dt>Printed</dt><dd>04.10.2024 09:14 EEST</dd>
+        <dt>Prepared by</dt><dd>L. Mäkinen</dd>
+        <dt>Page</dt><dd>4 / 4</dd>
+      </dl>
+    </header>
+
+    <nav class="reports" aria-label="Ledger reports">
+      <a href="index.html">Period summary</a>
+      <a href="monthly.html">Monthly ledger</a>
+      <a href="invoices.html">Invoices</a>
+      <a href="accounts.html" aria-current="page">Accounts</a>
+      <span class="spacer"></span>
+      <span class="issue">10 accounts · 46 journals</span>
+    </nav>
+
+    <div class="toolbar">
+      <div class="field">
+        <label for="period">Period</label>
+        <select id="period">
+          <option selected>Q3 2024</option>
+          <option>Q2 2024</option>
+          <option>Q1 2024</option>
+          <option disabled>FY 2024 — not posted</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="basis">Basis</label>
+        <select id="basis">
+          <option selected>Period balance</option>
+          <option>Year to date</option>
+          <option>Budget</option>
+        </select>
+      </div>
+      <div class="push"></div>
+      <span class="note">Chart of accounts 3000–4050</span>
+      <button class="print-btn" type="button" onclick="window.print()">Print accounts</button>
+    </div>
+
+    <main id="main">
+      <div class="report-title">
+        <h2>Accounts</h2>
+        <span class="ref">REF VE-2024-Q3-GL · trial balance · page 4/4</span>
+      </div>
+
+      <section class="panel" aria-labelledby="tb-h">
+        <div class="panel-head">
+          <h3 id="tb-h">Trial balance · 30.09.2024</h3>
+          <span class="meta">period 2024-Q3 · 46 journals posted</span>
+        </div>
+        <div class="panel-body flush">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Code</th>
+                <th scope="col">Account</th>
+                <th scope="col">Type</th>
+                <th scope="col" class="num">Period balance</th>
+                <th scope="col" class="num">Budget</th>
+                <th scope="col" class="num">Variance</th>
+                <th scope="col">Drill</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="code">3000</td>
+                <th scope="row">Electricity sales</th>
+                <td>Revenue</td>
+                <td class="num">4,182,640.00</td>
+                <td class="num">3,980,000.00</td>
+                <td class="num variance-pos">202,640.00</td>
+                <td><a href="accounts.html#acct-3000">Sub-ledger</a></td>
+              </tr>
+              <tr>
+                <td class="code">3010</td>
+                <th scope="row">District heating sales</th>
+                <td>Revenue</td>
+                <td class="num">1,964,320.00</td>
+                <td class="num">2,100,000.00</td>
+                <td class="num variance-neg">135,680.00</td>
+                <td><a href="accounts.html#acct-3010">Sub-ledger</a></td>
+              </tr>
+              <tr>
+                <td class="code">3020</td>
+                <th scope="row">Grid connection fees</th>
+                <td>Revenue</td>
+                <td class="num">486,150.00</td>
+                <td class="num">460,000.00</td>
+                <td class="num variance-pos">26,150.00</td>
+                <td><a href="accounts.html#acct-3020">Sub-ledger</a></td>
+              </tr>
+              <tr>
+                <td class="code">3030</td>
+                <th scope="row">Green certificates</th>
+                <td>Revenue</td>
+                <td class="num">172,480.00</td>
+                <td class="num">150,000.00</td>
+                <td class="num variance-pos">22,480.00</td>
+                <td><a href="accounts.html#acct-3030">Sub-ledger</a></td>
+              </tr>
+              <tr class="strong">
+                <th scope="row" colspan="3">Revenue total · 4 accounts</th>
+                <td class="num">6,805,590.00</td>
+                <td class="num">6,690,000.00</td>
+                <td class="num variance-pos">115,590.00</td>
+                <td></td>
+              </tr>
+              <tr class="selected" id="acct-4000">
+                <td class="code">4000</td>
+                <th scope="row">Fuel &amp; purchased power</th>
+                <td>Cost</td>
+                <td class="num">2,741,880.00</td>
+                <td class="num">2,700,000.00</td>
+                <td class="num variance-neg">41,880.00</td>
+                <td><a href="accounts.html#acct-4000" aria-current="true">Open</a></td>
+              </tr>
+              <tr>
+                <td class="code">4010</td>
+                <th scope="row">Grid tariffs &amp; transmission</th>
+                <td>Cost</td>
+                <td class="num">812,460.00</td>
+                <td class="num">790,000.00</td>
+                <td class="num variance-neg">22,460.00</td>
+                <td><a href="accounts.html#acct-4010">Sub-ledger</a></td>
+              </tr>
+              <tr>
+                <td class="code">4020</td>
+                <th scope="row">Personnel</th>
+                <td>Cost</td>
+                <td class="num">748,220.00</td>
+                <td class="num">760,000.00</td>
+                <td class="num variance-pos">11,780.00</td>
+                <td><a href="accounts.html#acct-4020">Sub-ledger</a></td>
+              </tr>
+              <tr>
+                <td class="code">4030</td>
+                <th scope="row">Maintenance &amp; materials</th>
+                <td>Cost</td>
+                <td class="num">396,140.00</td>
+                <td class="num">420,000.00</td>
+                <td class="num variance-pos">23,860.00</td>
+                <td><a href="accounts.html#acct-4030">Sub-ledger</a></td>
+              </tr>
+              <tr>
+                <td class="code">4040</td>
+                <th scope="row">Depreciation</th>
+                <td>Cost</td>
+                <td class="num">512,700.00</td>
+                <td class="num">512,700.00</td>
+                <td class="num">0.00</td>
+                <td><a href="accounts.html#acct-4040">Journal</a></td>
+              </tr>
+              <tr>
+                <td class="code">4050</td>
+                <th scope="row">Interest &amp; other finance</th>
+                <td>Cost</td>
+                <td class="num">138,960.00</td>
+                <td class="num">130,000.00</td>
+                <td class="num variance-neg">8,960.00</td>
+                <td><a href="accounts.html#acct-4050">Journal</a></td>
+              </tr>
+              <tr class="strong">
+                <th scope="row" colspan="3">Cost total · 6 accounts</th>
+                <td class="num">5,350,360.00</td>
+                <td class="num">5,312,700.00</td>
+                <td class="num variance-neg">37,660.00</td>
+                <td></td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <th scope="row" colspan="3">Trial balance · 10 accounts</th>
+                <td class="num">Debits 5,350,360.00</td>
+                <td class="num">Credits 6,805,590.00</td>
+                <td class="num">Result 1,455,230.00</td>
+                <td></td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </section>
+
+      <div class="grid grid-2">
+        <section class="panel" aria-labelledby="drill-h" id="drill">
+          <div class="panel-head">
+            <h3 id="drill-h">Sub-ledger drilldown · 4000</h3>
+            <span class="meta">5 posted invoices · period 2024-Q3</span>
+          </div>
+          <div class="panel-body">
+            <div class="drill-head">
+              <div>
+                <div class="code-big">4000</div>
+                <div class="name">Fuel &amp; purchased power</div>
+                <div class="footnote">Cost account · VAT excluded · counterparty sub-ledger</div>
+              </div>
+              <div class="bal">
+                <div class="k">Period balance</div>
+                <div class="v">2,741,880.00</div>
+              </div>
+            </div>
+            <table class="ledger-lines">
+              <thead>
+                <tr>
+                  <th scope="col">Invoice</th>
+                  <th scope="col">Date</th>
+                  <th scope="col">Vendor</th>
+                  <th scope="col" class="num">Amount</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>INV-2024-0411</td>
+                  <td>28.09.2024</td>
+                  <td class="desc">Pohjolan Voima Oyj</td>
+                  <td class="num">742,180.00</td>
+                </tr>
+                <tr>
+                  <td>INV-2024-0409</td>
+                  <td>18.09.2024</td>
+                  <td class="desc">EPV Energia Oy</td>
+                  <td class="num">309,300.00</td>
+                </tr>
+                <tr>
+                  <td>INV-2024-0404</td>
+                  <td>30.08.2024</td>
+                  <td class="desc">Pohjolan Voima Oyj</td>
+                  <td class="num">681,450.00</td>
+                </tr>
+                <tr>
+                  <td>INV-2024-0402</td>
+                  <td>08.08.2024</td>
+                  <td class="desc">EPV Energia Oy</td>
+                  <td class="num">296,310.00</td>
+                </tr>
+                <tr>
+                  <td>INV-2024-0399</td>
+                  <td>19.07.2024</td>
+                  <td class="desc">Pohjolan Voima Oyj</td>
+                  <td class="num">712,640.00</td>
+                </tr>
+                <tr class="strong">
+                  <th scope="row" colspan="3">Sub-ledger total · 5 invoices</th>
+                  <td class="num">2,741,880.00</td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="msg warn">
+              <span class="mark">!</span>
+              <span><strong>One invoice is not in this balance.</strong> INV-2024-0419 (EPV, 34,180.00) is held for a volume mismatch and is excluded from account 4000 until it is reconfirmed.</span>
+            </div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap">
+              <a class="btn" href="invoices.html">Open invoices</a>
+              <button class="btn quiet" type="button">Export ledger lines</button>
+              <button class="btn primary" type="button" disabled title="Period 2024-Q3 is locked for posting until 15.10.2024">Post journal</button>
+            </div>
+          </div>
+        </section>
+
+        <div>
+          <section class="panel" aria-labelledby="unposted-h">
+            <div class="panel-head">
+              <h3 id="unposted-h">Unposted journals</h3>
+              <span class="meta">period 2024-Q3</span>
+            </div>
+            <div class="empty">
+              <div class="big">— None —</div>
+              <p>All 46 journals for Q3 2024 are posted and the period is locked. The next posting date is 01.10.2024, in Q4.</p>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="recon-h">
+            <div class="panel-head">
+              <h3 id="recon-h">Sub-ledger reconciliation</h3>
+              <span class="meta">04.10.2024 09:10</span>
+            </div>
+            <div class="panel-body flush">
+              <table class="ledger-lines">
+                <thead>
+                  <tr>
+                    <th scope="col">Account</th>
+                    <th scope="col" class="num">Sub-ledger</th>
+                    <th scope="col">Check</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>4000</td><td class="num">2,741,880.00</td><td><span class="stamp paid">Agrees</span></td></tr>
+                  <tr><td>4010</td><td class="num">812,460.00</td><td><span class="stamp paid">Agrees</span></td></tr>
+                  <tr><td>4020</td><td class="num">748,220.00</td><td><span class="stamp paid">Agrees</span></td></tr>
+                  <tr><td>4030</td><td class="num">396,140.00</td><td><span class="stamp paid">Agrees</span></td></tr>
+                  <tr><td>4040</td><td class="num">—</td><td><span class="stamp open">Journal only</span></td></tr>
+                  <tr><td>4050</td><td class="num">—</td><td><span class="stamp open">Journal only</span></td></tr>
+                </tbody>
+              </table>
+              <div class="panel-body" style="padding-top:6px">
+                <div class="msg info" style="margin:0">
+                  <span class="mark">i</span>
+                  <span>Accounts 4040 and 4050 have no counterparty sub-ledger. Depreciation posts through JE-2024-0178, interest through JE-2024-0186.</span>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <ul class="notes" aria-label="Notes to the accounts">
+        <li><span class="n">1</span><span>Revenue accounts carry credit balances; cost accounts carry debit balances. The result of <b>1,455,230.00</b> is profit before tax.</span></li>
+        <li><span class="n">2</span><span>Variance is favourable less unfavourable: revenue actual less budget, cost budget less actual. Positive is green.</span></li>
+        <li><span class="n">3</span><span>Account 4000 sub-ledger is five invoices totalling <b>2,741,880.00</b>, matching the period summary and the invoice register.</span></li>
+      </ul>
+
+      <div class="colophon">
+        <span>Vaasan Energia Oy · Kirkkopuistikko 12, 65100 Vaasa · +358 6 325 4100</span>
+        <span class="page">2024-Q3 / ACCOUNTS / PAGE 4 OF 4</span>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

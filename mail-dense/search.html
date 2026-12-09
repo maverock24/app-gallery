@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search · Korrespond</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to search results</a>
+
+  <header class="topbar">
+    <a class="wordmark" href="index.html">
+      <span class="mark" aria-hidden="true">K</span>
+      <span class="name">Korrespond</span>
+      <span class="org">Nordwerk Group</span>
+    </a>
+    <form class="qform" role="search" action="search.html" method="get">
+      <label class="sr-only" for="globalq">Search mail, people and attachments</label>
+      <input id="globalq" name="q" type="search" placeholder="Search mail, people, attachments" autocomplete="off">
+      <button type="submit" aria-label="Search">
+        <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>
+      </button>
+    </form>
+    <span class="spacer"></span>
+    <button class="tbtn" type="button">↻ Sync</button>
+    <a class="tbtn primary" href="compose.html">+ New message</a>
+    <button class="tbtn" type="button">Rules</button>
+    <span class="who"><span class="av" aria-hidden="true">EB</span> E. Berg</span>
+  </header>
+
+  <div class="shell">
+    <nav class="rail" aria-label="Mail folders">
+      <div class="rail-group">
+        <p class="rail-label">Mail</p>
+        <a class="navrow" href="index.html">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 5.5 8 10l6-4.5"/><rect x="2" y="3" width="12" height="10" rx="1"/></svg>
+          Inbox <span class="count">8</span>
+        </a>
+        <a class="navrow" href="message.html">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 2h6l3 3v9H4z"/><path d="M6 8h5M6 11h5"/></svg>
+          Message <span class="count">1</span>
+        </a>
+        <a class="navrow" href="compose.html">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 13l1-3 7-7 2 2-7 7z"/><path d="M9.5 4.5 11.5 6.5"/></svg>
+          Compose <span class="count">2</span>
+        </a>
+        <a class="navrow" href="search.html" aria-current="page">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>
+          Search <span class="count">12</span>
+        </a>
+      </div>
+      <div class="rail-sep" aria-hidden="true"></div>
+      <div class="rail-group">
+        <p class="rail-label">Folders</p>
+        <a class="navrow" href="index.html?folder=flagged">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 2v12l4-3 4 3V2z"/></svg>
+          Flagged <span class="count">3</span>
+        </a>
+        <a class="navrow" href="index.html?folder=sent">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 8 14 3l-4 10-2-4z"/></svg>
+          Sent <span class="count">214</span>
+        </a>
+        <a class="navrow" href="index.html?folder=archive">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="12" height="3"/><path d="M3 6v7h10V6"/><path d="M6.5 9h3"/></svg>
+          Archive <span class="count">1,284</span>
+        </a>
+        <a class="navrow" href="index.html?folder=junk">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg>
+          Junk <span class="count">2</span>
+        </a>
+        <a class="navrow" href="index.html?folder=trash">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 4h10M6 4V2h4v2M4.5 4l.5 10h6l.5-10"/></svg>
+          Trash <span class="count">96</span>
+        </a>
+      </div>
+      <div class="rail-sep" aria-hidden="true"></div>
+      <div class="rail-group">
+        <p class="rail-label">Labels</p>
+        <a class="navrow" href="search.html?label=action"><span class="dot" aria-hidden="true"></span> Action <span class="count">6</span></a>
+        <a class="navrow" href="search.html?label=legal">Legal <span class="count">4</span></a>
+        <a class="navrow" href="search.html?label=finance">Finance <span class="count">9</span></a>
+        <a class="navrow" href="search.html?label=people">People <span class="count">2</span></a>
+      </div>
+    </nav>
+
+    <main id="main" class="main">
+      <form class="searchbar" role="search" action="search.html" method="get">
+        <label class="sr-only" for="sq">Search terms</label>
+        <input id="sq" name="q" type="search" value="indemnity" autocomplete="off">
+        <button class="btn primary go" type="submit">Search</button>
+        <button class="btn" type="button">Save this search</button>
+      </form>
+
+      <div class="chiprow">
+        <span class="lbl">Filters</span>
+        <span class="qchip">In: <b>All mail</b><button class="x" type="button" aria-label="Remove filter: All mail">✕</button></span>
+        <span class="qchip">From: <b>M. Sandoval</b><button class="x" type="button" aria-label="Remove filter: from M. Sandoval">✕</button></span>
+        <span class="qchip">Date: <b>last 90 days</b><button class="x" type="button" aria-label="Remove filter: last 90 days">✕</button></span>
+        <span class="qchip">Has: <b>attachment</b><button class="x" type="button" aria-label="Remove filter: has attachment">✕</button></span>
+        <button class="abtn" type="button">+ Add filter</button>
+      </div>
+
+      <div class="searchgrid">
+        <section class="results" aria-label="Search results for indemnity">
+          <div class="group">
+            <h2>Messages <span class="n">3</span></h2>
+            <a class="res" href="message.html">
+              <p class="rt">Re: NDA amendment, supplier 8812</p>
+              <p class="rs">The redline accepts clause 4 but keeps the audit right. On the <mark>indemnity</mark> cap we propose €250,000 with a carve-out for wilful misconduct…</p>
+              <p class="rmeta"><span>M. Sandoval · Legal</span><span>19 Nov 2024, 09:15</span><span>2 attachments</span></p>
+            </a>
+            <a class="res" href="message.html">
+              <p class="rt">Supplier 8812 — contract pack v6</p>
+              <p class="rs">Indemnity wording now follows the group template. Clause 9.2 is unchanged; the <mark>indemnity</mark> schedule is in tab 4 of the pack.</p>
+              <p class="rmeta"><span>M. Sandoval · Legal</span><span>14 Nov 2024, 16:40</span><span>3 attachments</span></p>
+            </a>
+            <a class="res" href="message.html">
+              <p class="rt">Halden Logistics renewal — indemnity wording</p>
+              <p class="rs">They want the mutual <mark>indemnity</mark> removed entirely. I would keep it and offer a lower cap instead. Note to sales is on the file.</p>
+              <p class="rmeta"><span>M. Sandoval · Legal</span><span>12 Nov 2024, 11:02</span><span>no attachment</span></p>
+            </a>
+          </div>
+
+          <div class="group">
+            <h2>People <span class="n">1</span></h2>
+            <a class="res person" href="message.html">
+              <p class="rt">M. Sandoval</p>
+              <p class="rs">Legal counsel · 4 messages mentioning “indemnity” · works in Helsinki, replies within 1 day</p>
+              <p class="rmeta"><span>m.sandoval@nordwerk.group</span><span>ext. 2107</span></p>
+            </a>
+          </div>
+
+          <div class="group">
+            <h2>Attachments <span class="n">2</span></h2>
+            <a class="res" href="message.html">
+              <p class="rt">NDA-amendment-8812.docx</p>
+              <p class="rs">96 KB · Word document · 14 pages · matches “<mark>indemnity</mark>” 9 times</p>
+              <p class="rmeta"><span>19 Nov 2024</span><span>M. Sandoval</span></p>
+            </a>
+            <a class="res" href="message.html">
+              <p class="rt">Redline-8812-v6.docx</p>
+              <p class="rs">88 KB · Word document · 11 pages · matches “<mark>indemnity</mark>” 4 times</p>
+              <p class="rmeta"><span>14 Nov 2024</span><span>M. Sandoval</span></p>
+            </a>
+          </div>
+
+          <div class="group">
+            <h2>Folders <span class="n">0</span></h2>
+            <div class="empty-state">
+              <div class="glyph" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#9a9a9a" stroke-width="1.6">
+                  <path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z"/>
+                </svg>
+              </div>
+              <h3>No folder matches “indemnity”</h3>
+              <p>Folders are named after teams and projects. Try <a href="search.html?label=legal">the Legal label</a> or clear the attachment filter.</p>
+            </div>
+          </div>
+        </section>
+
+        <aside class="advpanel" aria-labelledby="adv-title">
+          <h2 id="adv-title">Advanced filter</h2>
+          <form action="search.html" method="get">
+            <div class="arow">
+              <label for="adv-person">Person</label>
+              <select id="adv-person" name="adv-person">
+                <option selected>M. Sandoval</option>
+                <option>K. Voss</option>
+                <option>T. Okonkwo</option>
+                <option>A. Weber</option>
+              </select>
+            </div>
+            <div class="arow">
+              <label for="adv-op">Matches</label>
+              <select id="adv-op" name="adv-op">
+                <option selected>contains all words</option>
+                <option>contains the phrase</option>
+                <option>contains any word</option>
+                <option disabled>regular expression (licence required)</option>
+              </select>
+            </div>
+            <div class="arow">
+              <label for="adv-after">After</label>
+              <input id="adv-after" name="adv-after" type="date" value="2024-11-12" aria-invalid="true" aria-describedby="date-err">
+            </div>
+            <div class="arow">
+              <label for="adv-before">Before</label>
+              <input id="adv-before" name="adv-before" type="date" value="2024-11-02">
+            </div>
+            <div class="errbox" id="date-err" role="alert">
+              <b>Error</b>
+              <span>“Before” is earlier than “After”. Swap the dates or widen the range.</span>
+            </div>
+            <div class="arow">
+              <label for="adv-size">Size</label>
+              <select id="adv-size" name="adv-size">
+                <option selected>any size</option>
+                <option>under 100 KB</option>
+                <option>100 KB to 5 MB</option>
+                <option>over 5 MB</option>
+              </select>
+            </div>
+            <label class="check"><input type="checkbox"> Include archived mail</label>
+            <label class="check"><input type="checkbox" checked> Has attachment</label>
+            <label class="check"><input type="checkbox"> Include deleted items</label>
+            <div class="advfoot">
+              <button class="btn primary" type="submit">Apply filters</button>
+              <button class="btn" type="reset">Reset</button>
+            </div>
+          </form>
+        </aside>
+      </div>
+
+      <div class="actionstrip">
+        <span class="sel">6 results in 4 groups</span>
+        <button class="abtn" type="button">Export results</button>
+        <button class="abtn" type="button">Create rule from search</button>
+        <button class="abtn" type="button" disabled title="This search has not been saved yet">Delete saved search</button>
+        <span class="spacer"></span>
+        <span class="pager"><span>Search took 0.08 s</span></span>
+      </div>
+      <p class="savednote">Saved searches: <b>NDA redlines</b> · <b>Halden renewal</b> · <b>Unanswered from Legal</b></p>
+    </main>
+  </div>
+</body>
+</html>

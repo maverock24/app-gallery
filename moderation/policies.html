@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Policies · Hype Moderation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to policies</a>
+
+  <header class="hud-top">
+    <a class="logo" href="index.html"><span class="spark" aria-hidden="true"></span>HYPE<b>MOD</b></a>
+    <nav class="tabs" aria-label="Sections">
+      <a href="index.html">Queue <b>6</b></a>
+      <a href="item.html">Review</a>
+      <a href="reports.html">Reports <b>8</b></a>
+      <a href="policies.html" aria-current="page">Policies <b>7</b></a>
+    </nav>
+    <span class="spacer"></span>
+    <div class="keys" role="group" aria-label="Keyboard shortcuts">
+      <span><kbd>A</kbd>approve</span>
+      <span><kbd>R</kbd>remove</span>
+      <span><kbd>J</kbd>next</span>
+      <span><kbd>?</kbd>help</span>
+    </div>
+  </header>
+
+  <div class="strip">
+    <span class="pill-live">LIVE</span>
+    <span>7 policies</span>
+    <span class="on">6 active</span>
+    <span class="warn">1 draft</span>
+    <span class="spacer"></span>
+    <span>rule engine v2.8 · compiled 12 Mar 09:00</span>
+  </div>
+
+  <main class="wrap" id="main">
+    <div class="page-head">
+      <div>
+        <h1>Policies</h1>
+        <div class="sub">7 policies · 6 active · 1 draft · rule engine v2.8 · last publish 04 Mar 2025</div>
+      </div>
+      <div class="right">
+        <button class="btn ghost" type="button">Compare versions</button>
+        <a class="btn cyan" href="index.html">Back to queue</a>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="stack">
+        <div class="tbl-wrap">
+          <table class="hud-table">
+            <caption class="sr">Moderation policies with versions and review dates</caption>
+            <thead>
+              <tr>
+                <th scope="col">Code</th>
+                <th scope="col">Policy</th>
+                <th scope="col">Version</th>
+                <th scope="col">Severity</th>
+                <th scope="col">Reviewers</th>
+                <th scope="col">Updated</th>
+                <th scope="col" class="right">State</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr id="p1">
+                <td class="id">P1</td>
+                <td><a href="item.html">Harassment and threats</a></td>
+                <td class="num">v4.1</td>
+                <td><span class="sev s1">SEV-1</span></td>
+                <td class="num">1</td>
+                <td class="num">04 Mar 2025</td>
+                <td class="right"><span class="state upheld">Active</span></td>
+              </tr>
+              <tr id="p2">
+                <td class="id">P2</td>
+                <td>Hate speech</td>
+                <td class="num">v3.6</td>
+                <td><span class="sev s1">SEV-1</span></td>
+                <td class="num">1</td>
+                <td class="num">27 Feb 2025</td>
+                <td class="right"><span class="state upheld">Active</span></td>
+              </tr>
+              <tr id="p3">
+                <td class="id">P3</td>
+                <td>Medical misinformation</td>
+                <td class="num">v2.2</td>
+                <td><span class="sev s2">SEV-2</span></td>
+                <td class="num">2</td>
+                <td class="num">19 Feb 2025</td>
+                <td class="right"><span class="state upheld">Active</span></td>
+              </tr>
+              <tr id="p4">
+                <td class="id">P4</td>
+                <td>Copyright and audio rights</td>
+                <td class="num">v1.9</td>
+                <td><span class="sev s3">SEV-3</span></td>
+                <td class="num">1</td>
+                <td class="num">12 Feb 2025</td>
+                <td class="right"><span class="state upheld">Active</span></td>
+              </tr>
+              <tr id="p5">
+                <td class="id">P5</td>
+                <td>Spam and link farms</td>
+                <td class="num">v5.0</td>
+                <td><span class="sev s3">SEV-3</span></td>
+                <td class="num">1</td>
+                <td class="num">08 Feb 2025</td>
+                <td class="right"><span class="state upheld">Active</span></td>
+              </tr>
+              <tr id="p6">
+                <td class="id">P6</td>
+                <td>Nudity and sexual content</td>
+                <td class="num">v2.4</td>
+                <td><span class="sev s1">SEV-1</span></td>
+                <td class="num">2</td>
+                <td class="num">21 Jan 2025</td>
+                <td class="right"><span class="state upheld">Active</span></td>
+              </tr>
+              <tr id="p7">
+                <td class="id">P7</td>
+                <td>Self-harm and crisis</td>
+                <td class="num">v2.0</td>
+                <td><span class="sev s1">SEV-1</span></td>
+                <td class="num">2</td>
+                <td class="num">10 Mar 2025</td>
+                <td class="right"><span class="state pending">Draft</span></td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="pager">
+            <span class="num">7 of 7 policies</span>
+            <span>·</span>
+            <span>versions retained for 24 months</span>
+            <div class="pages">
+              <button class="pg" type="button" disabled aria-label="Previous page">‹</button>
+              <button class="pg" type="button" aria-current="true" aria-label="Page 1">1</button>
+              <button class="pg" type="button" disabled aria-label="Next page">›</button>
+            </div>
+          </div>
+        </div>
+
+        <section class="panel" aria-labelledby="list-h">
+          <div class="panel-head">
+            <h2 id="list-h">Policy notes</h2>
+            <span class="meta">owning team: trust and safety</span>
+          </div>
+          <div>
+            <div class="policy">
+              <div class="code">P1</div>
+              <div class="body">
+                <h3>Harassment and threats</h3>
+                <p>Threats of violence, targeted intimidation and sustained dogpiling. Removal plus a 7 day restriction on the first upheld case. Doxxing adjacent detail escalates to legal review.</p>
+                <div class="links"><a href="item.html">Open case HYPE-4821</a><a href="reports.html">Reports citing P1</a></div>
+              </div>
+              <div class="state-col">
+                <div class="ver">v4.1</div>
+                <div class="when">updated 04 Mar 2025</div>
+              </div>
+            </div>
+            <div class="policy">
+              <div class="code">P3</div>
+              <div class="body">
+                <h3>Medical misinformation</h3>
+                <p>Claims that instruct a viewer to stop prescribed treatment require two reviewers. Outbound links to supplement shops add a SEV-2 uplift. Open case HYPE-4815 is waiting on the second reviewer.</p>
+                <div class="links"><a href="item.html">Reviewer view</a><a href="reports.html">Open misinformation reports</a></div>
+              </div>
+              <div class="state-col">
+                <div class="ver">v2.2</div>
+                <div class="when">updated 19 Feb 2025</div>
+              </div>
+            </div>
+            <div class="policy">
+              <div class="code">P5</div>
+              <div class="body">
+                <h3>Spam and link farms</h3>
+                <p>Identical captions across 5 accounts or more are clustered automatically. Clause 5.3 runs the overnight bucket from 00:00 to 06:00 EET and removes link farm posts without a human decision.</p>
+                <div class="links"><a href="index.html">Overnight bucket</a><a href="reports.html">Cluster boost-farm-07</a></div>
+              </div>
+              <div class="state-col">
+                <div class="ver">v5.0</div>
+                <div class="when">updated 08 Feb 2025</div>
+              </div>
+            </div>
+            <div class="policy">
+              <div class="code">P7</div>
+              <div class="body">
+                <h3>Self-harm and crisis</h3>
+                <p>Draft. Adds a crisis resource interstitial instead of automatic removal and routes confirmed cases to the on-call clinician. Awaiting legal sign-off; the rule compiler will not accept it until then.</p>
+                <div class="links"><a href="policies.html#editor">Open draft in editor</a></div>
+              </div>
+              <div class="state-col">
+                <div class="ver">v2.0 · draft</div>
+                <div class="when">10 Mar 2025</div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="stack">
+        <section class="panel" id="editor" aria-labelledby="editor-h">
+          <div class="panel-head">
+            <h2 id="editor-h">Rule editor</h2>
+            <span class="meta">policy 5 · clause 5.3</span>
+          </div>
+          <div class="msg error" role="alert">
+            <span class="tag">Compile error</span>
+            <p>Line 4 uses <b>caption_lenght</b>, which is not a field on the report object. The rule cannot be saved until the typo is fixed.</p>
+          </div>
+          <div class="editor">
+            <div class="row">
+              <div class="f grow">
+                <label for="policy-pick">Policy</label>
+                <select id="policy-pick">
+                  <option selected>P5 · Spam and link farms v5.0</option>
+                  <option>P1 · Harassment and threats v4.1</option>
+                  <option>P3 · Medical misinformation v2.2</option>
+                  <option>P7 · Self-harm and crisis v2.0 draft</option>
+                </select>
+              </div>
+              <div class="f">
+                <label for="rule-sev">Severity on match</label>
+                <select id="rule-sev">
+                  <option>SEV-1</option>
+                  <option>SEV-2</option>
+                  <option selected>SEV-3</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div class="editor" style="border-top:0;padding-top:0">
+            <div class="f">
+              <label for="rule-body">Rule body</label>
+              <textarea id="rule-body" aria-invalid="true" aria-describedby="rule-err" spellcheck="false">when report.reason == "spam"
+  and caption matches free followers pattern
+  and account.age_days &lt; 30
+  and report.caption_lenght &lt; 280
+then action = "remove"
+  and cluster = "boost-farm-07"</textarea>
+              <span class="errline" id="rule-err">line 4: unknown field caption_lenght. Did you mean caption_length?</span>
+            </div>
+            <pre class="rule" aria-label="Compiled rule preview">rule <span class="k">spam_link_farm_07</span> {
+  target  <span class="v">"report"</span>
+  when    reason == <span class="v">"spam"</span> and cluster == <span class="v">"boost-farm-07"</span>
+  field   caption_length
+  action  <span class="v">"remove"</span> severity <span class="v">3</span>
+  bucket  <span class="v">"overnight"</span> 00:00-06:00 EET
+}</pre>
+            <div style="display:flex;gap:8px;margin-top:11px;align-items:center;flex-wrap:wrap">
+              <button class="btn primary" type="button">Validate rule</button>
+              <button class="btn ghost" type="button">Save draft</button>
+              <button class="btn ghost" type="button" disabled aria-describedby="publish-why">Publish</button>
+              <label class="hint" for="shadow" style="display:inline-flex;gap:6px;align-items:center;margin-left:auto">
+                <input type="checkbox" id="shadow" checked>
+                shadow mode
+              </label>
+            </div>
+            <p class="hint" id="publish-why" style="margin-top:8px">Publish is disabled while the rule does not compile. Clause 5.3 also needs a second reviewer on production rules; this rule has 0 of 2 approvals.</p>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="hist-h">
+          <div class="panel-head"><h2 id="hist-h">Version history</h2><span class="meta">P5</span></div>
+          <div class="tbl-wrap" style="border:0;clip-path:none">
+            <table class="hud-table">
+              <thead>
+                <tr>
+                  <th scope="col">Version</th>
+                  <th scope="col">Change</th>
+                  <th scope="col" class="right">Date</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="num">v5.0</td><td>Cluster threshold 8 to 5 accounts</td><td class="right num">08 Feb 2025</td></tr>
+                <tr><td class="num">v4.4</td><td>Overnight bucket window widened</td><td class="right num">17 Jan 2025</td></tr>
+                <tr><td class="num">v4.2</td><td>Link pattern list extended</td><td class="right num">02 Dec 2024</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="panel-body" style="border-top:1px solid var(--edge)">
+            <a class="btn small ghost" href="reports.html">See reports citing P5</a>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <div class="foot">
+      <span>rule engine v2.8</span>
+      <a href="index.html">Queue</a>
+      <a href="item.html">Review item</a>
+      <a href="reports.html">Reports</a>
+      <span>next policy review 01 Apr 2025</span>
+    </div>
+  </main>
+</body>
+</html>

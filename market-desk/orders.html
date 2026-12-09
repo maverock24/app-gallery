@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orders · Market Desk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to order management</a>
+
+  <header class="topbar">
+    <div class="brand">Market<span>Desk</span></div>
+    <form class="sym-search" role="search" onsubmit="return false">
+      <label class="sr-only" for="sym-search">Search symbols</label>
+      <input id="sym-search" type="search" placeholder="Search symbol or name   /" autocomplete="off" data-filter-target=".wl-list .wl-item">
+      <button class="btn sm" type="submit">Go</button>
+    </form>
+    <div class="acct">
+      <span class="chip"><span class="lbl">Acct</span> 8841 · MARGIN</span>
+      <span class="chip"><span class="lbl">NAV</span> <strong>819,402.65</strong></span>
+      <div class="clock"><div class="t">15:42:07</div><div class="d">Mon 18 Nov 2024 · UTC</div></div>
+    </div>
+  </header>
+
+  <nav class="tabbar" aria-label="Market Desk screens">
+    <a href="index.html">Overview <span class="kbd">1</span></a>
+    <a href="instrument.html">Instrument <span class="kbd">2</span></a>
+    <a href="watchlist.html">Watchlist <span class="kbd">3</span></a>
+    <a href="orders.html" aria-current="page">Orders <span class="kbd">4</span></a>
+    <a href="positions.html">Positions <span class="kbd">5</span></a>
+    <div class="tab-right">
+      <span class="market-open">US session open</span>
+      <span>5 working · 4 filled · 1 rejected</span>
+    </div>
+  </nav>
+
+  <div class="shell">
+    <aside class="watchcol" aria-label="Watchlist">
+      <div class="watchcol-head">
+        <h2>Watchlist · Core</h2>
+        <span class="count">12/12</span>
+      </div>
+      <ul class="wl-list">
+        <li class="wl-item" data-symbol="NVDA NVIDIA">
+          <a class="s" href="instrument.html">NVDA</a>
+          <a class="nm" href="instrument.html">NVIDIA Corp</a>
+          <span class="p">138.42</span><span class="c up">2.84%</span>
+        </li>
+        <li class="wl-item" data-symbol="AAPL Apple">
+          <a class="s" href="instrument.html">AAPL</a>
+          <a class="nm" href="instrument.html">Apple Inc</a>
+          <span class="p">232.17</span><span class="c up">0.61%</span>
+        </li>
+        <li class="wl-item" data-symbol="MSFT Microsoft">
+          <a class="s" href="instrument.html">MSFT</a>
+          <a class="nm" href="instrument.html">Microsoft Corp</a>
+          <span class="p">421.88</span><span class="c down">0.42%</span>
+        </li>
+        <li class="wl-item" data-symbol="TSLA Tesla">
+          <a class="s" href="instrument.html">TSLA</a>
+          <a class="nm" href="instrument.html">Tesla Inc</a>
+          <span class="p">248.09</span><span class="c down">1.87%</span>
+        </li>
+        <li class="wl-item" data-symbol="AMD Advanced Micro Devices">
+          <a class="s" href="instrument.html">AMD</a>
+          <a class="nm" href="instrument.html">Advanced Micro Devices</a>
+          <span class="p">156.34</span><span class="c up">1.12%</span>
+        </li>
+        <li class="wl-item" data-symbol="ASML ASML Holding">
+          <a class="s" href="instrument.html">ASML</a>
+          <a class="nm" href="instrument.html">ASML Holding NV</a>
+          <span class="p">742.90</span><span class="c down">0.68%</span>
+        </li>
+        <li class="wl-item" data-symbol="GOOGL Alphabet">
+          <a class="s" href="instrument.html">GOOGL</a>
+          <a class="nm" href="instrument.html">Alphabet Inc Cl A</a>
+          <span class="p">176.32</span><span class="c up">0.18%</span>
+        </li>
+        <li class="wl-item" data-symbol="META Meta Platforms">
+          <a class="s" href="instrument.html">META</a>
+          <a class="nm" href="instrument.html">Meta Platforms Inc</a>
+          <span class="p">588.14</span><span class="c up">1.42%</span>
+        </li>
+        <li class="wl-item" data-symbol="AVGO Broadcom">
+          <a class="s" href="instrument.html">AVGO</a>
+          <a class="nm" href="instrument.html">Broadcom Inc</a>
+          <span class="p">172.65</span><span class="c up">1.05%</span>
+        </li>
+        <li class="wl-item" data-symbol="SHEL Shell">
+          <a class="s" href="instrument.html">SHEL</a>
+          <a class="nm" href="instrument.html">Shell plc</a>
+          <span class="p">67.18</span><span class="c down">0.24%</span>
+        </li>
+        <li class="wl-item" data-symbol="JPM JPMorgan">
+          <a class="s" href="instrument.html">JPM</a>
+          <a class="nm" href="instrument.html">JPMorgan Chase &amp; Co</a>
+          <span class="p">241.08</span><span class="c down">0.12%</span>
+        </li>
+        <li class="wl-item" data-symbol="UNH UnitedHealth">
+          <a class="s" href="instrument.html">UNH</a>
+          <a class="nm" href="instrument.html">UnitedHealth Group</a>
+          <span class="p">512.44</span><span class="c down">2.31%</span>
+        </li>
+      </ul>
+      <div class="watchcol-foot">
+        <dl>
+          <div class="kv"><dt>Open orders</dt><dd>5</dd></div>
+          <div class="kv"><dt>Filled today</dt><dd>4</dd></div>
+          <div class="kv"><dt>Buying power</dt><dd>418,204.55</dd></div>
+        </dl>
+        <a class="manage-link" href="positions.html">View positions →</a>
+      </div>
+    </aside>
+
+    <main id="main">
+      <div class="page-head">
+        <div>
+          <h1>Orders</h1>
+          <p class="sub">Acct 8841 · Mon 18 Nov 2024 · 5 working · 4 filled · 1 rejected</p>
+        </div>
+        <div class="head-actions">
+          <button class="btn" type="button">Cancel selected</button>
+          <button class="btn" type="button" disabled title="Order history export is disabled during the session">Export history</button>
+          <a class="btn primary" href="positions.html">Positions</a>
+        </div>
+      </div>
+
+      <div class="cols cols-orders">
+        <section class="panel" aria-labelledby="orders-h">
+          <div class="panel-head">
+            <h2 id="orders-h">Today's orders</h2>
+            <span class="meta">Route: smart · ARCA default</span>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Order states">
+            <button type="button" role="tab" id="tab-open" aria-controls="panel-open" aria-selected="true" tabindex="0">Open <span class="count">5</span></button>
+            <button type="button" role="tab" id="tab-filled" aria-controls="panel-filled" aria-selected="false" tabindex="-1">Filled <span class="count">4</span></button>
+            <button type="button" role="tab" id="tab-rejected" aria-controls="panel-rejected" aria-selected="false" tabindex="-1">Rejected <span class="count">1</span></button>
+          </div>
+
+          <div class="tabpanel" id="panel-open" role="tabpanel" aria-labelledby="tab-open">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Order</th>
+                  <th scope="col">Time</th>
+                  <th scope="col">Symbol</th>
+                  <th scope="col">Side</th>
+                  <th scope="col" class="num">Qty</th>
+                  <th scope="col" class="num">Filled</th>
+                  <th scope="col" class="num">Limit</th>
+                  <th scope="col">TIF</th>
+                  <th scope="col">Status</th>
+                  <th scope="col"><span class="sr-only">Action</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="mono">ORD-4821</td>
+                  <td class="mono">09:41:22</td>
+                  <td class="sym-cell">NVDA</td>
+                  <td class="up">BUY</td>
+                  <td class="num">300</td>
+                  <td class="num">0</td>
+                  <td class="num price">137.80</td>
+                  <td class="mono">DAY</td>
+                  <td><span class="pill amber">Working</span></td>
+                  <td><button class="btn sm" type="button" aria-label="Cancel order ORD-4821">Cancel</button></td>
+                </tr>
+                <tr>
+                  <td class="mono">ORD-4819</td>
+                  <td class="mono">09:38:05</td>
+                  <td class="sym-cell">ASML</td>
+                  <td class="down">SELL</td>
+                  <td class="num">150</td>
+                  <td class="num">40</td>
+                  <td class="num price">748.50</td>
+                  <td class="mono">DAY</td>
+                  <td><span class="pill amber">Partial</span></td>
+                  <td><button class="btn sm" type="button" aria-label="Cancel order ORD-4819">Cancel</button></td>
+                </tr>
+                <tr>
+                  <td class="mono">ORD-4816</td>
+                  <td class="mono">09:36:41</td>
+                  <td class="sym-cell">AAPL</td>
+                  <td class="down">SELL</td>
+                  <td class="num">200</td>
+                  <td class="num">0</td>
+                  <td class="num price">234.20</td>
+                  <td class="mono">GTC</td>
+                  <td><span class="pill amber">Working</span></td>
+                  <td><button class="btn sm" type="button" aria-label="Cancel order ORD-4816">Cancel</button></td>
+                </tr>
+                <tr>
+                  <td class="mono">ORD-4812</td>
+                  <td class="mono">09:33:19</td>
+                  <td class="sym-cell">MSFT</td>
+                  <td class="up">BUY</td>
+                  <td class="num">100</td>
+                  <td class="num">0</td>
+                  <td class="num price">419.50</td>
+                  <td class="mono">GTC</td>
+                  <td><span class="pill amber">Working</span></td>
+                  <td><button class="btn sm" type="button" aria-label="Cancel order ORD-4812">Cancel</button></td>
+                </tr>
+                <tr>
+                  <td class="mono">ORD-4809</td>
+                  <td class="mono">09:31:56</td>
+                  <td class="sym-cell">TSLA</td>
+                  <td class="up">BUY</td>
+                  <td class="num">250</td>
+                  <td class="num">0</td>
+                  <td class="num price">256.00</td>
+                  <td class="mono">GTC</td>
+                  <td><span class="pill muted">Stop · working</span></td>
+                  <td><button class="btn sm" type="button" aria-label="Cancel order ORD-4809">Cancel</button></td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="imbalance">
+              <span>Working notional <b>276,465.00</b> · 0.06% of ADV</span>
+              <span>Cancels are final once acknowledged</span>
+            </div>
+          </div>
+
+          <div class="tabpanel" id="panel-filled" role="tabpanel" aria-labelledby="tab-filled" hidden>
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Order</th>
+                  <th scope="col">Filled</th>
+                  <th scope="col">Symbol</th>
+                  <th scope="col">Side</th>
+                  <th scope="col" class="num">Qty</th>
+                  <th scope="col" class="num">Avg price</th>
+                  <th scope="col" class="num">Value</th>
+                  <th scope="col">Venue</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="mono">ORD-4803</td>
+                  <td class="mono">10:02:14</td>
+                  <td class="sym-cell">NVDA</td>
+                  <td class="down">SELL</td>
+                  <td class="num">120</td>
+                  <td class="num price">138.61</td>
+                  <td class="num">16,633.20</td>
+                  <td class="mono">ARCX</td>
+                </tr>
+                <tr>
+                  <td class="mono">ORD-4801</td>
+                  <td class="mono">09:32:07</td>
+                  <td class="sym-cell">AAPL</td>
+                  <td class="up">BUY</td>
+                  <td class="num">400</td>
+                  <td class="num price">230.94</td>
+                  <td class="num">92,376.00</td>
+                  <td class="mono">NSDQ</td>
+                </tr>
+                <tr>
+                  <td class="mono">ORD-4798</td>
+                  <td class="mono">09:35:51</td>
+                  <td class="sym-cell">ASML</td>
+                  <td class="up">BUY</td>
+                  <td class="num">150</td>
+                  <td class="num price">742.05</td>
+                  <td class="num">111,307.50</td>
+                  <td class="mono">EDGX</td>
+                </tr>
+                <tr>
+                  <td class="mono">ORD-4795</td>
+                  <td class="mono">09:31:02</td>
+                  <td class="sym-cell">MSFT</td>
+                  <td class="up">BUY</td>
+                  <td class="num">220</td>
+                  <td class="num price">418.02</td>
+                  <td class="num">91,964.40</td>
+                  <td class="mono">BATS</td>
+                </tr>
+                <tr class="row-flagged">
+                  <th scope="row" colspan="6">Total filled value · 4 orders</th>
+                  <td class="num price">312,281.10</td>
+                  <td></td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="imbalance">
+              <span>Fees <b>18.40</b> · net cash <b>−312,262.70</b></span>
+              <span>Settlement T+1 · 19 Nov 2024</span>
+            </div>
+          </div>
+
+          <div class="tabpanel" id="panel-rejected" role="tabpanel" aria-labelledby="tab-rejected" hidden>
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Order</th>
+                  <th scope="col">Time</th>
+                  <th scope="col">Symbol</th>
+                  <th scope="col">Side</th>
+                  <th scope="col" class="num">Qty</th>
+                  <th scope="col" class="num">Limit</th>
+                  <th scope="col">Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="mono">ORD-4823</td>
+                  <td class="mono">09:44:03</td>
+                  <td class="sym-cell">TSLA</td>
+                  <td class="down">SELL</td>
+                  <td class="num">900</td>
+                  <td class="num price">249.10</td>
+                  <td><span class="pill down">Rejected</span></td>
+                </tr>
+                <tr class="reject-reason">
+                  <td colspan="7"><span class="rr">REJECT:</span> Insufficient short locate. 0 of 900 TSLA available to borrow at 09:44 UTC. Reduce the quantity, or ask the desk to source a locate for tomorrow's open. No order was routed and no cancel is required.</td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="imbalance">
+              <span>Reject code <b class="down">LOCATE_UNAVAILABLE</b></span>
+              <span>Desk ext. 4412</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel ticket" aria-labelledby="ticket-h">
+          <div class="panel-head">
+            <h2 id="ticket-h">Order ticket</h2>
+            <span class="meta">Acct 8841 · margin</span>
+          </div>
+          <div class="panel-body">
+            <form onsubmit="return false">
+              <div class="form-grid">
+                <label class="field wide" for="ticket-symbol">
+                  <span>Symbol</span>
+                  <select id="ticket-symbol">
+                    <option data-price="138.42" selected>NVDA · NVIDIA Corp · 138.42</option>
+                    <option data-price="232.17">AAPL · Apple Inc · 232.17</option>
+                    <option data-price="421.88">MSFT · Microsoft Corp · 421.88</option>
+                    <option data-price="742.90">ASML · ASML Holding NV · 742.90</option>
+                    <option data-price="248.09">TSLA · Tesla Inc · 248.09</option>
+                  </select>
+                </label>
+                <div class="field wide">
+                  <span>Side</span>
+                  <div class="seg">
+                    <label class="buy-l"><input type="radio" name="side" value="buy" checked><span>Buy</span></label>
+                    <label class="sell-l"><input type="radio" name="side" value="sell"><span>Sell</span></label>
+                  </div>
+                </div>
+                <label class="field" for="ticket-qty">
+                  <span>Quantity</span>
+                  <input id="ticket-qty" type="number" value="300" min="1" step="1" inputmode="numeric">
+                </label>
+                <label class="field" for="ticket-type">
+                  <span>Order type</span>
+                  <select id="ticket-type">
+                    <option selected>Limit</option>
+                    <option>Market</option>
+                    <option>Stop</option>
+                    <option>Stop limit</option>
+                  </select>
+                </label>
+                <label class="field" for="ticket-limit">
+                  <span>Limit price</span>
+                  <input id="ticket-limit" type="number" value="137.80" step="0.01" inputmode="decimal">
+                </label>
+                <label class="field" for="ticket-tif">
+                  <span>Time in force</span>
+                  <select id="ticket-tif">
+                    <option selected>DAY</option>
+                    <option>GTC</option>
+                    <option>IOC</option>
+                    <option>FOK</option>
+                  </select>
+                </label>
+                <label class="field wide" for="ticket-locate">
+                  <span>Short locate</span>
+                  <select id="ticket-locate">
+                    <option selected>Not required for this side</option>
+                    <option>TSLA · 0 shares available</option>
+                    <option>GME · 0 shares available</option>
+                  </select>
+                </label>
+              </div>
+              <div class="ticket-total">
+                <span>Estimated notional</span>
+                <output id="ticket-est" for="ticket-qty ticket-limit">41,340.00</output>
+              </div>
+              <div class="ticket-total" style="border-top:0;margin-top:0;padding-top:2px">
+                <span>Buying power after</span>
+                <span class="mono">376,864.55</span>
+              </div>
+              <div style="display:flex;gap:6px;margin-top:12px">
+                <button class="btn primary" type="submit" style="flex:1">Submit order</button>
+                <button class="btn" type="button">Preview</button>
+              </div>
+              <div class="ticket-note">
+                Route: SMART · default ARCA · <b>DAY</b> expires 21:00 UTC.
+                Short sales require a locate; TSLA shows <b>0</b> available.
+              </div>
+              <div class="msg warn" style="margin-top:9px">
+                <span class="glyph">!</span>
+                <span><strong>Limit is 0.45% below last.</strong> The order will rest on the bid until the market trades through 137.80.</span>
+              </div>
+              <label class="col-toggle" style="margin-top:10px">
+                <input type="checkbox" disabled title="Extended hours are not enabled for this account">
+                Allow extended-hours routing
+              </label>
+            </form>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <footer class="statusbar">
+    <span class="conn">CONNECTED</span>
+    <span>ARCA · 14 ms</span>
+    <span>Feed 15:42:07 UTC</span>
+    <span class="warn">LSE delayed 15 min</span>
+    <div class="r">
+      <span>Fees today 18.40</span>
+      <button type="button" disabled title="No open orders are selected for cancellation">Cancel all</button>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

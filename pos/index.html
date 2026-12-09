@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Till · Kortteli Bakery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the order</a>
+
+  <header class="topstrip">
+    <a class="brand" href="index.html">
+      <span class="tillno">TILL 3</span>
+      <span class="shop">Kortteli Bakery<span>Katajanokka · Helsinki</span></span>
+    </a>
+    <nav class="topnav" aria-label="Till screens">
+      <a class="navlink" href="index.html" aria-current="page">Till</a>
+      <a class="navlink" href="catalog.html">Catalog</a>
+      <a class="navlink" href="receipt.html">Receipt</a>
+    </nav>
+    <div class="shiftinfo">
+      <div class="block"><b>Shift aamu</b>07:00–15:00</div>
+      <div class="block"><b>Aino Virtanen</b>Operator 118</div>
+      <div class="clock">10:24</div>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <div class="pagehead">
+      <h1>Till</h1>
+      <span class="meta">Order 0118 · 3 lines · 6 items · walk-in customer</span>
+      <span class="spacer"></span>
+      <label for="find" style="font-weight:700;">Find</label>
+      <input id="find" type="search" placeholder="Product name or barcode"
+             style="min-height:56px;min-width:280px;border:2px solid #000;border-radius:6px;padding:0 14px;font:18px var(--sans);background:#fff;color:#000;">
+      <button class="btn" type="button">Scan barcode</button>
+    </div>
+
+    <div class="alert" role="alert">
+      <span class="glyph" aria-hidden="true">!</span>
+      <span>Card terminal 2 is offline. Take cash or MobilePay until 10:55, then tell the duty manager.</span>
+      <button class="btn dark" type="button" style="margin-left:auto;min-height:56px;">Test terminal</button>
+    </div>
+
+    <div class="tillgrid">
+      <section aria-labelledby="products-title">
+        <h2 id="products-title" class="sr-only">Products</h2>
+
+        <div class="catstrip" role="group" aria-label="Product categories">
+          <button class="cat" type="button" aria-pressed="true">All <span class="n">12</span></button>
+          <button class="cat" type="button" aria-pressed="false">Bread <span class="n">3</span></button>
+          <button class="cat" type="button" aria-pressed="false">Pastries <span class="n">4</span></button>
+          <button class="cat" type="button" aria-pressed="false">Drinks <span class="n">3</span></button>
+          <button class="cat" type="button" aria-pressed="false">Seasonal <span class="n">2</span></button>
+        </div>
+
+        <div class="tilegrid">
+          <button class="tile" type="button" aria-label="Add Sourdough loaf, 6 euros 50">
+            <span class="tname">Sourdough loaf</span>
+            <span class="trow"><span class="tprice">€6.50</span><span class="tcat">Bread</span></span>
+          </button>
+          <button class="tile" type="button" aria-label="Add Rye crisp, 5 euros 10">
+            <span class="tname">Rye crisp</span>
+            <span class="trow"><span class="tprice">€5.10</span><span class="tcat">Bread</span></span>
+          </button>
+          <button class="tile" type="button" aria-label="Add Seeded baguette, 4 euros 80">
+            <span class="tname">Seeded baguette</span>
+            <span class="trow"><span class="tprice">€4.80</span><span class="tcat">Bread</span></span>
+          </button>
+
+          <button class="tile" type="button" aria-label="Add Cinnamon bun, 3 euros 90">
+            <span class="tname">Cinnamon bun</span>
+            <span class="trow"><span class="tprice">€3.90</span><span class="tcat">Pastries</span></span>
+          </button>
+          <button class="tile" type="button" aria-label="Add Cardamom pulla, 4 euros 20">
+            <span class="tname">Cardamom pulla</span>
+            <span class="trow"><span class="tprice">€4.20</span><span class="tcat">Pastries</span></span>
+          </button>
+          <button class="tile" type="button" aria-label="Add Blueberry pie slice, 5 euros 80">
+            <span class="tname">Blueberry pie slice</span>
+            <span class="trow"><span class="tprice">€5.80</span><span class="tcat">Pastries</span></span>
+          </button>
+          <button class="tile" type="button" disabled aria-label="Korvapuusti, 5 euros 20, out of stock until tomorrow">
+            <span class="tname">Korvapuusti</span>
+            <span class="trow"><span class="tprice">€5.20</span><span class="oos">Out of stock</span></span>
+          </button>
+
+          <button class="tile" type="button" aria-label="Add Flat white, 4 euros 20">
+            <span class="tname">Flat white</span>
+            <span class="trow"><span class="tprice">€4.20</span><span class="tcat">Drinks</span></span>
+          </button>
+          <button class="tile" type="button" aria-label="Add Filter coffee, 3 euros 20">
+            <span class="tname">Filter coffee</span>
+            <span class="trow"><span class="tprice">€3.20</span><span class="tcat">Drinks</span></span>
+          </button>
+          <button class="tile" type="button" aria-label="Add Oat latte, 4 euros 60">
+            <span class="tname">Oat latte</span>
+            <span class="trow"><span class="tprice">€4.60</span><span class="tcat">Drinks</span></span>
+          </button>
+
+          <button class="tile" type="button" aria-label="Add Salmon sandwich, 8 euros 50">
+            <span class="tname">Salmon sandwich</span>
+            <span class="trow"><span class="tprice">€8.50</span><span class="tcat">Seasonal</span></span>
+          </button>
+          <button class="tile" type="button" aria-label="Add Mushroom soup, 7 euros 20">
+            <span class="tname">Mushroom soup</span>
+            <span class="trow"><span class="tprice">€7.20</span><span class="tcat">Seasonal</span></span>
+          </button>
+        </div>
+
+        <p class="meta" style="margin-top:14px;font-weight:700;">Korvapuusti is out of stock until tomorrow 07:00. The tile stays disabled so nobody sells a bun we do not have.</p>
+      </section>
+
+      <aside class="order" aria-labelledby="order-title">
+        <h2 id="order-title"><span>Order 0118</span><span>10:24</span></h2>
+        <p class="sub">Walk-in · loyalty 4 of 10</p>
+
+        <ul class="lines">
+          <li class="line">
+            <div>
+              <p class="lname">Sourdough loaf</p>
+            </div>
+            <p class="lprice">€13.00</p>
+            <div class="qty">
+              <button class="q" type="button" aria-label="Remove one Sourdough loaf">−</button>
+              <span class="qnum">2</span>
+              <button class="q" type="button" aria-label="Add one Sourdough loaf">+</button>
+              <button class="remove" type="button">Remove line</button>
+            </div>
+          </li>
+          <li class="line">
+            <div>
+              <p class="lname">Cinnamon bun</p>
+            </div>
+            <p class="lprice">€11.70</p>
+            <div class="qty">
+              <button class="q" type="button" aria-label="Remove one Cinnamon bun">−</button>
+              <span class="qnum">3</span>
+              <button class="q" type="button" aria-label="Add one Cinnamon bun">+</button>
+              <button class="remove" type="button">Remove line</button>
+            </div>
+          </li>
+          <li class="line">
+            <div>
+              <p class="lname">Flat white</p>
+            </div>
+            <p class="lprice">€4.20</p>
+            <div class="qty">
+              <button class="q" type="button" aria-label="Remove one Flat white">−</button>
+              <span class="qnum">1</span>
+              <button class="q" type="button" aria-label="Add one Flat white">+</button>
+              <button class="remove" type="button">Remove line</button>
+            </div>
+          </li>
+        </ul>
+
+        <div class="totals">
+          <div class="trow"><span>Subtotal</span><span>€28.90</span></div>
+          <div class="trow discount"><span>Tuesday baker's dozen</span><span>−€2.00</span></div>
+          <div class="trow total"><span class="label">Total</span><span class="amount">€26.90</span></div>
+          <p class="vatnote">VAT 14% included €3.30 · net €23.60</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <div class="actionbar">
+    <p class="summary">6 items<br><span class="big">€26.90</span></p>
+    <button class="btn" type="button">Discount</button>
+    <button class="btn" type="button">Hold order</button>
+    <button class="btn dark" type="button">Exact cash</button>
+    <span class="spacer"></span>
+    <button class="pay" type="button">Pay <span class="amt">€26.90</span></button>
+  </div>
+</body>
+</html>

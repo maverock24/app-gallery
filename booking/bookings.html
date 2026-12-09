@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My bookings — Terva Clinic</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="shell topbar__inner">
+    <a class="brand" href="index.html">
+      <span class="brand__mark" aria-hidden="true">T</span>
+      <span>Terva Clinic<small>Helsinki · physio &amp; wellbeing</small></span>
+    </a>
+    <nav class="topbar__nav" aria-label="Primary">
+      <a href="index.html">Book</a>
+      <a href="bookings.html" aria-current="page">My bookings</a>
+    </nav>
+    <a class="account" href="bookings.html">
+      <span class="avatar avatar--sage" aria-hidden="true">IL</span>
+      <span class="name">Ingrid Laine</span>
+    </a>
+  </div>
+</header>
+
+<main class="shell main" id="main">
+  <div class="page-head">
+    <p class="step-count">Your appointments</p>
+    <h1>My bookings</h1>
+    <p class="sub">Two visits coming up, four behind you. Times are Helsinki time (EEST, UTC+3). Cancel or move a visit up to 24 hours before it starts.</p>
+  </div>
+
+  <div class="grid grid--main">
+    <div>
+      <section aria-labelledby="upcoming-heading">
+        <h2 id="upcoming-heading" class="section-title">Upcoming</h2>
+
+        <article class="card card--picked">
+          <div class="upcoming-top">
+            <div class="upcoming-when">
+              <div class="date-chip">
+                <strong>14</strong>
+                <span>May</span>
+              </div>
+              <div>
+                <h3 style="font-size:19px;margin-bottom:2px">Physiotherapy assessment</h3>
+                <p class="meta" style="margin:0">Wednesday 14 May · 10:00–10:45 · 45 min</p>
+              </div>
+            </div>
+            <span class="badge badge--sage">Confirmed</span>
+          </div>
+
+          <dl class="detail-grid">
+            <div>
+              <dt>Practitioner</dt>
+              <dd><span class="avatar avatar--sage" aria-hidden="true" style="width:26px;height:26px;font-size:10px;margin-right:8px;vertical-align:middle">AK</span>Aino Kallio</dd>
+            </div>
+            <div>
+              <dt>Where</dt>
+              <dd>Iso Roobertinkatu 21, 2nd floor</dd>
+            </div>
+            <div>
+              <dt>Price</dt>
+              <dd>89 € · paid at the clinic</dd>
+            </div>
+            <div>
+              <dt>Booked</dt>
+              <dd>12 May 2025 by Ingrid Laine</dd>
+            </div>
+          </dl>
+
+          <div class="upcoming-actions">
+            <a class="btn btn--soft btn--small" href="slots.html">Reschedule</a>
+            <a class="btn btn--soft btn--small" href="confirm.html">Review details</a>
+            <button class="btn btn--ghost btn--small" type="button">Cancel visit</button>
+          </div>
+          <p class="tiny" style="margin:16px 0 0">Cancel free of charge until 13 May at 10:00. After that the visit is charged at half price, 44,50 €.</p>
+        </article>
+
+        <article class="card" style="margin-top:22px">
+          <div class="upcoming-top">
+            <div class="upcoming-when">
+              <div class="date-chip">
+                <strong>30</strong>
+                <span>May</span>
+              </div>
+              <div>
+                <h3 style="font-size:19px;margin-bottom:2px">Remedial massage</h3>
+                <p class="meta" style="margin:0">Friday 30 May · 14:00–15:00 · 60 min</p>
+              </div>
+            </div>
+            <span class="badge badge--sage">Confirmed</span>
+          </div>
+
+          <dl class="detail-grid">
+            <div>
+              <dt>Practitioner</dt>
+              <dd><span class="avatar avatar--sand" aria-hidden="true" style="width:26px;height:26px;font-size:10px;margin-right:8px;vertical-align:middle">SB</span>Sofia Berg</dd>
+            </div>
+            <div>
+              <dt>Where</dt>
+              <dd>Iso Roobertinkatu 21, room 3</dd>
+            </div>
+            <div>
+              <dt>Price</dt>
+              <dd>76 € · paid at the clinic</dd>
+            </div>
+            <div>
+              <dt>Note</dt>
+              <dd>Follow-up from 25 April, rebooked by the clinic</dd>
+            </div>
+          </dl>
+
+          <div class="upcoming-actions">
+            <a class="btn btn--soft btn--small" href="slots.html">Reschedule</a>
+            <button class="btn btn--ghost btn--small" type="button">Cancel visit</button>
+            <button class="btn btn--ghost btn--small" type="button">Add to calendar</button>
+          </div>
+        </article>
+      </section>
+
+      <section style="margin-top:44px" aria-labelledby="past-heading">
+        <h2 id="past-heading" class="section-title">Past visits</h2>
+        <div class="card">
+          <table class="records">
+            <caption>Four visits in 2025 · receipts stay available for two years</caption>
+            <thead>
+              <tr>
+                <th scope="col">Date</th>
+                <th scope="col">Service</th>
+                <th scope="col">Practitioner</th>
+                <th scope="col">Paid</th>
+                <th scope="col">Receipt</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Tue 6 May</td>
+                <td>Remedial massage, 60 min</td>
+                <td>Elias Norrback</td>
+                <td class="num">76 €</td>
+                <td><button class="btn btn--ghost btn--small" type="button">Receipt</button></td>
+              </tr>
+              <tr>
+                <td>Thu 24 Apr</td>
+                <td>Physiotherapy assessment, 45 min</td>
+                <td>Tuomas Lahti</td>
+                <td class="num">89 €</td>
+                <td><button class="btn btn--ghost btn--small" type="button">Receipt</button></td>
+              </tr>
+              <tr>
+                <td>Tue 15 Apr</td>
+                <td>Remedial massage, 60 min</td>
+                <td>Sofia Berg</td>
+                <td class="num">76 €</td>
+                <td><button class="btn btn--ghost btn--small" type="button">Receipt</button></td>
+              </tr>
+              <tr>
+                <td>Mon 7 Apr</td>
+                <td>Physiotherapy assessment, 45 min</td>
+                <td>Aino Kallio</td>
+                <td class="num">89 €</td>
+                <td><button class="btn btn--ghost btn--small" type="button">Receipt</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section style="margin-top:32px" aria-labelledby="cancelled-heading">
+        <h2 id="cancelled-heading" class="section-title">Cancelled</h2>
+        <article class="card cancelled">
+          <div class="upcoming-top">
+            <div class="upcoming-when">
+              <div class="date-chip" style="background:#e6e9e5">
+                <strong>25</strong>
+                <span>Apr</span>
+              </div>
+              <div>
+                <h3 style="font-size:17px;margin-bottom:2px"><strong>Remedial massage</strong></h3>
+                <p class="meta" style="margin:0;color:#8b968d">Friday 25 April · 13:00 · with Sofia Berg</p>
+              </div>
+            </div>
+            <span class="badge">Cancelled by the clinic</span>
+          </div>
+          <p class="tiny" style="margin:18px 0 0;color:#8b968d">Sofia was ill. The 76 € was refunded to the card on 25 April, and the clinic rebooked you for 30 May at 14:00. No charge was made for the cancelled visit.</p>
+        </article>
+      </section>
+
+      <section style="margin-top:32px" aria-labelledby="docs-heading">
+        <h2 id="docs-heading" class="section-title">Documents</h2>
+        <div class="empty">
+          <div class="empty__badge" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 3.5h8l4 4v13H6z"/><path d="M14 3.5v4h4"/><path d="M9 13h6M9 16.5h4"/></svg>
+          </div>
+          <h3>No documents yet</h3>
+          <p>Referrals, imaging reports and insurance papers you upload appear here, visible to your practitioner before the visit.</p>
+          <div style="display:flex;gap:10px;justify-content:center;margin-top:18px;flex-wrap:wrap">
+            <button class="btn btn--soft btn--small" type="button">Upload a document</button>
+            <button class="btn btn--ghost btn--small" type="button" disabled>Share with insurer</button>
+          </div>
+          <p class="tiny" style="margin-top:12px">PDF or photo, up to 10 MB. Share with insurer needs a policy on file.</p>
+        </div>
+      </section>
+    </div>
+
+    <aside>
+      <div class="card card--sticky">
+        <h2 style="font-size:19px;margin-bottom:16px">Your details</h2>
+        <div class="summary-who" style="padding-top:0">
+          <span class="avatar avatar--sage avatar--lg" aria-hidden="true">IL</span>
+          <div>
+            <strong>Ingrid Laine</strong>
+            <p class="tiny" style="margin:0">Member since January 2024</p>
+          </div>
+        </div>
+        <dl style="margin:14px 0 0">
+          <div class="summary-row"><dt>Email</dt><dd>ingrid.laine@posti.fi</dd></div>
+          <div class="summary-row"><dt>Mobile</dt><dd>040 123 4567</dd></div>
+          <div class="summary-row"><dt>Insurance</dt><dd>OP Pohjola · 4412 8890</dd></div>
+          <div class="summary-row"><dt>Preferred</dt><dd>Aino Kallio</dd></div>
+        </dl>
+        <button class="btn btn--soft btn--block btn--small" type="button" style="margin-top:18px">Edit details</button>
+        <hr class="divider">
+        <h3 style="font-size:15px;margin-bottom:8px">Book something new</h3>
+        <p class="tiny" style="margin-bottom:14px">Aino has a physiotherapy time on Wednesday 14 May at 10:00 if you want a second visit that week.</p>
+        <a class="btn btn--block btn--small" href="index.html">Choose a service</a>
+        <p class="tiny" style="margin:12px 0 0"><a href="slots.html">See this week’s times</a></p>
+      </div>
+
+      <div class="card" style="margin-top:22px">
+        <h3 style="font-size:16px;margin-bottom:8px">Move a visit</h3>
+        <p class="tiny" style="margin-bottom:14px">Rescheduling keeps the same practitioner where possible. If nothing suits, call the clinic and we will find something.</p>
+        <a class="btn btn--soft btn--block btn--small" href="slots.html">Reschedule a visit</a>
+        <a class="btn btn--ghost btn--block btn--small" href="confirm.html" style="margin-top:6px">Review booking details</a>
+        <hr class="divider">
+        <p class="tiny" style="margin:0">Terva Clinic<br>Iso Roobertinkatu 21, 00120 Helsinki<br>+358 9 612 40 88<br>Mon–Fri 08–17</p>
+      </div>
+
+      <div class="notice" style="margin-top:22px">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#4b5a50" stroke-width="1.4" style="flex:none;margin-top:2px"><path d="M12 3.5l7 3v5.5c0 4.2-2.9 7.4-7 8.5-4.1-1.1-7-4.3-7-8.5V6.5z"/></svg>
+        <span class="tiny">Your visit notes are visible to the practitioner who saw you and to the clinic's registered nurses. You can request a copy at any time.</span>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="shell footer__inner">
+    <span>Terva Clinic · Iso Roobertinkatu 21, Helsinki · +358 9 612 40 88</span>
+    <nav aria-label="Footer">
+      <a href="index.html">Book a time</a>
+      <a href="bookings.html" aria-current="page">My bookings</a>
+      <a href="slots.html">This week’s times</a>
+      <a href="confirm.html">Confirm a booking</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

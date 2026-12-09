@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Upload · Cellar Files</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <aside class="sidebar">
+    <a class="brand" href="index.html">
+      <span class="mark" aria-hidden="true"></span>
+      <span>Cellar Files<small>Cellar Studio, 6 members</small></span>
+    </a>
+
+    <nav class="tree" aria-label="Folders">
+      <h2>Folders</h2>
+      <ul>
+        <li><a href="index.html"><span class="caret" aria-hidden="true">&#9660;</span><span class="mini-folder" aria-hidden="true"></span>Cellar Studio</a></li>
+        <li class="sub"><a href="index.html?folder=autumn-campaign"><span class="pad" aria-hidden="true"></span><span class="mini-folder" aria-hidden="true"></span>Autumn campaign<span class="count">13</span></a></li>
+        <li class="sub"><a href="index.html?folder=harvest-2026"><span class="pad" aria-hidden="true"></span><span class="mini-folder" aria-hidden="true"></span>Harvest 2026<span class="count">14</span></a></li>
+        <li class="sub"><a href="index.html?folder=labels"><span class="pad" aria-hidden="true"></span><span class="mini-folder" aria-hidden="true"></span>Labels<span class="count">8</span></a></li>
+        <li class="sub"><a href="index.html?folder=barrel-room"><span class="pad" aria-hidden="true"></span><span class="mini-folder" aria-hidden="true"></span>Barrel room<span class="count">22</span></a></li>
+        <li><a href="index.html?folder=contracts-2026"><span class="caret" aria-hidden="true">&#9654;</span><span class="mini-folder" aria-hidden="true"></span>Contracts 2026<span class="count">6</span></a></li>
+        <li><a href="index.html?folder=photography"><span class="caret" aria-hidden="true">&#9654;</span><span class="mini-folder" aria-hidden="true"></span>Photography<span class="count">31</span></a></li>
+        <li><a href="index.html?folder=brand-kit"><span class="caret" aria-hidden="true">&#9654;</span><span class="mini-folder" aria-hidden="true"></span>Brand kit<span class="count">9</span></a></li>
+        <li><a href="index.html?folder=archive"><span class="caret" aria-hidden="true">&#9654;</span><span class="mini-folder" aria-hidden="true"></span>Archive<span class="count">104</span></a></li>
+        <li><a href="index.html?folder=trash"><span class="pad" aria-hidden="true"></span><span class="mini-folder" aria-hidden="true"></span>Trash<span class="count">0</span></a></li>
+      </ul>
+    </nav>
+
+    <nav class="tree" aria-label="Screens">
+      <h2>Screens</h2>
+      <ul>
+        <li><a href="index.html"><span class="pad" aria-hidden="true"></span>Browse</a></li>
+        <li><a href="file.html"><span class="pad" aria-hidden="true"></span>File detail</a></li>
+        <li><a href="sharing.html"><span class="pad" aria-hidden="true"></span>Sharing</a></li>
+        <li><a href="upload.html" aria-current="page"><span class="pad" aria-hidden="true"></span>Upload</a></li>
+      </ul>
+    </nav>
+
+    <div class="storage">
+      <h2>Storage</h2>
+      <div class="meter" role="img" aria-label="42.8 of 50 gigabytes used, 86 percent">
+        <span style="width:86%"></span>
+      </div>
+      <p>42.8 GB of 50 GB used. 7.2 GB left on the Cellar plan.</p>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="index.html">Cellar Studio</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <a href="index.html?folder=autumn-campaign">Autumn campaign</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <span class="here">Upload</span>
+    </nav>
+
+    <div class="toolbar">
+      <a class="btn btn-solid" href="index.html">Done, back to folder</a>
+      <label class="sr-only" for="dest">Destination folder</label>
+      <select id="dest" style="width:auto;padding:8px 28px 8px 10px;border:0;border-radius:8px;background:#f4efe8;box-shadow:inset 0 1px 2px rgba(0,0,0,.14);font:13px ui-sans-serif;color:#33302c">
+        <option selected>Autumn campaign</option>
+        <option>Harvest 2026</option>
+        <option>Labels</option>
+        <option>Barrel room</option>
+        <option>Press kit</option>
+      </select>
+      <div class="spacer"></div>
+      <button class="btn" type="button">Pause all</button>
+      <button class="btn" type="button" disabled title="All three remaining files are already queued">Start all</button>
+    </div>
+
+    <div class="layout-2">
+
+      <div>
+
+        <div class="quota" role="status">
+          <span class="ico" aria-hidden="true">!</span>
+          <span>
+            <strong>This batch adds 1.16 GB.</strong>
+            You have 7.2 GB left on the Cellar plan (50 GB), so it fits, but the Archive folder is 31 GB and will need clearing before the next shoot on 28 September.
+            <a href="sharing.html" style="margin-left:4px">Review what is shared</a>
+          </span>
+        </div>
+
+        <section class="pane" aria-labelledby="drop-heading" style="margin-bottom:14px">
+          <div class="dropzone">
+            <div class="big" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 16V4"></path>
+                <path d="M7 9l5-5 5 5"></path>
+                <path d="M4 16v3h16v-3"></path>
+              </svg>
+            </div>
+            <h2 id="drop-heading">Drop files into Autumn campaign</h2>
+            <p>Up to 2 GB per file. Anything larger goes through the desktop sync tool.</p>
+            <input class="sr-only" id="file-picker" type="file" multiple>
+            <label class="btn btn-solid" for="file-picker">Choose files</label>
+            <button class="btn" type="button">Paste a link instead</button>
+          </div>
+        </section>
+
+        <section class="pane" aria-labelledby="queue-heading">
+          <div class="pane-head">
+            <h1 id="queue-heading" style="font-size:15px">Queue · 4 files</h1>
+            <span class="sum">1 done, 1 uploading, 1 waiting, 1 failed</span>
+          </div>
+
+          <ul class="queue">
+
+            <li class="qitem">
+              <span class="file-icon pdf" aria-hidden="true" style="margin:0"></span>
+              <span>
+                <span class="top"><span class="name">Harvest-brief-v5.pdf</span><span class="size">2.6 MB</span></span>
+                <span class="state">Uploaded at 14:31 · version 5 of Harvest-brief</span>
+              </span>
+              <span>
+                <span class="progress" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" aria-label="Harvest-brief-v5.pdf upload progress"><span style="width:100%"></span></span>
+              </span>
+              <span class="qactions"><a class="btn btn-sm" href="file.html">Open</a></span>
+            </li>
+
+            <li class="qitem">
+              <span class="file-icon jpg" aria-hidden="true" style="margin:0"></span>
+              <span>
+                <span class="top"><span class="name">Barrel-room-05.jpg</span><span class="size">6.4 MB</span></span>
+                <span class="state">Uploading · 4.0 MB of 6.4 MB · about 12 seconds left</span>
+              </span>
+              <span>
+                <span class="progress" role="progressbar" aria-valuenow="62" aria-valuemin="0" aria-valuemax="100" aria-label="Barrel-room-05.jpg upload progress"><span style="width:62%"></span></span>
+              </span>
+              <span class="qactions"><button class="btn btn-sm" type="button">Pause</button></span>
+            </li>
+
+            <li class="qitem">
+              <span class="file-icon zip" aria-hidden="true" style="margin:0"></span>
+              <span>
+                <span class="top"><span class="name">Harvest-2026-raw.zip</span><span class="size">1.1 GB</span></span>
+                <span class="state">Waiting · starts when the current file finishes</span>
+              </span>
+              <span>
+                <span class="progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Harvest-2026-raw.zip upload progress"><span style="width:0%"></span></span>
+              </span>
+              <span class="qactions"><button class="btn btn-sm" type="button">Remove</button></span>
+            </li>
+
+            <li class="qitem is-failed">
+              <span class="file-icon zip" aria-hidden="true" style="margin:0"></span>
+              <span>
+                <span class="top"><span class="name">Press-kit.zip</span><span class="size">44.2 MB</span></span>
+                <span class="state">Failed at 88%</span>
+                <span class="err">Connection closed by the server. The file was not saved, so retrying starts from zero.</span>
+              </span>
+              <span>
+                <span class="progress" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Press-kit.zip upload progress, failed"><span style="width:88%"></span></span>
+              </span>
+              <span class="qactions">
+                <button class="btn btn-sm btn-solid" type="button">Retry</button>
+                <button class="btn btn-sm" type="button">Remove</button>
+              </span>
+            </li>
+
+          </ul>
+
+          <div style="display:flex;gap:8px;margin-top:12px">
+            <button class="btn btn-sm" type="button">Clear finished</button>
+            <button class="btn btn-sm btn-ghost" type="button">Cancel everything</button>
+          </div>
+        </section>
+
+      </div>
+
+      <div>
+        <section class="card" aria-labelledby="limits-heading">
+          <h2 id="limits-heading">Limits</h2>
+          <div class="row"><span>Single file</span><span class="tail">2 GB</span></div>
+          <div class="row"><span>Batch</span><span class="tail">10 GB</span></div>
+          <div class="row"><span>Storage left</span><span class="tail">7.2 GB</span></div>
+          <div class="row"><span>Version history</span><span class="tail">30 days</span></div>
+        </section>
+
+        <section class="card" aria-labelledby="where-heading">
+          <h2 id="where-heading">Where these land</h2>
+          <p class="hint" style="margin-top:0">Barrel-room-05.jpg and Harvest-2026-raw.zip go into Harvest 2026, because the drop target follows the file prefix. The other two stay in Autumn campaign.</p>
+          <a class="btn btn-sm" href="index.html?folder=harvest-2026" style="text-decoration:none">Open Harvest 2026</a>
+        </section>
+
+        <section class="card" aria-labelledby="retry-heading">
+          <h2 id="retry-heading">Last failed upload</h2>
+          <p class="hint" style="margin-top:0">Press-kit.zip has failed twice today, both times from the studio network. Try the laptop on the wired connection before contacting support.</p>
+          <button class="btn btn-sm" type="button">Report a problem</button>
+        </section>
+      </div>
+
+    </div>
+
+  </main>
+
+</div>
+
+</body>
+</html>

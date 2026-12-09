@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pipeline report · Meridian CRM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="wordmark" href="index.html"><span class="mark" aria-hidden="true"></span>Meridian <small>CRM</small></a>
+    <form class="search" role="search" action="index.html" method="get">
+      <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="7" cy="7" r="4.5"></circle><path d="M10.5 10.5 14 14"></path></svg>
+      <label class="sr-only" for="global-q">Search accounts, contacts and deals</label>
+      <input id="global-q" type="search" name="q" placeholder="Search accounts, contacts, deals" autocomplete="off">
+    </form>
+    <span class="spacer"></span>
+    <nav class="util" aria-label="Utilities">
+      <a href="reports.html">Q1 close · 6 days</a>
+      <a href="reports.html#win-rate">Win-rate report</a>
+    </nav>
+    <button class="btn primary" type="button">New account</button>
+    <span class="avatar" title="Signed in as Dana Whitfield">DW</span>
+  </header>
+  <nav class="tabstrip" aria-label="Sections">
+    <a href="index.html">Accounts</a>
+    <a href="reports.html" aria-current="page">Pipeline</a>
+    <div class="tab-meta">
+      <span>FY25 · Q1</span>
+      <span>148 accounts · 62 deals</span>
+    </div>
+  </nav>
+  <main id="main">
+    <div class="wrap">
+      <div class="page-head">
+        <h1>Pipeline report</h1>
+        <div class="meta">
+          <span>Q1 FY25 · 01 Jan to 31 Mar</span>
+          <span>Weighted <b>€685,365</b></span>
+          <span class="busy" role="status"><span class="track" aria-hidden="true"><i></i></span>Recalculating totals</span>
+        </div>
+      </div>
+
+      <form class="filterbar" action="reports.html" method="get" aria-label="Report filters">
+        <div class="f">
+          <label class="lbl" for="r-owner">Owner</label>
+          <select id="r-owner" name="owner">
+            <option selected>All owners</option>
+            <option>Dana Whitfield</option>
+            <option>Priya Anand</option>
+            <option>Marcus Roe</option>
+            <option>Jonas Berg</option>
+            <option>Sofia Marchetti</option>
+          </select>
+        </div>
+        <div class="f">
+          <label class="lbl" for="quarter">Quarter</label>
+          <select id="quarter" name="quarter">
+            <option selected>Q1 FY25</option>
+            <option>Q4 FY24</option>
+            <option>Q3 FY24</option>
+          </select>
+        </div>
+        <div class="f">
+          <label class="lbl" for="r-segment">Segment</label>
+          <select id="r-segment" name="segment">
+            <option selected>All segments</option>
+            <option>Enterprise</option>
+            <option>Mid-market</option>
+            <option>Public sector</option>
+          </select>
+        </div>
+        <div class="f" style="border-right:0">
+          <span class="lbl" aria-hidden="true">&nbsp;</span>
+          <button class="btn" type="submit">Apply filters</button>
+        </div>
+        <span class="spacer"></span>
+        <div class="f" style="border-right:0">
+          <span class="lbl">As of</span>
+          <span style="font-size:12px;color:var(--muted)">12 Mar 2025, 09:00 CET</span>
+        </div>
+      </form>
+
+      <div class="two-col">
+        <section aria-labelledby="funnel-h">
+          <div class="section-head">
+            <h2 id="funnel-h">Stage funnel</h2>
+            <span class="meta">€1,286,950 across 12 accounts</span>
+          </div>
+          <div class="funnel" id="pipeline-funnel">
+        <div class="funnel-row">
+          <span class="stage-name">Discovery</span>
+          <span class="track"><span class="fill muted-stage" style="display:block;width:7%"></span></span>
+          <span class="amount num">€48,150</span>
+          <span class="count">2 accounts</span>
+        </div>
+        <div class="funnel-row">
+          <span class="stage-name">Qualified</span>
+          <span class="track"><span class="fill muted-stage" style="display:block;width:14%"></span></span>
+          <span class="amount num">€97,800</span>
+          <span class="count">2 accounts</span>
+        </div>
+        <div class="funnel-row">
+          <span class="stage-name">Proposal</span>
+          <span class="track"><span class="fill " style="display:block;width:36%"></span></span>
+          <span class="amount num">€252,600</span>
+          <span class="count">3 accounts</span>
+        </div>
+        <div class="funnel-row">
+          <span class="stage-name">Negotiation</span>
+          <span class="track"><span class="fill " style="display:block;width:100%"></span></span>
+          <span class="amount num">€706,400</span>
+          <span class="count">3 accounts</span>
+        </div>
+        <div class="funnel-row">
+          <span class="stage-name">Closed won</span>
+          <span class="track"><span class="fill ink-stage" style="display:block;width:19%"></span></span>
+          <span class="amount num">€134,000</span>
+          <span class="count">1 account</span>
+        </div>
+        <div class="funnel-row">
+          <span class="stage-name">Closed lost</span>
+          <span class="track"><span class="fill muted-stage" style="display:block;width:7%"></span></span>
+          <span class="amount num">€48,000</span>
+          <span class="count">1 account</span>
+        </div>
+          </div>
+          <div class="legendline">
+            <span><i></i>Open pipeline</span>
+            <span><i class="ink-fill"></i>Closed won</span>
+            <span><i class="muted-fill"></i>Early stage and closed lost</span>
+          </div>
+        </section>
+
+        <section aria-labelledby="forecast-h">
+          <div class="section-head">
+            <h2 id="forecast-h">Forecast</h2>
+            <span class="meta">Target €520,000</span>
+          </div>
+          <div style="border-top:1px solid var(--rule)">
+            <dl class="kv" style="padding:14px 0;border-bottom:1px solid var(--rule)">
+              <dt>Committed · closed won</dt><dd>€134,000</dd>
+              <dt>Weighted pipeline</dt><dd>€685,365</dd>
+              <dt>Best case · all open</dt><dd>€1,104,950</dd>
+              <dt>Coverage against target</dt><dd>2.1x</dd>
+              <dt>Deals at risk this quarter</dt><dd>2 · €242,000</dd>
+            </dl>
+            <p class="callout" style="margin-top:14px">
+              <strong>Two deals carry the quarter</strong>
+              Cobalt Grid Energy (€310,000, close 31 Mar) and Blue Harbor Health (€212,400, close 21 Mar) are both in negotiation. Neither has a signed order form yet.
+            </p>
+          </div>
+        </section>
+      </div>
+
+      <div class="section-head">
+        <h2>Closed revenue by quarter</h2>
+        <span class="meta">Last four quarters · euro</span>
+      </div>
+      <div class="bars" role="img" aria-label="Bar chart of closed revenue: Q2 2024 248,000 euro, Q3 2024 276,000 euro, Q4 2024 318,000 euro, Q1 2025 290,000 euro so far">
+          <div class="bar-col">
+            <span class="val num">€248,000</span>
+            <span class="bar " style="height:55%"></span>
+            <span class="qlabel">Q2 2024</span>
+          </div>
+          <div class="bar-col">
+            <span class="val num">€276,000</span>
+            <span class="bar " style="height:61%"></span>
+            <span class="qlabel">Q3 2024</span>
+          </div>
+          <div class="bar-col">
+            <span class="val num">€318,000</span>
+            <span class="bar " style="height:70%"></span>
+            <span class="qlabel">Q4 2024</span>
+          </div>
+          <div class="bar-col">
+            <span class="val num">€290,000</span>
+            <span class="bar open" style="height:64%"></span>
+            <span class="qlabel">Q1 2025</span>
+          </div>
+      </div>
+      <div class="legendline">
+        <span><i></i>Closed quarter</span>
+        <span><i class="open"></i>Q1 FY25 in progress</span>
+      </div>
+
+      <div class="section-head" id="win-rate">
+        <h2>Win rate by owner</h2>
+        <span class="meta">Deals closed, last 12 months</span>
+      </div>
+      <div class="grid">
+        <table class="data">
+          <caption>Win rate counts closed deals only. Median cycle is calendar days from qualification to close.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Owner</th>
+              <th scope="col" class="num">Closed</th>
+              <th scope="col" class="num">Won</th>
+              <th scope="col" class="num">Win rate</th>
+              <th scope="col" class="num">Won value</th>
+              <th scope="col" class="num">Median cycle</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Dana Whitfield</td>
+              <td class="num">12</td>
+              <td class="num">9</td>
+              <td class="num">75%</td>
+              <td class="num mono">€412,000</td>
+              <td class="num">41 d</td>
+            </tr>
+            <tr>
+              <td>Priya Anand</td>
+              <td class="num">11</td>
+              <td class="num">7</td>
+              <td class="num">64%</td>
+              <td class="num mono">€338,000</td>
+              <td class="num">36 d</td>
+            </tr>
+            <tr>
+              <td>Marcus Roe</td>
+              <td class="num">9</td>
+              <td class="num">5</td>
+              <td class="num">56%</td>
+              <td class="num mono">€286,000</td>
+              <td class="num">52 d</td>
+            </tr>
+            <tr>
+              <td>Jonas Berg</td>
+              <td class="num">8</td>
+              <td class="num">4</td>
+              <td class="num">50%</td>
+              <td class="num mono">€164,000</td>
+              <td class="num">47 d</td>
+            </tr>
+            <tr>
+              <td>Sofia Marchetti</td>
+              <td class="num">7</td>
+              <td class="num">3</td>
+              <td class="num">43%</td>
+              <td class="num mono">€121,000</td>
+              <td class="num">33 d</td>
+            </tr>
+            <tr>
+              <td><strong>Team</strong></td>
+              <td class="num">47</td>
+              <td class="num">28</td>
+              <td class="num">60%</td>
+              <td class="num mono">€1,321,000</td>
+              <td class="num">42 d</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="two-col" style="margin-top:26px">
+        <section aria-labelledby="dormant-h">
+          <div class="section-head">
+            <h2 id="dormant-h">Dormant accounts</h2>
+            <span class="meta">No activity in 14 days</span>
+          </div>
+          <div class="empty">
+            <strong>No dormant accounts in this filter</strong>
+            Every account in the current owner and segment filter has activity since 26 Feb 2025. Widen the quarter to see three dormant accounts from Q4.
+          </div>
+        </section>
+
+        <section aria-labelledby="recent-h">
+          <div class="section-head">
+            <h2 id="recent-h">Recently edited</h2>
+            <span class="meta">By you</span>
+          </div>
+          <ul class="related">
+            <li><span>Northwind Industrial</span><span class="spacer"></span><span class="amount">11 Mar 14:02</span><a class="rowlink" href="account.html">Open</a></li>
+            <li><span>Northwind Industrial · contract value</span><span class="spacer"></span><span class="amount">11 Mar 13:48</span><a class="rowlink" href="edit.html">Edit</a></li>
+            <li><span>Kestrel Logistics · stage</span><span class="spacer"></span><span class="amount">10 Mar 16:31</span><a class="rowlink" href="index.html">List</a></li>
+          </ul>
+        </section>
+      </div>
+
+      <p class="footnote">Figures are calculated on the current filter and refresh every 15 minutes. Owned values use annual contract value; multi-year deals are annualised at the first-year rate.</p>
+    </div>
+  </main>
+</body>
+</html>

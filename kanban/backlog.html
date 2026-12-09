@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Backlog · Blockboard</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+
+  <aside class="sidenav" aria-label="Blockboard navigation">
+    <a class="wordmark" href="index.html"><span class="mark" aria-hidden="true">B</span>Blockboard</a>
+
+    <div>
+      <p class="nav-label">Board views</p>
+      <a class="nav-board" href="index.html"><span class="glyph g-yellow" aria-hidden="true"></span>Board <span class="n">12</span></a>
+      <a class="nav-board" href="card.html"><span class="glyph g-blue" aria-hidden="true"></span>Card detail</a>
+      <a class="nav-board" href="filters.html"><span class="glyph g-red" aria-hidden="true"></span>Filters</a>
+      <a class="nav-board" href="backlog.html" aria-current="page"><span class="glyph g-green" aria-hidden="true"></span>Backlog <span class="n">5</span></a>
+    </div>
+
+    <div>
+      <p class="nav-label">Other boards</p>
+      <a class="nav-board" href="index.html"><span class="glyph" aria-hidden="true"></span>Payments</a>
+      <a class="nav-board" href="index.html"><span class="glyph" aria-hidden="true"></span>Webhooks</a>
+      <a class="nav-board" href="index.html"><span class="glyph" aria-hidden="true"></span>Design ops</a>
+    </div>
+
+    <div class="nav-foot">
+      <span class="avatar a1" aria-hidden="true">RD</span>
+      Rafa Duarte
+      <button type="button" aria-label="Account menu">&#8942;</button>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topstrip">
+      <button class="switcher" type="button">
+        Checkout rebuild
+        <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="#111" stroke-width="2"/></svg>
+      </button>
+
+      <nav class="views" aria-label="Board views">
+        <a class="view-tab" href="index.html">Board</a>
+        <a class="view-tab" href="filters.html">Filters</a>
+        <a class="view-tab" href="backlog.html" aria-current="page">Backlog</a>
+      </nav>
+
+      <div class="strip-right">
+        <span class="sync"><span class="pip" aria-hidden="true"></span>Synced 12 s ago</span>
+        <div class="stack" aria-label="Board members">
+          <span class="avatar a2" title="Hana Sato">HS</span>
+          <span class="avatar a3" title="Nina Kowalski">NK</span>
+          <span class="avatar a4" title="Owen Pike">OP</span>
+          <span class="avatar a1" title="Rafa Duarte">RD</span>
+          <span class="avatar a5" title="Milo Grant">MG</span>
+        </div>
+        <a class="btn dark" href="card.html">+ New card</a>
+      </div>
+    </header>
+
+    <div class="boardbar">
+      <div>
+        <h1>Backlog · Sprint 24</h1>
+        <p class="sub">5 cards in the Backlog column · 21 points · 1 slot free of a WIP limit of 6</p>
+      </div>
+      <div class="right">
+        <span class="tag g">Velocity 24 pts</span>
+        <a class="btn" href="index.html">Back to board</a>
+      </div>
+    </div>
+
+    <div class="page">
+      <div class="backlog-grid">
+
+        <div>
+          <div class="dropzone">
+            Drop a card here to pull it into Sprint 24
+            <span>Sprint 24 ends 14 March · 1 of 6 backlog slots free · cards dropped here keep their estimate</span>
+          </div>
+
+          <form action="backlog.html" method="post">
+            <div class="bulkbar">
+              <strong>2 selected</strong>
+              <label class="sr-only" for="bulk-action">Bulk action</label>
+              <select id="bulk-action" name="bulk-action">
+                <option>Move to Sprint 25</option>
+                <option>Set assignee…</option>
+                <option>Set label…</option>
+                <option>Change estimate…</option>
+              </select>
+              <button class="btn sm primary" type="submit">Apply</button>
+              <button class="btn sm" type="button" disabled aria-describedby="bulk-why">Delete</button>
+              <span class="spacer"></span>
+              <button class="btn sm" type="button">Clear selection</button>
+            </div>
+            <p class="field-hint" id="bulk-why" style="margin:-4px 0 12px">Deleting cards needs board admin rights. Rafa can do it from the board menu.</p>
+
+            <div class="panel" style="padding:0">
+              <table class="bulk-table">
+                <caption class="sr-only">Sprint 24 backlog in priority order</caption>
+                <thead>
+                  <tr>
+                    <th scope="col"><span class="sr-only">Select</span></th>
+                    <th scope="col">Order</th>
+                    <th scope="col">Card</th>
+                    <th scope="col">Label</th>
+                    <th scope="col">Assignee</th>
+                    <th scope="col">Estimate</th>
+                    <th scope="col"><span class="sr-only">Actions</span></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><input type="checkbox" id="sel-232" checked aria-label="Select BB-232"></td>
+                    <td class="handle" aria-hidden="true">&#8942;&#8942;</td>
+                    <td><span class="id">BB-232</span><br><a class="t" href="card.html">Order confirmation email: fix the broken totals row</a></td>
+                    <td><span class="label email">Email</span></td>
+                    <td><span class="avatar a4" aria-hidden="true">OP</span></td>
+                    <td>
+                      <label class="sr-only" for="est-232">Estimate for BB-232</label>
+                      <select id="est-232" name="est-232"><option>3</option><option>5</option><option selected>8</option><option>13</option></select>
+                    </td>
+                    <td><a class="btn sm" href="card.html">Open</a></td>
+                  </tr>
+                  <tr>
+                    <td><input type="checkbox" id="sel-231" checked aria-label="Select BB-231"></td>
+                    <td class="handle" aria-hidden="true">&#8942;&#8942;</td>
+                    <td><span class="id">BB-231</span><br><a class="t" href="card.html">Add Apple Pay to the cart summary</a></td>
+                    <td><span class="label pay">Payments</span></td>
+                    <td><span class="avatar a2" aria-hidden="true">HS</span></td>
+                    <td>
+                      <label class="sr-only" for="est-231">Estimate for BB-231</label>
+                      <select id="est-231" name="est-231"><option>2</option><option selected>5</option><option>8</option></select>
+                    </td>
+                    <td><a class="btn sm" href="card.html">Open</a></td>
+                  </tr>
+                  <tr>
+                    <td><input type="checkbox" id="sel-236" aria-label="Select BB-236"></td>
+                    <td class="handle" aria-hidden="true">&#8942;&#8942;</td>
+                    <td><span class="id">BB-236</span><br><a class="t" href="card.html">Retry VAT lookup when the postcode changes</a> <span class="blocked">Blocked</span></td>
+                    <td><span class="label check">Checkout</span></td>
+                    <td><span class="avatar a3" aria-hidden="true">NK</span></td>
+                    <td>
+                      <label class="sr-only" for="est-236">Estimate for BB-236</label>
+                      <select id="est-236" name="est-236"><option>2</option><option selected>3</option><option>5</option></select>
+                    </td>
+                    <td><a class="btn sm" href="card.html">Open</a></td>
+                  </tr>
+                  <tr>
+                    <td><input type="checkbox" id="sel-238" aria-label="Select BB-238"></td>
+                    <td class="handle" aria-hidden="true">&#8942;&#8942;</td>
+                    <td><span class="id">BB-238</span><br><a class="t" href="card.html">Translate the new error strings into Finnish and Swedish</a></td>
+                    <td><span class="label i18n">i18n</span></td>
+                    <td><span class="avatar a5" aria-hidden="true">MG</span></td>
+                    <td>
+                      <label class="sr-only" for="est-238">Estimate for BB-238</label>
+                      <select id="est-238" name="est-238"><option selected>2</option><option>3</option><option>5</option></select>
+                    </td>
+                    <td><a class="btn sm" href="card.html">Open</a></td>
+                  </tr>
+                  <tr>
+                    <td><input type="checkbox" id="sel-241" aria-label="Select BB-241"></td>
+                    <td class="handle" aria-hidden="true">&#8942;&#8942;</td>
+                    <td><span class="id">BB-241</span><br><a class="t" href="card.html">Cart badge disappears after undo remove</a></td>
+                    <td><span class="label front">Frontend</span></td>
+                    <td><span class="avatar a1" aria-hidden="true">RD</span></td>
+                    <td>
+                      <label class="sr-only" for="est-241">Estimate for BB-241</label>
+                      <select id="est-241" name="est-241"><option>2</option><option selected>3</option><option>5</option></select>
+                    </td>
+                    <td><a class="btn sm" href="card.html">Open</a></td>
+                  </tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <th scope="row" colspan="5">Sprint 24 backlog total</th>
+                    <td class="pts">21 pts</td>
+                    <td></td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+
+            <div style="display:flex;gap:8px;margin-top:12px;align-items:center">
+              <button class="btn primary" type="submit">Save order and estimates</button>
+              <button class="btn" type="button" disabled aria-describedby="save-why">Recalculate from velocity</button>
+              <span class="field-hint" id="save-why" style="margin-left:auto">Velocity recalculation runs at sprint close.</span>
+            </div>
+          </form>
+        </div>
+
+        <aside aria-label="Backlog side panels">
+          <section class="panel" aria-labelledby="inbox-h">
+            <h2 id="inbox-h">Inbox <span class="n">4</span></h2>
+            <p class="field-hint" style="margin:-4px 0 10px">Not on the board yet. Board shows 12 cards, these 4 are unscheduled.</p>
+            <ul class="inbox-list">
+              <li>
+                <span><span class="t">Saved address disappears on refresh</span><br><span class="field-hint">Frontend · reported by Nina</span></span>
+                <span class="pts">8</span>
+              </li>
+              <li>
+                <span><span class="t">Add a retry to the dotdigital cart sync</span><br><span class="field-hint">Email · reported by Owen</span></span>
+                <span class="pts">5</span>
+              </li>
+              <li>
+                <span><span class="t">Round the summary total in the aria label</span><br><span class="field-hint">Accessibility · reported by Hana</span></span>
+                <span class="pts">1</span>
+              </li>
+              <li>
+                <span><span class="t">Remove the legacy Klaviyo opt-out cookie</span><br><span class="field-hint">Cleanup · reported by Rafa</span></span>
+                <span class="pts">3</span>
+              </li>
+            </ul>
+            <div style="display:flex;gap:8px;margin-top:12px">
+              <button class="btn wide" type="button">Pull top item into Sprint 24</button>
+            </div>
+            <p class="field-hint">1 slot free. Pulling a card keeps its estimate and label.</p>
+          </section>
+
+          <section class="panel" aria-labelledby="sprint-h">
+            <h2 id="sprint-h">Sprint 24</h2>
+            <div class="meta-row"><span>Starts</span><span class="val">3 March</span></div>
+            <div class="meta-row"><span>Ends</span><span class="val">14 March</span></div>
+            <div class="meta-row"><span>Cards</span><span class="val">12 on board · 5 in backlog</span></div>
+            <div class="meta-row"><span>Points</span><span class="val">53 committed · 12 done</span></div>
+            <div class="meta-row"><span>Velocity</span><span class="val">24 pts per sprint</span></div>
+            <div class="meta-row"><span>Over WIP</span><span class="val">In progress 4 of 3</span></div>
+            <button class="btn wide" type="button" style="margin-top:12px">Close sprint</button>
+            <button class="btn wide" type="button" disabled aria-describedby="close-why" style="margin-top:8px">Close and roll over</button>
+            <p class="field-hint" id="close-why">Roll over opens once every In progress card is resolved.</p>
+          </section>
+
+          <section class="panel" aria-labelledby="lane-h">
+            <h2 id="lane-h">Swimlane default</h2>
+            <div class="field">
+              <label for="lane-by">Group board by</label>
+              <select id="lane-by" class="input">
+                <option selected>Assignee</option>
+                <option>Label</option>
+                <option>Priority</option>
+                <option>None</option>
+              </select>
+            </div>
+            <a class="btn wide" href="filters.html">Preview swimlanes</a>
+          </section>
+        </aside>
+
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

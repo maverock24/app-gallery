@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compose · Airmail</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the letter</a>
+
+  <header class="masthead">
+    <div class="airmail" aria-hidden="true"></div>
+    <div class="bar">
+      <a class="brand" href="index.html">
+        <span class="stamp-logo" aria-hidden="true">
+          <svg viewBox="0 0 40 48" width="34" height="40" fill="none" stroke="#c2352b" stroke-width="2">
+            <path d="M6 34h28l-6-10H12z"/>
+            <path d="M6 34v6h28v-6"/>
+            <path d="M20 24V8"/>
+            <path d="M20 12l10 6M20 12L10 18"/>
+          </svg>
+        </span>
+        <span>
+          <span class="brand-name">Airmail</span>
+          <span class="brand-tag">correspondence, hand-sorted</span>
+        </span>
+      </a>
+
+      <nav class="chips" aria-label="Airmail sections">
+        <a class="chip" href="index.html">Inbox <b>6</b></a>
+        <a class="chip" href="message.html">Letter</a>
+        <a class="chip" href="compose.html" aria-current="page">Compose</a>
+        <a class="chip" href="rules.html">Rules <b>4</b></a>
+      </nav>
+
+      <form class="postsearch" role="search" action="index.html" method="get">
+        <label class="sr-only" for="q">Search letters, senders and postmarks</label>
+        <input id="q" type="search" name="q" placeholder="Search the post bag" autocomplete="off">
+        <button type="submit">Sort</button>
+      </form>
+    </div>
+
+    <div class="dateline">
+      <span>Composing · Tuesday 12 November</span>
+      <span aria-hidden="true">·</span>
+      <span>Stationery · ruled A5 · cream</span>
+      <span aria-hidden="true">·</span>
+      <span class="route">1 recipient · 18 g estimated</span>
+      <span class="spacer"></span>
+      <span class="postage">Postage account €41.20</span>
+    </div>
+  </header>
+
+  <main id="main" class="sheet compose-grid">
+    <section class="form-sheet" aria-labelledby="compose-title">
+      <div class="airmail" aria-hidden="true"></div>
+      <div class="form-body">
+        <div class="page-head" style="margin-bottom:10px;">
+          <h1 id="compose-title">Compose</h1>
+          <span class="count">New letter · saved 10:06</span>
+        </div>
+
+        <div class="addr-row">
+          <label for="to">To</label>
+          <div>
+            <input id="to" name="to" type="text" value="j.roux@" autocomplete="off"
+                   aria-invalid="true" aria-describedby="to-error">
+            <div class="err" id="to-error" role="alert">
+              <b>Check</b>
+              <span>“j.roux@” has no domain, so the letter cannot be franked. Use <code>j.roux@atelier-roux.fr</code> or choose a name from the <a href="index.html">address book</a>.</span>
+            </div>
+          </div>
+          <button class="btn" type="button">Address book</button>
+        </div>
+
+        <div class="addr-row">
+          <label for="cc">Copy to</label>
+          <div>
+            <input id="cc" name="cc" type="text" value="Atelier Roux, 14 rue des Cordiers, Saint-Malo" autocomplete="off">
+          </div>
+          <button class="btn" type="button">Add</button>
+        </div>
+
+        <div class="addr-row subject-line">
+          <label for="subject">Subject</label>
+          <div>
+            <input id="subject" name="subject" type="text" value="Re: Photographs from the Saint-Malo crossing">
+          </div>
+          <button class="btn" type="button">Attach</button>
+        </div>
+
+        <label class="sr-only" for="body">Letter text</label>
+        <textarea class="body-area" id="body" name="body" spellcheck="true">Dear Julien,
+
+Your letter arrived this morning with the prints still faintly smelling of the fixer. The harbour wall at dawn is the one I keep returning to: the gulls are barely a smudge above the water and the whole quay seems to be waiting for something.
+
+I have hung it above the drafting table, where the light is honest. Send the other eleven when they are dry and I will frame the set for the yard office before the winter meeting.
+
+Two things before I seal this envelope. First, the birch plywood from Merikartta lands on Thursday, so if you want the offcuts for the frames, say so and I will put them aside. Second, Anna asks whether you are coming for the midsummer crossing; the boat has six berths and three are already spoken for.
+
+Write soon, and keep the negatives flat.</textarea>
+
+        <div class="form-foot">
+          <button class="btn primary" type="button">Save to drafts tray</button>
+          <button class="btn" type="button">Add enclosure</button>
+          <span class="spacer"></span>
+          <span class="hint">Drafts are franked by hand · no letter leaves the tray unsigned</span>
+        </div>
+      </div>
+    </section>
+
+    <aside aria-label="Postage and sending">
+      <div class="card airmail-top">
+        <h2>Choose a stamp</h2>
+        <fieldset style="border:0;padding:0;margin:0;">
+          <legend class="sr-only">Postage stamp</legend>
+          <div class="stamp-picker">
+            <label class="stamp-option">
+              <input type="radio" name="stamp" value="first" checked>
+              <span class="mini-stamp" aria-hidden="true">
+                <svg width="34" height="40" viewBox="0 0 60 60" fill="none" stroke="#2b5fa8" stroke-width="3">
+                  <path d="M8 42h44l-8-14H16z"/><path d="M8 42v8h44v-8"/>
+                </svg>
+              </span>
+              <span>
+                <span class="name">1st class · €2.50</span>
+                <span class="desc">Next working day. Up to 50 g.</span>
+              </span>
+            </label>
+            <label class="stamp-option">
+              <input type="radio" name="stamp" value="second">
+              <span class="mini-stamp" aria-hidden="true">
+                <svg width="34" height="40" viewBox="0 0 60 60" fill="none" stroke="#c2352b" stroke-width="3">
+                  <circle cx="30" cy="28" r="10"/><path d="M30 12v-4M30 44v4M14 28h-4M44 28h4"/>
+                </svg>
+              </span>
+              <span>
+                <span class="name">2nd class · €1.80</span>
+                <span class="desc">Two to three days. Up to 50 g.</span>
+              </span>
+            </label>
+            <label class="stamp-option">
+              <input type="radio" name="stamp" value="air">
+              <span class="mini-stamp" aria-hidden="true">
+                <svg width="34" height="40" viewBox="0 0 60 60" fill="none" stroke="#2b5fa8" stroke-width="3">
+                  <path d="M12 38l36-16-14 26-6-12z"/>
+                </svg>
+              </span>
+              <span>
+                <span class="name">Air letter · €4.60</span>
+                <span class="desc">France in two days. Prints enclosed.</span>
+              </span>
+            </label>
+            <label class="stamp-option">
+              <input type="radio" name="stamp" value="registered">
+              <span class="mini-stamp" aria-hidden="true">
+                <svg width="34" height="40" viewBox="0 0 60 60" fill="none" stroke="#c2352b" stroke-width="3">
+                  <rect x="14" y="18" width="32" height="26"/><path d="M14 18l16 13 16-13"/>
+                </svg>
+              </span>
+              <span>
+                <span class="name">Registered · €9.40</span>
+                <span class="desc">Signed for. Needs a tracking account.</span>
+              </span>
+            </label>
+          </div>
+        </fieldset>
+
+        <label class="switch" style="margin-top:12px;">
+          <input type="checkbox" checked>
+          Request a postmark receipt
+        </label>
+
+        <button class="seal-btn" type="button" style="margin-top:14px;">
+          <span class="seal-stamp" aria-hidden="true">AIR<br>MAIL</span>
+          <span>
+            <span class="seal-title">Seal &amp; send</span>
+            <span class="seal-sub">Franked at €4.60 · air letter · 18 g</span>
+          </span>
+        </button>
+
+        <button class="btn" type="button" disabled style="width:100%;justify-content:center;margin-top:8px;"
+                title="A tracking account is required for registered post">Send registered</button>
+      </div>
+
+      <div class="card">
+        <h2>Enclosures</h2>
+        <div class="empty attach-empty">
+          <div class="glyph" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 40 40" fill="none" stroke="#8a7d68" stroke-width="2">
+              <path d="M22 8l-11 11a6 6 0 008 8l12-12a4 4 0 00-6-6L13 21"/>
+            </svg>
+          </div>
+          <h3>Nothing clipped yet</h3>
+          <p>This letter has no enclosures. Add up to 10 sheets or 3 photographs; each sheet counts 2 g towards the postage.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Postage rates</h2>
+        <table class="rates">
+          <caption class="sr-only">Postage rates by weight</caption>
+          <thead>
+            <tr>
+              <th scope="col">Weight</th>
+              <th scope="col">1st</th>
+              <th scope="col">Air</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>up to 20 g</td><td class="num">€2.50</td><td class="num">€4.60</td></tr>
+            <tr><td>21–50 g</td><td class="num">€3.20</td><td class="num">€6.10</td></tr>
+            <tr><td>51–100 g</td><td class="num">€4.10</td><td class="num">€8.40</td></tr>
+            <tr><td>registered</td><td class="num">€9.40</td><td class="num">€12.60</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </aside>
+  </main>
+
+  <p class="foot-note">Airmail · compose · the post box on Satamakatu is cleared at 16:45</p>
+</body>
+</html>

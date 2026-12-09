@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tessera Explorer — Query builder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="appbar">
+  <span class="mark" role="img" aria-label="Tessera">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" aria-hidden="true">
+      <path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/>
+    </svg>
+  </span>
+  <h1>Tessera Explorer <span class="sub">query builder · draft q-118 · signed in as Priya Raman</span></h1>
+  <span class="grow"></span>
+  <button class="icon-btn" type="button" aria-label="Open query history">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+  </button>
+  <button class="icon-btn" type="button" aria-label="Keyboard shortcuts">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .9-1 1.6v.4"/><path d="M12 17h.01"/></svg>
+  </button>
+  <button class="avatar" type="button" aria-label="Account menu for Priya Raman">PR</button>
+</header>
+
+<div class="body">
+  <nav class="drawer" aria-label="Explorer sections">
+    <h2>Explore</h2>
+    <a class="navitem" href="index.html">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg>
+      <span>Datasets</span>
+    </a>
+    <a class="navitem" href="explore.html">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M4 10h16M9 10v9"/></svg>
+      <span>Explore table</span>
+    </a>
+    <a class="navitem" href="column.html">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 20V10M12 20V4M18 20v-7"/></svg>
+      <span>Column profile</span>
+    </a>
+    <a class="navitem" href="query.html" aria-current="page">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 8l-3 4 3 4M17 8l3 4-3 4M14 5l-4 14"/></svg>
+      <span>Query builder</span>
+    </a>
+    <div class="divider"></div>
+    <h2>Draft q-118</h2>
+    <div class="rail-stats">
+      <div><span>clauses</span><b>7</b></div>
+      <div><span>errors</span><b>1</b></div>
+      <div><span>last good run</span><b>0.86 s</b></div>
+      <div><span>rows returned</span><b>1,214</b></div>
+    </div>
+    <div class="divider"></div>
+    <p class="note">Drafts autosave every 20 seconds. A run is aborted before it reaches the warehouse if any clause fails validation.</p>
+  </nav>
+
+  <main>
+    <div class="pagehead">
+      <div>
+        <h2>Query builder</h2>
+        <p>Draft q-118 against warehouse.card_transactions_v3 · edited 09:44:02 · 7 clauses, 1 validation error</p>
+      </div>
+      <div class="chiprow">
+        <button class="btn filled" type="button">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 5l12 7-12 7z"/></svg>
+          Run query
+        </button>
+        <button class="btn" type="button">Save</button>
+        <button class="btn" type="button" disabled aria-describedby="schedule-note">Schedule</button>
+      </div>
+    </div>
+    <p class="crumb"><a href="index.html">Datasets</a> / <a href="explore.html">card_transactions_v3</a> / query q-118</p>
+    <span id="schedule-note" style="display:block;margin:-8px 0 16px;font-size:12px;color:#8e8d95">Scheduling needs a saved query. Save q-118 first, then pick a cadence.</span>
+
+    <div class="banner error">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+      <div>
+        <h4>Validation failed in clause 5 (having)</h4>
+        <p>Expected a numeric literal after “&gt;”, found “abc”. The run at 09:44:02 was aborted before it reached the warehouse; the results below are from the last successful run at 09:41:16.</p>
+      </div>
+    </div>
+
+    <div class="two-up">
+      <section class="card" style="padding:12px 12px 16px">
+        <div class="chiprow" style="justify-content:space-between;margin-bottom:6px;padding:0 4px">
+          <h3 style="font-size:15px">Clauses</h3>
+          <span class="chip-sm neutral">validated on edit</span>
+        </div>
+
+        <div class="clause">
+          <span class="verb">FROM</span>
+          <span style="font-size:12px;color:#5f5f66">table</span>
+          <select aria-label="Source table">
+            <option selected>warehouse.card_transactions_v3</option>
+            <option>warehouse.customer_profiles</option>
+            <option>warehouse.product_catalog</option>
+            <option>staging.web_events_raw</option>
+            <option>mart.monthly_revenue</option>
+          </select>
+          <button class="rm" type="button" aria-label="Remove from clause">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+
+        <div class="clause">
+          <span class="verb">WHERE</span>
+          <select aria-label="Filter column for status">
+            <option selected>status</option>
+            <option>channel</option>
+            <option>currency</option>
+          </select>
+          <select aria-label="Operator for status" style="max-width:96px">
+            <option selected>=</option>
+            <option>!=</option>
+            <option>in</option>
+          </select>
+          <button class="rm" type="button" aria-label="Remove status clause">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+
+        <div class="clause" style="grid-template-columns:92px minmax(0,1fr) 34px">
+          <span class="verb" style="color:#9a99a1">and</span>
+          <input type="text" value="captured" aria-label="Value for status">
+          <span></span>
+        </div>
+
+        <div class="clause">
+          <span class="verb">WHERE</span>
+          <select aria-label="Filter column for posted_at">
+            <option selected>posted_at</option>
+            <option>amount_eur</option>
+            <option>store_id</option>
+          </select>
+          <select aria-label="Operator for posted_at" style="max-width:96px">
+            <option selected>&gt;=</option>
+            <option>&lt;</option>
+            <option>between</option>
+          </select>
+          <button class="rm" type="button" aria-label="Remove posted_at clause">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+
+        <div class="clause" style="grid-template-columns:92px minmax(0,1fr) 34px">
+          <span class="verb" style="color:#9a99a1">and</span>
+          <input type="text" value="'2025-04-01'" aria-label="Value for posted_at">
+          <span></span>
+        </div>
+
+        <div class="clause">
+          <span class="verb">GROUP BY</span>
+          <select aria-label="Group by column" class="col">
+            <option selected>store_id</option>
+            <option>channel</option>
+            <option>currency</option>
+          </select>
+          <span style="font-size:12px;color:#5f5f66">1 grouping key</span>
+          <button class="rm" type="button" aria-label="Remove group by clause">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+
+        <div class="clause is-error">
+          <span class="verb" style="color:#b3261e">HAVING</span>
+          <select aria-label="Aggregate function" style="grid-column:2 / 3">
+            <option selected>SUM(amount_eur)</option>
+            <option>COUNT(*)</option>
+            <option>AVG(amount_eur)</option>
+          </select>
+          <select aria-label="Operator for having" style="max-width:96px">
+            <option selected>&gt;</option>
+            <option>&gt;=</option>
+            <option>&lt;</option>
+          </select>
+          <button class="rm" type="button" aria-label="Remove having clause">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+        <div class="clause" style="grid-template-columns:92px minmax(0,1fr) 34px;padding-top:0">
+          <span class="verb" style="color:#9a99a1">value</span>
+          <div>
+            <input type="text" value="abc" aria-label="Value for having" aria-invalid="true" aria-describedby="having-error">
+            <p class="clause-help" id="having-error">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 8v5M12 16h.01"/><circle cx="12" cy="12" r="9"/></svg>
+              expected a number, for example 5000.00
+            </p>
+          </div>
+          <span></span>
+        </div>
+
+        <div class="clause">
+          <span class="verb">ORDER BY</span>
+          <select aria-label="Order by expression">
+            <option selected>revenue</option>
+            <option>txns</option>
+          </select>
+          <select aria-label="Order direction" style="max-width:96px">
+            <option selected>desc</option>
+            <option>asc</option>
+          </select>
+          <button class="rm" type="button" aria-label="Remove order by clause">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+
+        <div class="clause">
+          <span class="verb">LIMIT</span>
+          <input type="text" value="100" aria-label="Row limit" class="mono">
+          <span style="font-size:12px;color:#5f5f66">max 5,000</span>
+          <span></span>
+        </div>
+
+        <div class="chiprow" style="margin:10px 12px 0">
+          <button class="chip" type="button">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            Add clause
+          </button>
+          <button class="btn text btn-sm" type="button">Format</button>
+          <button class="btn text btn-sm" type="button">Reset to last run</button>
+        </div>
+      </section>
+
+      <div>
+        <section class="card" style="margin-bottom:16px">
+          <div class="chiprow" style="justify-content:space-between;align-items:baseline;margin-bottom:10px">
+            <h3 style="font-size:15px">SQL preview</h3>
+            <span class="chip-sm warn">1 error</span>
+          </div>
+          <pre class="sqlblock"><code><span class="cm">-- q-118, generated</span>
+<span class="kw">SELECT</span> store_id,
+       <span class="fn">SUM</span>(amount_eur) <span class="kw">AS</span> revenue,
+       <span class="fn">COUNT</span>(*) <span class="kw">AS</span> txns
+<span class="kw">FROM</span> warehouse.card_transactions_v3
+<span class="kw">WHERE</span> status <span class="kw">=</span> <span class="lit">'captured'</span>
+  <span class="kw">AND</span> posted_at <span class="kw">>=</span> <span class="lit">'2025-04-01'</span>
+  <span class="kw">AND</span> amount_eur <span class="kw">></span> <span class="lit">50</span>
+<span class="kw">GROUP BY</span> store_id
+<span class="kw">HAVING</span> <span class="fn">SUM</span>(amount_eur) <span class="kw">></span> <span class="bad">abc</span>
+<span class="kw">ORDER BY</span> revenue <span class="kw">DESC</span>
+<span class="kw">LIMIT</span> <span class="lit">100</span>;</code></pre>
+          <div class="card-foot">
+            <span class="mono" style="color:#5f5f66">est. scan 1.9 GB · 4,812,640 rows</span>
+            <span class="grow"></span>
+            <button class="btn text btn-sm" type="button">Copy</button>
+          </div>
+        </section>
+
+        <section class="card">
+          <h3 style="margin-bottom:10px">Run details</h3>
+          <dl class="kv">
+            <dt>last good run</dt><dd class="mono">2025-04-14 09:41:16</dd>
+            <dt>elapsed</dt><dd class="mono">0.86 s</dd>
+            <dt>rows scanned</dt><dd class="mono">4,812,640</dd>
+            <dt>rows returned</dt><dd class="mono">1,214</dd>
+            <dt>bytes read</dt><dd class="mono">212 MB</dd>
+            <dt>warehouse queue</dt><dd>idle, 0 jobs ahead</dd>
+          </dl>
+          <div class="chiprow" style="margin-top:12px">
+            <button class="btn text btn-sm" type="button" disabled>Cancel run</button>
+            <span class="chip-sm neutral">nothing running</span>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <section class="card" style="margin-top:16px;padding:0;overflow:hidden">
+      <div class="tabletop">
+        <h3 style="font-size:15px">Results preview</h3>
+        <span class="chip-sm info">1,214 rows</span>
+        <span class="mono" style="color:#5f5f66">from the 09:41 run · 8 shown</span>
+        <span class="grow"></span>
+        <a class="btn text btn-sm" href="explore.html">Open in explore</a>
+        <button class="btn btn-sm" type="button" disabled>Export</button>
+      </div>
+      <div class="tablewrap">
+        <table>
+          <thead>
+            <tr><th scope="col">store_id</th><th scope="col" class="cell-num">revenue</th><th scope="col" class="cell-num">txns</th><th scope="col" class="cell-num">avg amount</th><th scope="col">share of revenue</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="cell-id">STR-018</td><td class="cell-num">486,204.55</td><td class="cell-num">8,412</td><td class="cell-num">57.80</td><td><span class="chip-sm info">18.4%</span></td></tr>
+            <tr><td class="cell-id">STR-004</td><td class="cell-num">402,118.90</td><td class="cell-num">7,905</td><td class="cell-num">50.87</td><td><span class="chip-sm info">15.2%</span></td></tr>
+            <tr><td class="cell-id">STR-011</td><td class="cell-num">318,442.10</td><td class="cell-num">6,218</td><td class="cell-num">51.21</td><td><span class="chip-sm neutral">12.0%</span></td></tr>
+            <tr><td class="cell-id">STR-007</td><td class="cell-num">244,910.75</td><td class="cell-num">5,104</td><td class="cell-num">47.98</td><td><span class="chip-sm neutral">9.3%</span></td></tr>
+            <tr><td class="cell-id">STR-002</td><td class="cell-num">198,004.30</td><td class="cell-num">4,118</td><td class="cell-num">48.08</td><td><span class="chip-sm neutral">7.5%</span></td></tr>
+            <tr><td class="cell-id">STR-014</td><td class="cell-num">176,880.20</td><td class="cell-num">3,902</td><td class="cell-num">45.33</td><td><span class="chip-sm neutral">6.7%</span></td></tr>
+            <tr><td class="cell-id">STR-009</td><td class="cell-num">151,442.60</td><td class="cell-num">3,410</td><td class="cell-num">44.41</td><td><span class="chip-sm neutral">5.7%</span></td></tr>
+            <tr><td class="cell-id">STR-021</td><td class="cell-num">142,780.15</td><td class="cell-num">3,188</td><td class="cell-num">44.79</td><td><span class="chip-sm neutral">5.4%</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="pager">
+        <span>8 of <span class="mono" style="color:#1c1b1f">1,214</span> shown · preview capped at 8</span>
+        <span class="grow"></span>
+        <button class="btn text btn-sm" type="button">Show all results</button>
+      </div>
+    </section>
+
+    <div class="two-up" style="margin-top:16px">
+      <section class="card">
+        <h3 style="margin-bottom:10px">Example queries</h3>
+        <div class="chiprow">
+          <button class="chip" type="button">Revenue by store</button>
+          <button class="chip" type="button">Refund rate by channel</button>
+          <button class="chip" type="button">Top 10 customers</button>
+          <button class="chip" type="button">Late captures</button>
+        </div>
+        <p style="margin:12px 0 0;font-size:12px;color:#5f5f66">Example chips replace the clause list. Draft q-118 is kept in history.</p>
+      </section>
+      <section class="card">
+        <h3 style="margin-bottom:0">Scheduled runs</h3>
+        <div class="emptycard" style="box-shadow:none;padding:18px 8px 8px">
+          <div class="glyph">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+          </div>
+          <h3>No schedules for this draft</h3>
+          <p>Save the query, then schedule it daily or hourly. Scheduled runs land in mart.query_results.</p>
+          <button class="btn tonal" type="button" disabled>Create schedule</button>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<footer class="statusstrip">
+  <span><span class="dot busy"></span>last run 09:41:16</span>
+  <span>rows scanned <span class="v">4,812,640</span></span>
+  <span>elapsed <span class="v">0.86 s</span></span>
+  <span class="v" style="color:#b3261e">1 clause invalid</span>
+  <span class="grow"></span>
+  <span>draft <span class="v">q-118</span></span>
+  <span>autosaved <span class="v">09:44:20</span></span>
+</footer>
+</body>
+</html>

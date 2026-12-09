@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Search results · Loom Chat</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Loom</a>
+  <button class="ws-switch" type="button">
+    Loom Studio
+    <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="#241d33" stroke-width="1.6" stroke-linecap="round"/></svg>
+  </button>
+
+  <form class="global-search" role="search" action="search.html" method="get">
+    <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6" fill="none" stroke="#756d87" stroke-width="1.6"/><path d="M10.4 10.4L14 14" stroke="#756d87" stroke-width="1.6" stroke-linecap="round"/></svg>
+    <label class="sr-only" for="workspace-search">Search messages, files and people</label>
+    <input id="workspace-search" name="q" type="search" value="launch date">
+    <span class="kbd">Ctrl K</span>
+    <button class="go" type="submit">Go</button>
+  </form>
+
+  <div class="top-right">
+    <div class="presence" aria-label="5 teammates online">
+      <span class="ava v1" title="Priya Raman">PR</span>
+      <span class="ava v2" title="Tobias Lindqvist">TL</span>
+      <span class="ava v3" title="Mei Chen">MC</span>
+      <span class="ava v4" title="Amara Osei">AO</span>
+      <span class="ava v5" title="Jonas Weber">JW</span>
+    </div>
+    <button class="icon-btn" type="button" aria-label="Notifications, 4 unread">
+      <svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8a5 5 0 0110 0v3l1.6 2.6H3.4L5 11V8z" fill="none" stroke="#241d33" stroke-width="1.5" stroke-linejoin="round"/><path d="M8.2 16a1.9 1.9 0 003.6 0" fill="none" stroke="#241d33" stroke-width="1.5"/></svg>
+      <span class="dot" aria-hidden="true"></span>
+    </button>
+    <button class="icon-btn" type="button" aria-label="Your account, Rowan Hale">
+      <span class="ava sm me" aria-hidden="true">RH</span>
+    </button>
+  </div>
+</header>
+
+<main class="shell page-shell">
+
+  <nav class="rail" aria-label="Loom workspace">
+    <div class="rail-block">
+      <p class="rail-label">Workspace <span>24</span></p>
+      <a class="nav-link" href="index.html">
+        <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="2" width="12" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5 6h6M5 9h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        Workspace <span class="count">11</span>
+      </a>
+      <a class="nav-link" href="thread.html">
+        <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6" cy="6" r="2.4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2.4 13c0-2 1.6-3.2 3.6-3.2S9.6 11 9.6 13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="6.6" r="1.8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        Thread and members
+      </a>
+      <a class="nav-link" href="search.html" aria-current="page">
+        <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10.2 10.2L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        Search
+      </a>
+      <a class="nav-link" href="rooms.html">
+        <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="3" width="11" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5.5 6.5h5M5.5 9.5h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        Browse rooms
+      </a>
+    </div>
+
+    <div class="rail-block">
+      <p class="rail-label">Pinned rooms <span>2</span></p>
+      <a class="nav-link" href="thread.html"><span class="ava sm v2" aria-hidden="true">#</span> launch-brief</a>
+      <a class="nav-link" href="thread.html"><span class="ava sm v3" aria-hidden="true">#</span> design-crit</a>
+    </div>
+
+    <div class="rail-foot">
+      <p class="rail-member"><span class="ava sm me" aria-hidden="true">RH</span> Rowan Hale · you</p>
+      <p class="rail-member"><span class="ava sm v1" aria-hidden="true">PR</span> Priya Raman · admin</p>
+      <button class="invite" type="button">+ Invite teammates</button>
+    </div>
+  </nav>
+
+  <div class="page">
+    <div class="page-head">
+      <div>
+        <h1>Search results</h1>
+        <p>6 results for <strong>launch date</strong> across 24 members, 9 rooms and 201 files.</p>
+      </div>
+      <div class="right">
+        <button class="btn" type="button">Save this search</button>
+        <a class="btn" href="rooms.html">Browse rooms</a>
+      </div>
+    </div>
+
+    <form action="search.html" method="get" role="search" aria-label="Search the workspace">
+      <div class="search-box">
+        <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6" fill="none" stroke="#756d87" stroke-width="1.6"/><path d="M10.4 10.4L14 14" stroke="#756d87" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <label class="sr-only" for="q">Search messages, files and rooms</label>
+        <input id="q" name="q" type="search" value="launch date">
+        <button class="btn primary" type="submit">Search</button>
+      </div>
+    </form>
+
+    <div class="query-chips" aria-label="Recent searches">
+      <a class="query-chip active" href="search.html" aria-current="true">launch date</a>
+      <a class="query-chip" href="search.html">empty state</a>
+      <a class="query-chip" href="search.html">invoice template</a>
+      <a class="query-chip" href="search.html">bundle size</a>
+    </div>
+
+    <section class="result-group" aria-labelledby="g-messages">
+      <div class="group-head">
+        <h2 id="g-messages">Messages</h2>
+        <span class="n">3</span>
+      </div>
+
+      <a class="hit" href="index.html">
+        <div class="top"><span class="room">#launch-brief</span><span>·</span><span class="author">Mei Chen</span><span>·</span><span>Today 09:22</span></div>
+        <p class="txt">Subhead carries the <mark>launch date</mark>: &ldquo;Tidepool v2 ships on 27 March.&rdquo; Same line in the banner and the deck.</p>
+      </a>
+
+      <a class="hit" href="thread.html">
+        <div class="top"><span class="room">#launch-brief</span><span>·</span><span class="author">Priya Raman</span><span>·</span><span>Today 09:14</span></div>
+        <p class="txt">If the <mark>launch date</mark> slips past 27 March we need a second German review, and Ines is away until the 18th.</p>
+      </a>
+
+      <a class="hit" href="thread.html">
+        <div class="top"><span class="room">#frontend</span><span>·</span><span class="author">Tobias Lindqvist</span><span>·</span><span>Yesterday 17:40</span></div>
+        <p class="txt">Feature flags flip on the <mark>launch date</mark> at 09:00 CET. Staging already points at the release branch.</p>
+      </a>
+    </section>
+
+    <section class="result-group" aria-labelledby="g-files">
+      <div class="group-head">
+        <h2 id="g-files">Files</h2>
+        <span class="n">2</span>
+      </div>
+      <table class="file-table">
+        <caption class="sr-only">Files matching launch date</caption>
+        <thead>
+          <tr>
+            <th scope="col">Name</th>
+            <th scope="col">Room</th>
+            <th scope="col">Updated</th>
+            <th scope="col">Size</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a href="thread.html">launch-date-memo.md</a></td>
+            <td>#launch-brief</td>
+            <td class="num">4 Mar 08:12</td>
+            <td class="num">6 KB</td>
+          </tr>
+          <tr>
+            <td><a href="thread.html">tidepool-v2-brief.pdf</a></td>
+            <td>#launch-brief</td>
+            <td class="num">2 Mar 16:30</td>
+            <td class="num">1.2 MB</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="result-group" aria-labelledby="g-rooms">
+      <div class="group-head">
+        <h2 id="g-rooms">Rooms</h2>
+        <span class="n">1</span>
+      </div>
+      <a class="hit" href="rooms.html">
+        <div class="top"><span class="room">#release-war-room</span><span>·</span><span>8 members</span><span>·</span><span>Open until the 27 March <mark>launch date</mark></span></div>
+        <p class="txt">War room for the Tidepool v2 cutover. Status pings every morning at 09:30, all decisions logged in the pinned brief.</p>
+      </a>
+    </section>
+
+    <section class="result-group" aria-labelledby="g-none">
+      <div class="group-head">
+        <h2 id="g-none">Second query · invoice template</h2>
+        <span class="n">0</span>
+      </div>
+      <div class="no-result">
+        <div class="glyph" role="img" aria-label="Empty result">
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.2" fill="none" stroke="#4a3aff" stroke-width="1.8"/><path d="M15 15l5 5" stroke="#4a3aff" stroke-width="1.8" stroke-linecap="round"/><path d="M8 10.5h5" stroke="#4a3aff" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </div>
+        <div>
+          <h3>No results for <mark>invoice template</mark></h3>
+          <p>Nothing in the 201 files, 9 rooms or last 90 days of messages matches both words. Try:</p>
+          <ul>
+            <li>searching <a href="search.html">pricing table</a> instead — that is where the invoicing copy lives</li>
+            <li>dropping the word <em>template</em>, which only appears in the design-crit room</li>
+            <li>checking <a href="rooms.html">#support-escalations</a>, where billing questions get triaged</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <p class="page-foot">
+      <span>Results are limited to rooms you have joined (6 of 9).</span>
+      <a href="rooms.html">Join more rooms</a>
+      <span style="margin-left:auto">Indexed 4 minutes ago</span>
+    </p>
+  </div>
+
+</main>
+</body>
+</html>

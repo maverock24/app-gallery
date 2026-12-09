@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grant Application — Step 1: applicant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="scanlines" aria-hidden="true"></div>
+
+<header class="masthead">
+  <div class="mast-left"><span class="prompt">#</span> grantos 2.4 <span class="sep">::</span> kulturfoerderung region nord <span class="sep">::</span> digital heritage 2025</div>
+  <div class="mast-right"><span>session</span> <b>0x4f2a</b> <span>appl</span> <b>0173</b> <span class="caret" aria-hidden="true"></span></div>
+</header>
+
+<div class="shell">
+  <nav class="steps" aria-label="Application steps">
+    <p class="steps-title"># steps</p>
+    <a class="step is-current" href="index.html" aria-current="page"><span class="mk">[..]</span><span class="no">01</span><span class="nm">applicant</span></a>
+    <a class="step" href="step2.html"><span class="mk">[ ]</span><span class="no">02</span><span class="nm">project</span></a>
+    <a class="step" href="step3.html"><span class="mk">[ ]</span><span class="no">03</span><span class="nm">budget</span></a>
+    <a class="step" href="review.html"><span class="mk">[ ]</span><span class="no">04</span><span class="nm">review</span></a>
+    <a class="step" href="done.html"><span class="mk">[ ]</span><span class="no">05</span><span class="nm">receipt</span></a>
+    <p class="steps-foot">
+      form <span class="k">GA-DH-2025</span><br>
+      deadline <span class="k">2025-04-30</span><br>
+      draft <span class="k">rev 7</span>
+    </p>
+  </nav>
+
+  <main>
+    <div class="pagehead">
+      <h1>01 applicant <span class="sub">/ legal + contact + eligibility</span></h1>
+      <span class="stepof">step 1 of 4</span>
+    </div>
+    <div class="ascii" aria-hidden="true">──────────────────────────────────────────────────────────────────────────────────────────────</div>
+    <p class="crumb">home / applications / <a href="index.html">0173</a> / applicant</p>
+
+    <form action="#" method="get" novalidate>
+      <fieldset>
+        <legend><span class="tag"># a.</span> legal applicant</legend>
+        <div class="grid2">
+          <p class="field">
+            <label for="legal-name">legal name <span class="req">*</span></label>
+            <input type="text" id="legal-name" name="legal-name" value="Waldbach Kulturverein e.V." autocomplete="organization">
+          </p>
+          <p class="field">
+            <label for="legal-form">legal form <span class="req">*</span></label>
+            <select id="legal-form" name="legal-form">
+              <option selected>registered association (e.V.)</option>
+              <option>non-profit limited company (gGmbH)</option>
+              <option>foundation (Stiftung)</option>
+              <option>municipal body</option>
+              <option>informal collective</option>
+            </select>
+          </p>
+          <p class="field">
+            <label for="reg-no">registry number <span class="req">*</span></label>
+            <input type="text" id="reg-no" name="reg-no" value="VR-4412">
+            <span class="msg hint">amtsgericht freiburg · entered as printed on the 2019 register extract</span>
+          </p>
+          <p class="field">
+            <label for="vat">vat id</label>
+            <input type="text" id="vat" name="vat" value="DE 274 993 118">
+          </p>
+          <p class="field">
+            <label for="founded">year founded <span class="req">*</span></label>
+            <input type="number" id="founded" name="founded" value="1998" min="1800" max="2025">
+          </p>
+          <p class="field">
+            <label for="country">registered country <span class="req">*</span></label>
+            <select id="country" name="country">
+              <option selected>Germany</option>
+              <option>Austria</option>
+              <option>Switzerland</option>
+            </select>
+          </p>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="tag"># b.</span> contact</legend>
+        <div class="grid2">
+          <p class="field">
+            <label for="contact">contact person <span class="req">*</span></label>
+            <input type="text" id="contact" name="contact" value="Ilse Brandner" autocomplete="name">
+          </p>
+          <p class="field">
+            <label for="role">role at applicant</label>
+            <input type="text" id="role" name="role" value="Head of archive">
+          </p>
+          <p class="field">
+            <label for="email">primary email <span class="req">*</span></label>
+            <input type="email" id="email" name="email" value="ilse.brandner@waldbach-kultur.de" autocomplete="email">
+          </p>
+          <p class="field is-error">
+            <label for="email-alt">secondary email <span class="opt">(optional)</span></label>
+            <input type="email" id="email-alt" name="email-alt" value="archiv@waldbach-kultur" aria-invalid="true" aria-describedby="email-alt-err">
+            <span class="msg err" id="email-alt-err">! invalid address: no domain suffix after &#8220;kultur&#8221;. leave blank if unused.</span>
+          </p>
+          <p class="field">
+            <label for="phone">phone <span class="req">*</span></label>
+            <input type="tel" id="phone" name="phone" value="+49 761 55 04 212">
+          </p>
+          <p class="field">
+            <label for="street">street address <span class="req">*</span></label>
+            <input type="text" id="street" name="street" value="Muehlgasse 14" autocomplete="street-address">
+          </p>
+          <p class="field">
+            <label for="postcode">postcode / city <span class="req">*</span></label>
+            <input type="text" id="postcode" name="postcode" value="79104 Freiburg im Breisgau">
+          </p>
+          <p class="field">
+            <label for="note">anything the case worker should know</label>
+            <input type="text" id="note" name="note" value="Reachable Tue–Thu before 14:00 CET.">
+          </p>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="tag"># c.</span> eligibility <span class="tag">(pick one)</span></legend>
+        <div class="choice">
+          <input type="radio" id="el-a" name="eligibility" value="nonprofit" checked>
+          <label for="el-a" class="what">registered non-profit, active since 1998
+            <span class="why">requires a valid register extract; yours expires 2026-02-01</span>
+          </label>
+        </div>
+        <div class="choice">
+          <input type="radio" id="el-b" name="eligibility" value="public">
+          <label for="el-b" class="what">public body applying on behalf of a partner
+            <span class="why">attach a cooperation agreement before review</span>
+          </label>
+        </div>
+        <div class="choice">
+          <input type="radio" id="el-c" name="eligibility" value="individual">
+          <label for="el-c" class="what">individual practitioner
+            <span class="why">capped at 4,000 EUR per calendar year; budget step will warn</span>
+          </label>
+        </div>
+        <p class="msg hint" style="margin-top:8px">! switching this option re-checks the budget caps in step 03.</p>
+      </fieldset>
+
+      <div class="actions">
+        <button class="btn" type="button" disabled><span class="b">[ </span>back<span class="b"> ]</span></button>
+        <button class="btn" type="submit"><span class="b">[ </span>save draft<span class="b"> ]</span></button>
+        <button class="btn btn-danger" type="reset"><span class="b">[ </span>reset<span class="b"> ]</span></button>
+        <span class="spacer"></span>
+        <span class="dim">autosave on · rev 7</span>
+        <a class="btn btn-primary" href="step2.html"><span class="b">[ </span>next: 02 project<span class="b"> → ]</span></a>
+      </div>
+    </form>
+
+    <p class="crumb">fields marked <span class="amber">*</span> are required before review. optional fields may be left empty.</p>
+  </main>
+
+  <aside class="help">
+    <h2><span class="pfx">--</span>help applicant</h2>
+    <p>one application per applicant per call. the registry number is checked against the handelsregister nightly, not on save.</p>
+    <p class="cmd"><span class="flag">--eligibility</span> who may apply</p>
+    <ul>
+      <li>registered non-profit, seat in Baden-Wuerttemberg</li>
+      <li>annual turnover under 900,000 EUR</li>
+      <li>no open audit findings from 2024</li>
+    </ul>
+    <p class="cmd"><span class="flag">--contact</span> who we call</p>
+    <p>the contact person receives every status mail. keep the phone number current until 2025-08-31.</p>
+
+    <h2><span class="pfx">--</span>drafts</h2>
+    <div class="empty">
+      <span class="big">[ ] no other drafts</span>
+      this session holds one draft only: appl 0173, rev 7, saved 14:02:11.
+    </div>
+
+    <h2><span class="pfx">--</span>keys</h2>
+    <div class="kv"><span>save</span><b>ctrl+s</b></div>
+    <div class="kv"><span>next step</span><b>ctrl+alt+n</b></div>
+    <div class="kv"><span>help</span><b>ctrl+k</b></div>
+  </aside>
+</div>
+
+<footer class="statusbar">
+  <span class="lbl">status:</span> step 1/4
+  <span class="lbl">fields</span> 24/31
+  <span class="lbl">draft</span> saved 14:02:11
+  <span class="lbl">errors</span> <span class="warn">1</span>
+  <span class="spacer"></span>
+  <span class="lbl">ctrl+k</span> commands
+  <span class="lbl">host</span> gw-04
+</footer>
+</body>
+</html>

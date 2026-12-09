@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Queue · Hype Moderation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to queue</a>
+
+  <header class="hud-top">
+    <a class="logo" href="index.html"><span class="spark" aria-hidden="true"></span>HYPE<b>MOD</b></a>
+    <nav class="tabs" aria-label="Sections">
+      <a href="index.html" aria-current="page">Queue <b>6</b></a>
+      <a href="item.html">Review</a>
+      <a href="reports.html">Reports <b>8</b></a>
+      <a href="policies.html">Policies <b>7</b></a>
+    </nav>
+    <span class="spacer"></span>
+    <div class="keys" role="group" aria-label="Keyboard shortcuts">
+      <span><kbd>A</kbd>approve</span>
+      <span><kbd>R</kbd>remove</span>
+      <span><kbd>J</kbd>next</span>
+      <span><kbd>?</kbd>help</span>
+    </div>
+  </header>
+
+  <div class="strip">
+    <span class="pill-live">LIVE</span>
+    <span>shift 12:00–20:00 EET</span>
+    <span class="on">mod mira.k</span>
+    <span>queue 6</span>
+    <span class="crit">breaching 2</span>
+    <span class="spacer"></span>
+    <span>sync 14:22:07 · region eu-north-1</span>
+  </div>
+
+  <main class="wrap" id="main">
+    <div class="page-head">
+      <div>
+        <h1>Queue</h1>
+        <div class="sub">6 open items · oldest 2h 38m · target handle time 4h</div>
+      </div>
+      <div class="right">
+        <button class="btn ghost" type="button">Assign to me</button>
+        <button class="btn cyan" type="button">Claim next <span class="key">J</span></button>
+      </div>
+    </div>
+
+    <div class="kpis">
+      <div class="kpi mag">
+        <div class="k">Open items</div>
+        <div class="v num">06</div>
+        <div class="d">2 sev-1</div>
+      </div>
+      <div class="kpi amber">
+        <div class="k">SLA under 1h</div>
+        <div class="v num">02</div>
+        <div class="d">escalation fires at 0</div>
+      </div>
+      <div class="kpi cyan">
+        <div class="k">Decisions today</div>
+        <div class="v num">38</div>
+        <div class="d">27 removed, 11 kept</div>
+      </div>
+      <div class="kpi">
+        <div class="k">Median handle</div>
+        <div class="v num">11m</div>
+        <div class="d">team target 15m</div>
+      </div>
+    </div>
+
+    <form class="filters" action="index.html" method="get" aria-label="Filter the queue">
+      <div class="f wide">
+        <label for="q-search">Post ID, handle or text</label>
+        <input id="q-search" type="search" name="q" placeholder="hype-4821, @nova_vxl, …" autocomplete="off">
+      </div>
+      <div class="f">
+        <label for="q-reason">Reason</label>
+        <select id="q-reason" name="reason">
+          <option selected>All reasons</option>
+          <option>Harassment</option>
+          <option>Hate speech</option>
+          <option>Medical misinformation</option>
+          <option>Spam and link farms</option>
+          <option>Copyright</option>
+          <option>Nudity</option>
+        </select>
+      </div>
+      <div class="f">
+        <label for="q-sev">Severity</label>
+        <select id="q-sev" name="sev">
+          <option selected>Any severity</option>
+          <option>SEV-1</option>
+          <option>SEV-2</option>
+          <option>SEV-3</option>
+        </select>
+      </div>
+      <div class="f">
+        <label for="q-assignee">Assignee</label>
+        <select id="q-assignee" name="assignee">
+          <option selected>Anyone</option>
+          <option>mira.k</option>
+          <option>dele.adeyemi</option>
+          <option>unassigned</option>
+        </select>
+      </div>
+      <div class="f">
+        <label for="q-lang">Language</label>
+        <select id="q-lang" name="lang">
+          <option selected>All</option>
+          <option>English</option>
+          <option>Finnish</option>
+          <option>German</option>
+        </select>
+      </div>
+      <div class="push"></div>
+      <button class="btn primary" type="submit">Apply</button>
+      <button class="btn ghost" type="reset">Reset</button>
+    </form>
+
+    <div class="queue">
+      <article class="item sev1">
+        <div class="item-top">
+          <span class="id">HYPE-4821</span>
+          <span class="chip mag">Harassment</span>
+          <span class="sev s1">SEV-1</span>
+          <span class="spacer"></span>
+          <span class="sla urgent num">SLA 00:12:40</span>
+          <span class="chip mute">14 reports</span>
+        </div>
+        <div class="item-body">
+          <div class="thumb" aria-hidden="true">REEL</div>
+          <div class="excerpt">
+            <blockquote>“keep posting and I'll find out where you work. you think deleting the comment helps? i screenshotted everything”</blockquote>
+            <div class="byline">by <b>@nova_vxl</b> · reel_9f21 · posted 12 Mar 14:02 · 2.1k views · 14 reports in 20 min</div>
+          </div>
+        </div>
+        <div class="item-foot">
+          <span>Opened 14:02</span>
+          <span>·</span>
+          <span>Assigned <b style="color:var(--text)">mira.k</b></span>
+          <span>·</span>
+          <span>Repeat offender: 3 upheld in 30 days</span>
+          <div class="acts">
+            <a class="btn small ghost" href="item.html">Open</a>
+            <button class="btn small cyan" type="button">Approve <span class="key">A</span></button>
+            <button class="btn small primary" type="button">Remove <span class="key">R</span></button>
+            <button class="btn small ghost" type="button">Escalate</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="item sev1">
+        <div class="item-top">
+          <span class="id">HYPE-4804</span>
+          <span class="chip mag">Nudity · non-consensual</span>
+          <span class="sev s1">SEV-1</span>
+          <span class="spacer"></span>
+          <span class="sla urgent num">SLA 00:03:18</span>
+          <span class="chip mute">21 reports</span>
+        </div>
+        <div class="item-body">
+          <div class="thumb" aria-hidden="true">REEL</div>
+          <div class="excerpt">
+            <blockquote>“reuploaded from her private account, she asked me to take it down but it's already at 40k. #fyp #foryou”</blockquote>
+            <div class="byline">by <b>@_tesseract</b> · reel_10fe · posted 12 Mar 14:09 · 40.2k views · 21 reports in 8 min</div>
+          </div>
+        </div>
+        <div class="item-foot">
+          <span>Opened 14:11</span>
+          <span>·</span>
+          <span class="chip amber">Legal hold requested</span>
+          <div class="acts">
+            <a class="btn small ghost" href="item.html">Open</a>
+            <button class="btn small cyan" type="button">Approve <span class="key">A</span></button>
+            <button class="btn small primary" type="button">Remove <span class="key">R</span></button>
+            <button class="btn small ghost" type="button">Escalate</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="item sev2">
+        <div class="item-top">
+          <span class="id">HYPE-4815</span>
+          <span class="chip amber">Medical misinformation</span>
+          <span class="sev s2">SEV-2</span>
+          <span class="spacer"></span>
+          <span class="sla close num">SLA 00:44:11</span>
+          <span class="chip mute">9 reports</span>
+        </div>
+        <div class="item-body">
+          <div class="thumb" aria-hidden="true">CLIP</div>
+          <div class="excerpt">
+            <blockquote>“doctors won't tell you this. nine days of celery juice and you can stop your insulin. type 1 is a mineral deficiency.”</blockquote>
+            <div class="byline">by <b>@k0betv</b> · clip_71aa · posted 12 Mar 13:12 · 118k views · 9 reports · 2 medical reviewers flagged</div>
+          </div>
+        </div>
+        <div class="item-foot">
+          <span>Opened 13:12</span>
+          <span>·</span>
+          <span>Assigned <b style="color:var(--text)">dele.adeyemi</b></span>
+          <span>·</span>
+          <span>Policy 3.2 requires a second reviewer</span>
+          <div class="acts">
+            <a class="btn small ghost" href="item.html">Open</a>
+            <button class="btn small cyan" type="button">Approve <span class="key">A</span></button>
+            <button class="btn small primary" type="button">Remove <span class="key">R</span></button>
+            <button class="btn small ghost" type="button">Escalate</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="item sev3">
+        <div class="item-top">
+          <span class="id">HYPE-4819</span>
+          <span class="chip cyan">Spam · link farm</span>
+          <span class="sev s3">SEV-3</span>
+          <span class="spacer"></span>
+          <span class="sla num">SLA 01:48:02</span>
+          <span class="chip mute">6 reports</span>
+        </div>
+        <div class="item-body">
+          <div class="thumb" aria-hidden="true">CLIP</div>
+          <div class="excerpt">
+            <blockquote>“FREE 10K FOLLOWERS in 24h, no login needed. copy the link, hype.boost/x7, works on any account”</blockquote>
+            <div class="byline">by <b>@grimehaus</b> · clip_2c07 · posted 12 Mar 13:31 · 3.4k views · 6 reports · 41 identical captions since 08 Mar</div>
+          </div>
+        </div>
+        <div class="item-foot">
+          <span>Opened 13:31</span>
+          <span>·</span>
+          <span>Cluster: boost-farm-07 (41 posts)</span>
+          <div class="acts">
+            <a class="btn small ghost" href="item.html">Open</a>
+            <button class="btn small cyan" type="button">Approve <span class="key">A</span></button>
+            <button class="btn small primary" type="button">Remove <span class="key">R</span></button>
+            <button class="btn small ghost" type="button">Remove cluster</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="item sev3">
+        <div class="item-top">
+          <span class="id">HYPE-4812</span>
+          <span class="chip cyan">Copyright · audio</span>
+          <span class="sev s3">SEV-3</span>
+          <span class="spacer"></span>
+          <span class="sla num">SLA 03:07:55</span>
+          <span class="chip mute">1 claim</span>
+        </div>
+        <div class="item-body">
+          <div class="thumb" aria-hidden="true">AUDIO</div>
+          <div class="excerpt">
+            <blockquote>“sunset drive (slowed + reverb), full track, 4:12 — claimed by Meridian Records, ISRC FIFR22400117”</blockquote>
+            <div class="byline">by <b>@lowtide_ae</b> · clip_88de · posted 12 Mar 12:58 · 12.7k views · rights-holder claim via portal</div>
+          </div>
+        </div>
+        <div class="item-foot">
+          <span>Opened 12:58</span>
+          <span>·</span>
+          <span>Claimant verified 04 Mar 2025</span>
+          <div class="acts">
+            <a class="btn small ghost" href="item.html">Open</a>
+            <button class="btn small cyan" type="button">Keep + mute audio</button>
+            <button class="btn small primary" type="button">Remove <span class="key">R</span></button>
+            <button class="btn small ghost" type="button">Escalate</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="item sev1 done">
+        <div class="item-top">
+          <span class="id">HYPE-4808</span>
+          <span class="chip mag">Hate speech</span>
+          <span class="sev s1">SEV-1</span>
+          <span class="spacer"></span>
+          <span class="actioned"><span aria-hidden="true">[ x ]</span> Actioned by <b>@mira.k</b> at 13:47</span>
+        </div>
+        <div class="item-body">
+          <div class="thumb" aria-hidden="true">REEL</div>
+          <div class="excerpt dim">
+            <blockquote>“excerpt withheld after removal. 38 seconds, slurs against a named ethnic group, 9.2k views before takedown.”</blockquote>
+            <div class="byline">by <b>@nova_vxl</b> · reel_4b02 · removed under Policy 2.1 · appeal window closes 19 Mar 2025</div>
+          </div>
+        </div>
+        <div class="item-foot">
+          <span>Removed 13:47 · 1 other moderator already decided this item</span>
+          <div class="acts">
+            <a class="btn small ghost" href="item.html">View decision</a>
+            <button class="btn small cyan" type="button" disabled>Approve</button>
+            <button class="btn small primary" type="button" disabled aria-describedby="locked-note">Remove</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="hint" id="locked-note" style="margin-top:8px">Decisions are single-writer. An item actioned by another moderator is read only for 24 hours, then eligible for appeal review.</p>
+
+    <section class="panel" style="margin-top:18px" aria-labelledby="overnight-h">
+      <div class="panel-head">
+        <h2 id="overnight-h">Overnight bucket 00:00–06:00 EET</h2>
+        <span class="meta">0 items · cleared 12 Mar 06:04</span>
+      </div>
+      <div class="panel-body">
+        <div class="empty">
+          <span class="glyph" aria-hidden="true">[ ]</span>
+          <h3>Nothing in the bucket</h3>
+          <p>Autotriage held 4 items overnight and the night shift cleared all of them by 06:04. The next sweep starts at 00:00 and applies Policy 5.3 to link farms only.</p>
+          <a class="btn small ghost" href="policies.html#p5">Overnight rule</a>
+          <button class="btn small ghost" type="button">Pause bucket</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="foot">
+      <span>sla clock started 12 Mar 14:22</span>
+      <a href="item.html">Review item</a>
+      <a href="reports.html">Reports</a>
+      <a href="policies.html">Policies</a>
+      <span>moderator: mira.k · shift lead: dele.adeyemi</span>
+    </div>
+  </main>
+</body>
+</html>

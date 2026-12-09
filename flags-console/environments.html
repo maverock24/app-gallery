@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Environments · Switchboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to environments</a>
+
+  <header class="topbar">
+    <a class="wordmark" href="index.html"><span class="glyph" aria-hidden="true"></span>Switchboard <small>flags</small></a>
+    <span class="plate warn"><span class="plate-tag">hold</span><span class="plate-val">production · guardrail</span></span>
+    <form class="searchbox" role="search" action="index.html" method="get">
+      <label for="q">find</label>
+      <input id="q" type="search" name="q" placeholder="flag key, owner, tag" autocomplete="off">
+    </form>
+    <span class="spacer"></span>
+    <span class="person"><span class="sig" aria-hidden="true"></span>a.osei · approver</span>
+  </header>
+
+  <div class="shell">
+    <nav class="rail" aria-label="Sections">
+      <div class="rail-title">Drawing set</div>
+      <a href="index.html"><span class="idx">01</span>Flags</a>
+      <a href="flag.html"><span class="idx">02</span>Flag detail</a>
+      <a href="audit.html"><span class="idx">03</span>Audit log</a>
+      <a href="environments.html" aria-current="page"><span class="idx">04</span>Environments</a>
+      <div class="measure rail-measure"><span>3</span><span class="line" aria-hidden="true"></span><span>envs</span></div>
+      <p class="rail-note">Promotion path is <b>dev → staging → production</b> and never skips a step. Production writes need <b>2</b> approvals; dev and staging need none.</p>
+    </nav>
+
+    <main class="sheet" id="main">
+      <div class="sec-head">
+        <span class="idx">04</span>
+        <div>
+          <h1>Environments</h1>
+          <div class="sub">3 environments · 7 flags · 16 of 21 states enabled · production holds 2 approvals before any write</div>
+        </div>
+        <div class="right">
+          <a class="btn" href="audit.html">Promotion history</a>
+          <a class="btn primary" href="index.html">Back to flags</a>
+        </div>
+      </div>
+      <div class="measure">
+        <span>promotion path</span>
+        <span class="line" aria-hidden="true"></span>
+        <span class="val">dev → staging → production</span>
+        <span class="line" aria-hidden="true"></span>
+        <span>no skip</span>
+      </div>
+
+      <div class="envs">
+        <section class="env-card" aria-labelledby="dev-h">
+          <span class="plate"><span class="plate-tag">01</span><span class="plate-val">dev</span></span>
+          <h2 id="dev-h" class="sr">Development environment</h2>
+          <div class="big num">7<small> / 7 enabled</small></div>
+          <div class="lbl">all flags live for engineers</div>
+          <div class="meta-list">
+            <div><span>cluster</span><span>helm-dev · eu-north-1</span></div>
+            <div><span>sdk</span><span>helm-flags 3.2</span></div>
+            <div><span>deploy lag</span><span>0m</span></div>
+            <div><span>last promote</span><span>12 Mar 10:48</span></div>
+          </div>
+          <div class="acts">
+            <button class="btn primary" type="button">Promote 7 to staging</button>
+            <a class="btn small" href="audit.html">History</a>
+          </div>
+          <p class="hint" style="margin-top:8px">Promotion copies rule and variant changes, not rollout percentages. Staging keeps its own rollout values.</p>
+        </section>
+
+        <div class="arrow" aria-hidden="true">
+          <svg viewBox="0 0 46 24" role="presentation" focusable="false">
+            <line x1="2" y1="12" x2="38" y2="12"></line>
+            <path d="M38 7 L45 12 L38 17 Z"></path>
+          </svg>
+        </div>
+
+        <section class="env-card" aria-labelledby="stg-h">
+          <span class="plate"><span class="plate-tag">02</span><span class="plate-val">staging</span></span>
+          <h2 id="stg-h" class="sr">Staging environment</h2>
+          <div class="big num">5<small> / 7 enabled</small></div>
+          <div class="lbl">search_rerank_v3 and ai_caption_beta dark</div>
+          <div class="meta-list">
+            <div><span>cluster</span><span>helm-stg · eu-north-1</span></div>
+            <div><span>sdk</span><span>helm-flags 3.2</span></div>
+            <div><span>deploy lag</span><span>4m</span></div>
+            <div><span>last promote</span><span>12 Mar 11:22</span></div>
+          </div>
+          <div class="acts">
+            <button class="btn warn" type="button" disabled aria-describedby="stg-why">Promote 5 to production</button>
+            <a class="btn small" href="environments.html#stg-why">Rollback</a>
+          </div>
+          <p class="why" id="stg-why">Blocked: guardrail checkout-failure-rate reads 1.8% over 24h against a 1.0% ceiling. Approvals 0 of 2 while breached. Promote unlocks automatically when the guardrail reads under 1.0% for 6 hours.</p>
+        </section>
+
+        <div class="arrow" aria-hidden="true">
+          <svg viewBox="0 0 46 24" role="presentation" focusable="false">
+            <line x1="2" y1="12" x2="38" y2="12"></line>
+            <path d="M38 7 L45 12 L38 17 Z"></path>
+          </svg>
+        </div>
+
+        <section class="env-card" aria-labelledby="prd-h">
+          <span class="plate"><span class="plate-tag">03</span><span class="plate-val">production</span></span>
+          <h2 id="prd-h" class="sr">Production environment</h2>
+          <div class="big num">4<small> / 7 enabled</small></div>
+          <div class="lbl">checkout_v2, new_hype_player 25%, billing_dunning, onboarding_coach</div>
+          <div class="meta-list">
+            <div><span>cluster</span><span>helm-prd · eu-north-1</span></div>
+            <div><span>sdk</span><span>helm-flags 3.2</span></div>
+            <div><span>approvals</span><span>2 required</span></div>
+            <div><span>last promote</span><span>12 Mar 11:22</span></div>
+          </div>
+          <div class="acts">
+            <button class="btn" type="button">Roll back last promote</button>
+            <a class="btn small" href="audit.html">Audit</a>
+          </div>
+          <p class="hint" style="margin-top:8px">Rolling back restores the 11 Mar 09:00 snapshot: new_hype_player at 10% and 3 targeting rules.</p>
+        </section>
+      </div>
+
+      <section class="panel" aria-labelledby="meta-h" style="margin-top:16px">
+        <div class="panel-head">
+          <h2 id="meta-h"><span class="idx">04.1</span>Environment register</h2>
+          <span class="meta">read from the cluster at 14:20</span>
+        </div>
+        <table class="audit">
+          <caption class="sr">Environment metadata</caption>
+          <thead>
+            <tr>
+              <th scope="col">Environment</th>
+              <th scope="col">Cluster</th>
+              <th scope="col">Region</th>
+              <th scope="col">Flags enabled</th>
+              <th scope="col">Approvals</th>
+              <th scope="col">Promote window</th>
+              <th scope="col">Last promote</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="actor">dev</td>
+              <td>helm-dev</td>
+              <td>eu-north-1</td>
+              <td class="num">7 of 7</td>
+              <td>0</td>
+              <td>any time</td>
+              <td class="when">12 Mar 10:48 · t.lindqvist</td>
+            </tr>
+            <tr>
+              <td class="actor">staging</td>
+              <td>helm-stg</td>
+              <td>eu-north-1</td>
+              <td class="num">5 of 7</td>
+              <td>0</td>
+              <td>weekdays 07:00–19:00</td>
+              <td class="when">12 Mar 11:22 · t.lindqvist</td>
+            </tr>
+            <tr>
+              <td class="actor">production</td>
+              <td>helm-prd</td>
+              <td>eu-north-1</td>
+              <td class="num">4 of 7</td>
+              <td>2</td>
+              <td>weekdays 09:00–16:00</td>
+              <td class="when">12 Mar 11:22 · t.lindqvist</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="tbl-foot">
+          <span>16 of 21 states enabled</span>
+          <span>·</span>
+          <span>guardrail checks every 60s</span>
+          <div class="right">
+            <button class="btn small" type="button">Re-run health check</button>
+            <button class="btn small" type="button" disabled aria-describedby="clone-why">Clone production to staging</button>
+          </div>
+        </div>
+      </section>
+      <p class="errline" id="clone-why" style="margin-top:6px">Clone is disabled while production holds a guardrail breach. Cloning a breached state into staging would hide the fault.</p>
+
+      <div class="legend-row" style="margin-top:14px">
+        <span><span class="state-dot on" aria-hidden="true"></span>enabled</span>
+        <span><span class="state-dot partial" aria-hidden="true"></span>partially rolled out</span>
+        <span><span class="state-dot off" aria-hidden="true"></span>dark or killed</span>
+        <span>· dashed arrows are promotion paths, solid lines are deploys</span>
+      </div>
+
+      <div class="foot">
+        <span>3 environments</span>
+        <a href="index.html">flags</a>
+        <a href="flag.html">new_hype_player</a>
+        <a href="audit.html">audit log</a>
+        <span>drawn 12 Mar 2025 · 14:22</span>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

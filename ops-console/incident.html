@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Incident timeline · INC-4471 · Sentinel Ops</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <nav class="rail" aria-label="Sentinel screens">
+    <div class="rail-mark" aria-hidden="true">◆</div>
+    <a href="index.html" aria-label="Fleet overview" title="Fleet overview">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+    </a>
+    <a href="service.html" aria-label="Service detail" title="Service detail">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></svg>
+    </a>
+    <a href="incident.html" aria-current="page" aria-label="Incident timeline" title="Incident timeline">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.5 21 19.5H3z"/><path d="M12 9.5v4.5"/><path d="M12 17h.01"/></svg>
+    </a>
+    <a href="alerts.html" aria-label="Alert rules" title="Alert rules">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 15V10a6 6 0 1 0-12 0v5l-2 3h16z"/><path d="M10 21h4"/></svg>
+    </a>
+    <div class="rail-foot" aria-hidden="true">v3</div>
+  </nav>
+  <header class="cmdbar">
+    <span class="brand">SENTINEL <span>OPS</span></span>
+    <span class="sep" aria-hidden="true"></span>
+    <div class="field">
+      <label for="env">env</label>
+      <select id="env" aria-label="Environment">
+        <option selected>prod · eu-north-1</option>
+        <option>prod · us-east-1</option>
+        <option>staging · eu-north-1</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="range">range</label>
+      <select id="range" aria-label="Time range">
+        <option>Last 15m</option>
+        <option selected>Last 1h</option>
+        <option>Last 6h</option>
+        <option>Last 24h</option>
+      </select>
+    </div>
+    <div class="search">
+      <label class="sr-only" for="q">Search services, incidents and alert rules</label>
+      <input id="q" type="search" name="q" placeholder="Search services, incidents, rules" autocomplete="off">
+    </div>
+    <button class="btn ghost" type="button" aria-label="Open command palette">⌘K</button>
+    <span class="spacer"></span>
+    <div class="clock" aria-label="Current time">14:32:08 <b>UTC</b></div>
+    <div class="who"><span class="av" aria-hidden="true">AF</span><span>ana.ferreira</span></div>
+    <a class="btn ghost" href="alerts.html#editor">Alert policy</a>
+  </header>
+  <main id="main" class="main">
+    <div class="page-hd">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Fleet</a> <span aria-hidden="true">/</span> <a href="service.html">payments-gateway</a> <span aria-hidden="true">/</span> INC-4471</nav>
+      <span class="spacer"></span>
+      <span class="stamp">last update 14:31:22 UTC by ana.ferreira</span>
+    </div>
+
+    <section class="sevbar" aria-labelledby="inc-h">
+      <span class="sev">SEV-1</span>
+      <div>
+        <h1 id="inc-h">payments-gateway returning 5xx on card authorisation</h1>
+        <div class="meta-strip" style="margin-top:3px">
+          <span>INC-4471</span>
+          <span>started <b>13:41 UTC</b></span>
+          <span>detected <b>13:44 UTC</b></span>
+          <span>mitigated <b>14:07 UTC</b></span>
+          <span>duration <b>51m</b></span>
+        </div>
+      </div>
+      <span class="spacer"></span>
+      <span class="pill warn">mitigated</span>
+      <button class="btn primary" type="button">Post update</button>
+      <button class="btn" type="button" disabled title="A mitigation must be verified by a second responder">Mark resolved</button>
+    </section>
+
+    <div class="cols wide-left">
+      <div class="stack">
+        <section class="panel" aria-labelledby="tl-h">
+          <div class="panel-hd">
+            <h2 id="tl-h">Incident timeline</h2>
+            <div class="tools"><span class="stamp">9 entries</span><button class="btn sm" type="button">Export</button></div>
+          </div>
+          <ol class="timeline">
+          <li class="crit">
+            <div class="tl-hd"><time datetime="2025-03-11T13:41:00Z">13:41 UTC</time><span class="who2">monitor-bot</span><span class="tl-tag">detected</span></div>
+            <div class="tl-bd">Synthetic probe card_auth_eu failed three consecutive checks from eu-north-1b and eu-north-1c.</div>
+          </li>
+          <li class="crit">
+            <div class="tl-hd"><time datetime="2025-03-11T13:44:00Z">13:44 UTC</time><span class="who2">sentinel</span><span class="tl-tag">alert</span></div>
+            <div class="tl-bd">ALT-1041 fired: payments-gateway 5xx ratio 8.42% over a 2 minute window.</div>
+          </li>
+          <li class="info">
+            <div class="tl-hd"><time datetime="2025-03-11T13:46:00Z">13:46 UTC</time><span class="who2">ana.ferreira</span><span class="tl-tag">acked</span></div>
+            <div class="tl-bd">Ana Ferreira acknowledged as incident commander and opened the bridge.</div>
+          </li>
+          <li class="warn">
+            <div class="tl-hd"><time datetime="2025-03-11T13:49:00Z">13:49 UTC</time><span class="who2">marcus.webb</span><span class="tl-tag">hypothesis</span></div>
+            <div class="tl-bd">First hypothesis: upstream PSP latency. psp-relay-eu p95 climbed from 240 ms to 1,240 ms.</div>
+          </li>
+          <li class="info">
+            <div class="tl-hd"><time datetime="2025-03-11T13:52:00Z">13:52 UTC</time><span class="who2">metrics-bot</span><span class="tl-tag">impact</span></div>
+            <div class="tl-bd">18,420 authorisation requests affected in 11 minutes, 312 distinct customers.</div>
+          </li>
+          <li class="warn">
+            <div class="tl-hd"><time datetime="2025-03-11T13:58:00Z">13:58 UTC</time><span class="who2">priya.raman</span><span class="tl-tag">confirmed</span></div>
+            <div class="tl-bd">Processor confirms degraded card network in eu-north. No credential error on our side.</div>
+          </li>
+          <li class="ok">
+            <div class="tl-hd"><time datetime="2025-03-11T14:04:00Z">14:04 UTC</time><span class="who2">marcus.webb</span><span class="tl-tag">mitigation</span></div>
+            <div class="tl-bd">Circuit breaker enabled. 60% of traffic shifted to psp-relay-eu-2, retries capped at 2.</div>
+          </li>
+          <li class="ok">
+            <div class="tl-hd"><time datetime="2025-03-11T14:07:00Z">14:07 UTC</time><span class="who2">ana.ferreira</span><span class="tl-tag">mitigated</span></div>
+            <div class="tl-bd">5xx ratio down to 2.84%. Manual mitigation recorded against INC-4471.</div>
+          </li>
+          <li class="ok">
+            <div class="tl-hd"><time datetime="2025-03-11T14:31:00Z">14:31 UTC</time><span class="who2">ana.ferreira</span><span class="tl-tag">monitoring</span></div>
+            <div class="tl-bd">Metrics stable for 20 minutes. Incident mitigated, monitoring until 16:00 UTC.</div>
+          </li>
+          </ol>
+        </section>
+
+        <section class="panel" aria-labelledby="note-h">
+          <div class="panel-hd"><h2 id="note-h">Add mitigation note</h2><span class="stamp">visible to responders</span></div>
+          <form class="panel-bd form" action="#note-h" method="post" novalidate>
+            <div>
+              <label class="lbl" for="note">Note</label>
+              <textarea id="note" name="note" rows="3" aria-invalid="true" aria-describedby="note-err note-hint" placeholder="What changed, and how was it verified?">Shifted traffic to psp-relay-eu-2.</textarea>
+              <p class="field-error" id="note-err">
+                <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor"></circle><path d="M8 4.5v4.2M8 11.2v.3" stroke="currentColor"></path></svg>
+                <span>Note must be at least 20 characters and must name the change window.</span>
+              </p>
+              <p class="hint" id="note-hint">39 of 20 characters minimum. Notes are append-only.</p>
+            </div>
+            <div class="actions">
+              <button class="btn primary" type="submit">Attach note</button>
+              <button class="btn" type="reset">Discard draft</button>
+              <span class="spacer"></span>
+              <span class="stamp">autosaved 14:31:44</span>
+            </div>
+          </form>
+        </section>
+      </div>
+
+      <div class="stack">
+        <section class="panel" aria-labelledby="impact-h">
+          <div class="panel-hd"><h2 id="impact-h">Impact</h2><span class="pill crit">SLO breach</span></div>
+          <div class="panel-bd">
+            <dl class="kv">
+              <dt>requests affected</dt><dd>18,420</dd>
+              <dt>customers</dt><dd>312</dd>
+              <dt>revenue at risk</dt><dd>€41,200</dd>
+              <dt>error budget burned</dt><dd>118%</dd>
+              <dt>region</dt><dd>eu-north-1</dd>
+              <dt>affected endpoint</dt><dd>/v3/authorise</dd>
+            </dl>
+          </div>
+          <div class="panel-ft"><a href="service.html">Service detail</a><span class="spacer"></span><a href="alerts.html">ALT-1041</a></div>
+        </section>
+
+        <section class="panel" aria-labelledby="resp-h">
+          <div class="panel-hd"><h2 id="resp-h">Responders</h2><span class="stamp">4 engaged</span></div>
+          <ul class="responders">
+            <li><span class="av" aria-hidden="true">AF</span><span><span class="nm">Ana Ferreira</span> <span class="rl">· incident commander</span></span><span class="stamp">13:46</span></li>
+            <li><span class="av" aria-hidden="true">MW</span><span><span class="nm">Marcus Webb</span> <span class="rl">· on-call SRE</span></span><span class="stamp">13:47</span></li>
+            <li><span class="av" aria-hidden="true">PR</span><span><span class="nm">Priya Raman</span> <span class="rl">· payments lead</span></span><span class="stamp">13:52</span></li>
+            <li><span class="av" aria-hidden="true">TV</span><span><span class="nm">Tomás Vela</span> <span class="rl">· communications</span></span><span class="stamp">14:02</span></li>
+          </ul>
+          <div class="panel-ft"><button class="btn sm" type="button">Add responder</button><span class="spacer"></span><a href="alerts.html">Paging policy</a></div>
+        </section>
+
+        <section class="panel" aria-labelledby="pm-h">
+          <div class="panel-hd"><h2 id="pm-h">Postmortem draft</h2><span class="busy-note" role="status">generating…</span></div>
+          <div class="panel-bd">
+            <div class="skel w80"></div>
+            <div class="skel"></div>
+            <div class="skel w60"></div>
+            <div class="skel w40"></div>
+            <p class="hint" style="margin-top:8px">Template sentinel-sev1 · due 2025-03-13 14:00 UTC</p>
+          </div>
+        </section>
+      </div>
+    </div>
+    <p class="stamp">Sentinel Ops · tenant kestrel-prod · data sampled 2025-03-11 14:32:08 UTC · retention 30d</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Positions · Market Desk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to positions and P&amp;L</a>
+
+  <header class="topbar">
+    <div class="brand">Market<span>Desk</span></div>
+    <form class="sym-search" role="search" onsubmit="return false">
+      <label class="sr-only" for="sym-search">Search symbols</label>
+      <input id="sym-search" type="search" placeholder="Search symbol or name   /" autocomplete="off" data-filter-target=".wl-list .wl-item">
+      <button class="btn sm" type="submit">Go</button>
+    </form>
+    <div class="acct">
+      <span class="chip"><span class="lbl">Acct</span> 8841 · MARGIN</span>
+      <span class="chip"><span class="lbl">NAV</span> <strong>819,402.65</strong></span>
+      <div class="clock"><div class="t">15:42:07</div><div class="d">Mon 18 Nov 2024 · UTC</div></div>
+    </div>
+  </header>
+
+  <nav class="tabbar" aria-label="Market Desk screens">
+    <a href="index.html">Overview <span class="kbd">1</span></a>
+    <a href="instrument.html">Instrument <span class="kbd">2</span></a>
+    <a href="watchlist.html">Watchlist <span class="kbd">3</span></a>
+    <a href="orders.html">Orders <span class="kbd">4</span></a>
+    <a href="positions.html" aria-current="page">Positions <span class="kbd">5</span></a>
+    <div class="tab-right">
+      <span class="market-open">US session open</span>
+      <span>Equity 819,402.65 · margin</span>
+    </div>
+  </nav>
+
+  <div class="shell">
+    <aside class="watchcol" aria-label="Watchlist">
+      <div class="watchcol-head">
+        <h2>Watchlist · Core</h2>
+        <span class="count">12/12</span>
+      </div>
+      <ul class="wl-list">
+        <li class="wl-item" data-symbol="NVDA NVIDIA">
+          <a class="s" href="instrument.html">NVDA</a>
+          <a class="nm" href="instrument.html">NVIDIA Corp</a>
+          <span class="p">138.42</span><span class="c up">2.84%</span>
+        </li>
+        <li class="wl-item" data-symbol="AAPL Apple">
+          <a class="s" href="instrument.html">AAPL</a>
+          <a class="nm" href="instrument.html">Apple Inc</a>
+          <span class="p">232.17</span><span class="c up">0.61%</span>
+        </li>
+        <li class="wl-item" data-symbol="MSFT Microsoft">
+          <a class="s" href="instrument.html">MSFT</a>
+          <a class="nm" href="instrument.html">Microsoft Corp</a>
+          <span class="p">421.88</span><span class="c down">0.42%</span>
+        </li>
+        <li class="wl-item" data-symbol="TSLA Tesla">
+          <a class="s" href="instrument.html">TSLA</a>
+          <a class="nm" href="instrument.html">Tesla Inc</a>
+          <span class="p">248.09</span><span class="c down">1.87%</span>
+        </li>
+        <li class="wl-item" data-symbol="AMD Advanced Micro Devices">
+          <a class="s" href="instrument.html">AMD</a>
+          <a class="nm" href="instrument.html">Advanced Micro Devices</a>
+          <span class="p">156.34</span><span class="c up">1.12%</span>
+        </li>
+        <li class="wl-item" data-symbol="ASML ASML Holding">
+          <a class="s" href="instrument.html">ASML</a>
+          <a class="nm" href="instrument.html">ASML Holding NV</a>
+          <span class="p">742.90</span><span class="c down">0.68%</span>
+        </li>
+        <li class="wl-item" data-symbol="GOOGL Alphabet">
+          <a class="s" href="instrument.html">GOOGL</a>
+          <a class="nm" href="instrument.html">Alphabet Inc Cl A</a>
+          <span class="p">176.32</span><span class="c up">0.18%</span>
+        </li>
+        <li class="wl-item" data-symbol="META Meta Platforms">
+          <a class="s" href="instrument.html">META</a>
+          <a class="nm" href="instrument.html">Meta Platforms Inc</a>
+          <span class="p">588.14</span><span class="c up">1.42%</span>
+        </li>
+        <li class="wl-item" data-symbol="AVGO Broadcom">
+          <a class="s" href="instrument.html">AVGO</a>
+          <a class="nm" href="instrument.html">Broadcom Inc</a>
+          <span class="p">172.65</span><span class="c up">1.05%</span>
+        </li>
+        <li class="wl-item" data-symbol="SHEL Shell">
+          <a class="s" href="instrument.html">SHEL</a>
+          <a class="nm" href="instrument.html">Shell plc</a>
+          <span class="p">67.18</span><span class="c down">0.24%</span>
+        </li>
+        <li class="wl-item" data-symbol="JPM JPMorgan">
+          <a class="s" href="instrument.html">JPM</a>
+          <a class="nm" href="instrument.html">JPMorgan Chase &amp; Co</a>
+          <span class="p">241.08</span><span class="c down">0.12%</span>
+        </li>
+        <li class="wl-item" data-symbol="UNH UnitedHealth">
+          <a class="s" href="instrument.html">UNH</a>
+          <a class="nm" href="instrument.html">UnitedHealth Group</a>
+          <span class="p">512.44</span><span class="c down">2.31%</span>
+        </li>
+      </ul>
+      <div class="watchcol-foot">
+        <dl>
+          <div class="kv"><dt>NAV</dt><dd>819,402.65</dd></div>
+          <div class="kv"><dt>Day P&amp;L</dt><dd class="up">+5,175.40</dd></div>
+          <div class="kv"><dt>Open P&amp;L</dt><dd class="up">+23,402.70</dd></div>
+        </dl>
+        <a class="manage-link" href="orders.html">Orders →</a>
+      </div>
+    </aside>
+
+    <main id="main">
+      <div class="page-head">
+        <div>
+          <h1>Positions</h1>
+          <p class="sub">Acct 8841 · 5 positions · marked 15:42:07 UTC · USD base</p>
+        </div>
+        <div class="head-actions">
+          <button class="btn" type="button">Download statement</button>
+          <button class="btn" type="button" disabled title="Options entitlement is not enabled on account 8841">Hedge with options</button>
+          <a class="btn primary" href="orders.html">Trade</a>
+        </div>
+      </div>
+
+      <section class="kpi-row" aria-label="Account summary">
+        <div class="kpi">
+          <div class="k">Net asset value</div>
+          <div class="v">819,402.65</div>
+          <div class="s up">+5,175.40 · +0.63% today</div>
+        </div>
+        <div class="kpi">
+          <div class="k">Unrealised P&amp;L</div>
+          <div class="v up">+23,402.70</div>
+          <div class="s">+6.19% on net cost 377,795.40</div>
+        </div>
+        <div class="kpi">
+          <div class="k">Gross exposure</div>
+          <div class="v">525,243.10</div>
+          <div class="s">64.1% of NAV · 5 lines</div>
+        </div>
+        <div class="kpi">
+          <div class="k">Cash</div>
+          <div class="v">418,204.55</div>
+          <div class="s">51.0% of NAV · no debit balance</div>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="pnl-h">
+        <div class="panel-head">
+          <h2 id="pnl-h">Open positions · P&amp;L</h2>
+          <span class="meta">Mark source: consolidated last · T+1 settlement</span>
+        </div>
+        <div class="panel-body flush">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Symbol</th>
+                <th scope="col">Side</th>
+                <th scope="col" class="num">Qty</th>
+                <th scope="col" class="num">Avg cost</th>
+                <th scope="col" class="num">Last</th>
+                <th scope="col" class="num">Market value</th>
+                <th scope="col" class="num">Day P&amp;L</th>
+                <th scope="col" class="num">Unrealised</th>
+                <th scope="col" class="num">% NAV</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" class="sym-cell"><a href="instrument.html">NVDA</a><span class="sm">NVIDIA Corp</span></th>
+                <td><span class="pill up">Long</span></td>
+                <td class="num">1,200</td>
+                <td class="num price">121.18</td>
+                <td class="num price">138.42</td>
+                <td class="num">166,104.00</td>
+                <td class="num up">4,584.00</td>
+                <td class="num up">20,688.00</td>
+                <td class="num">20.3%</td>
+              </tr>
+              <tr>
+                <th scope="row" class="sym-cell"><a href="instrument.html">AAPL</a><span class="sm">Apple Inc</span></th>
+                <td><span class="pill up">Long</span></td>
+                <td class="num">400</td>
+                <td class="num price">226.40</td>
+                <td class="num price">232.17</td>
+                <td class="num">92,868.00</td>
+                <td class="num up">564.00</td>
+                <td class="num up">2,308.00</td>
+                <td class="num">11.3%</td>
+              </tr>
+              <tr>
+                <th scope="row" class="sym-cell"><a href="instrument.html">MSFT</a><span class="sm">Microsoft Corp</span></th>
+                <td><span class="pill up">Long</span></td>
+                <td class="num">220</td>
+                <td class="num price">418.02</td>
+                <td class="num price">421.88</td>
+                <td class="num">92,813.60</td>
+                <td class="num down">−391.60</td>
+                <td class="num up">849.20</td>
+                <td class="num">11.3%</td>
+              </tr>
+              <tr>
+                <th scope="row" class="sym-cell"><a href="instrument.html">ASML</a><span class="sm">ASML Holding NV</span></th>
+                <td><span class="pill up">Long</span></td>
+                <td class="num">150</td>
+                <td class="num price">768.10</td>
+                <td class="num price">742.90</td>
+                <td class="num">111,435.00</td>
+                <td class="num down">−763.50</td>
+                <td class="num down">−3,780.00</td>
+                <td class="num">13.6%</td>
+              </tr>
+              <tr>
+                <th scope="row" class="sym-cell"><a href="instrument.html">TSLA</a><span class="sm">Tesla Inc</span></th>
+                <td><span class="pill down">Short</span></td>
+                <td class="num">250</td>
+                <td class="num price">261.44</td>
+                <td class="num price">248.09</td>
+                <td class="num">−62,022.50</td>
+                <td class="num up">1,182.50</td>
+                <td class="num up">3,337.50</td>
+                <td class="num">−7.6%</td>
+              </tr>
+              <tr class="row-flagged">
+                <th scope="row" colspan="5">Total · 4 long, 1 short</th>
+                <td class="num price">401,198.10</td>
+                <td class="num up">5,175.40</td>
+                <td class="num up">23,402.70</td>
+                <td class="num">48.9%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="cols cols-2b">
+        <div>
+          <section class="panel" aria-labelledby="exp-h">
+            <div class="panel-head">
+              <h2 id="exp-h">Gross exposure by position</h2>
+              <span class="meta">525,243.10 · 64.1% of NAV</span>
+            </div>
+            <div class="exposure">
+              <div class="exp-row"><span class="s">NVDA</span><span class="tr"><span class="fl" style="width:31.6%"></span></span><span class="v">166,104.00</span><span class="pc">31.6%</span></div>
+              <div class="exp-row"><span class="s">ASML</span><span class="tr"><span class="fl" style="width:21.2%"></span></span><span class="v">111,435.00</span><span class="pc">21.2%</span></div>
+              <div class="exp-row"><span class="s">AAPL</span><span class="tr"><span class="fl" style="width:17.7%"></span></span><span class="v">92,868.00</span><span class="pc">17.7%</span></div>
+              <div class="exp-row"><span class="s">MSFT</span><span class="tr"><span class="fl" style="width:17.7%"></span></span><span class="v">92,813.60</span><span class="pc">17.7%</span></div>
+              <div class="exp-row"><span class="s">TSLA</span><span class="tr"><span class="fl short" style="width:11.8%"></span></span><span class="v">−62,022.50</span><span class="pc">11.8%</span></div>
+              <div class="exp-scale"><span>0</span><span>Gross 525,243.10</span><span>100%</span></div>
+            </div>
+            <div class="panel-head" style="border-top:1px solid var(--rule)">
+              <h2>Balance sheet mix</h2>
+              <span class="meta">% of NAV</span>
+            </div>
+            <div class="panel-body" style="padding-top:4px">
+              <div class="bar-row"><span class="lb">Long book</span><span class="tr"><span class="fl up" style="width:56.5%"></span></span><span class="vv">56.5%</span></div>
+              <div class="bar-row"><span class="lb">Short book</span><span class="tr"><span class="fl down" style="width:7.6%"></span></span><span class="vv">−7.6%</span></div>
+              <div class="bar-row"><span class="lb">Cash</span><span class="tr"><span class="fl amber" style="width:51.0%"></span></span><span class="vv">51.0%</span></div>
+              <div class="bar-row"><span class="lb">Net exposure</span><span class="tr"><span class="fl" style="width:49.0%;background:#e8e4d9"></span></span><span class="vv">49.0%</span></div>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="margin-h">
+            <div class="panel-head">
+              <h2 id="margin-h">Margin and liquidity</h2>
+              <span class="meta">Reg T · portfolio margin off</span>
+            </div>
+            <div class="panel-body">
+              <dl>
+                <div class="kv"><dt>Initial margin used</dt><dd>210,097.24 · 40.0% of gross</dd></div>
+                <div class="kv"><dt>Maintenance requirement</dt><dd>157,572.93 · 30.0% of gross</dd></div>
+                <div class="kv"><dt>Excess liquidity</dt><dd>661,829.72</dd></div>
+                <div class="kv"><dt>Buying power</dt><dd>418,204.55</dd></div>
+                <div class="kv"><dt>Short borrow fee</dt><dd>TSLA 3.20% p.a.</dd></div>
+                <div class="kv"><dt>Next margin call</dt><dd>NAV below 210,097.24</dd></div>
+              </dl>
+            </div>
+          </section>
+        </div>
+
+        <div>
+          <section class="panel" aria-labelledby="risk-h">
+            <div class="panel-head">
+              <h2 id="risk-h">Risk notes</h2>
+              <span class="meta">Pre-trade checks · 15:40 UTC</span>
+            </div>
+            <ul class="risk-notes">
+              <li>
+                <span class="n">01</span>
+                <span><strong>Semiconductor concentration is 33.9% of NAV</strong> (NVDA + ASML), above the 25% soft limit in the investment policy. Trim on strength above 140.00 or hedge with the index future.<span class="lv">Priority · high</span></span>
+              </li>
+              <li>
+                <span class="n">02</span>
+                <span><strong>TSLA short borrow is hard.</strong> Annualised fee 3.20%, locate renews daily. At 09:44 UTC there were 0 shares available, which is why ORD-4823 was rejected.<span class="lv">Priority · high</span></span>
+              </li>
+              <li>
+                <span class="n">03</span>
+                <span><strong>ASML is unhedged EUR exposure</strong> of 111,435.00 (≈ €105,300 at 1.0585). No FX hedge is booked on this account.<span class="lv">Priority · medium</span></span>
+              </li>
+              <li>
+                <span class="n">04</span>
+                <span><strong>Cash is 51.0% of NAV</strong>, so the book has room for one more line of roughly 100,000 without using margin.<span class="lv">Priority · low</span></span>
+              </li>
+            </ul>
+          </section>
+
+          <section class="panel" aria-labelledby="ca-h">
+            <div class="panel-head">
+              <h2 id="ca-h">Corporate actions · 14 days</h2>
+              <span class="meta">None</span>
+            </div>
+            <div class="empty">
+              <div class="big">— CLEAR —</div>
+              <p>No dividends, splits or proxy events in the next 14 days across the five open lines.</p>
+              <p><a href="watchlist.html">Add an event alert</a></p>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="stress-h">
+            <div class="panel-head">
+              <h2 id="stress-h">Stress test</h2>
+              <span class="meta">Instantaneous shock</span>
+            </div>
+            <div class="panel-body">
+              <div class="bar-row"><span class="lb">Semis −10%</span><span class="tr"><span class="fl down" style="width:66%"></span></span><span class="vv down">−27,754</span></div>
+              <div class="bar-row"><span class="lb">S&amp;P −5%</span><span class="tr"><span class="fl down" style="width:38%"></span></span><span class="vv down">−15,904</span></div>
+              <div class="bar-row"><span class="lb">Rates +50bp</span><span class="tr"><span class="fl down" style="width:12%"></span></span><span class="vv down">−5,120</span></div>
+              <button class="btn sm" type="button" style="margin-top:8px">Run custom scenario</button>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <footer class="statusbar">
+    <span class="conn">CONNECTED</span>
+    <span>ARCA · 14 ms</span>
+    <span>Feed 15:42:07 UTC</span>
+    <span class="warn">LSE delayed 15 min</span>
+    <div class="r">
+      <span>Marks: consolidated last</span>
+      <button type="button" disabled title="No open orders are selected for cancellation">Cancel all</button>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

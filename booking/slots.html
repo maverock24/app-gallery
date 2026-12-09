@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Choose time — Terva Clinic</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="shell topbar__inner">
+    <a class="brand" href="index.html">
+      <span class="brand__mark" aria-hidden="true">T</span>
+      <span>Terva Clinic<small>Helsinki · physio &amp; wellbeing</small></span>
+    </a>
+    <nav class="topbar__nav" aria-label="Primary">
+      <a href="index.html">Book</a>
+      <a href="bookings.html">My bookings</a>
+    </nav>
+    <a class="account" href="bookings.html">
+      <span class="avatar avatar--sage" aria-hidden="true">IL</span>
+      <span class="name">Ingrid Laine</span>
+    </a>
+  </div>
+</header>
+
+<main class="shell main" id="main">
+  <div class="page-head">
+    <p class="step-count">Step 2 of 3 · time</p>
+    <h1>Choose a time</h1>
+    <p class="sub">Physiotherapy assessment, 45 minutes with Aino Kallio. Times in the coming week; sessions start on the hour.</p>
+    <ol class="progress" aria-label="Booking progress">
+      <li><a href="index.html">Service</a></li>
+      <li><a href="slots.html" aria-current="step">Time</a></li>
+      <li><a href="confirm.html">Confirm</a></li>
+    </ol>
+  </div>
+
+  <div class="grid grid--main">
+    <section class="card" aria-labelledby="week-heading">
+      <div class="week-head">
+        <div class="week-label" id="week-heading">
+          Week 20 · 12–18 May 2025
+          <small>Physiotherapy assessment · Aino Kallio</small>
+        </div>
+        <div class="week-nav">
+          <button class="icon-btn" type="button" aria-label="Previous week, 5–11 May">
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 6l-6 6 6 6"/></svg>
+          </button>
+          <button class="icon-btn" type="button" aria-label="Next week, 19–25 May">
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:18px;align-items:flex-end;flex-wrap:wrap;justify-content:space-between;margin-bottom:14px">
+        <div>
+          <label class="label" for="practitioner" style="margin-bottom:6px">Practitioner</label>
+          <select class="select" id="practitioner" name="practitioner" style="min-width:230px">
+            <option value="aino" selected>Aino Kallio — physiotherapist</option>
+            <option value="tuomas">Tuomas Lahti — physiotherapist</option>
+            <option value="any">Any available practitioner</option>
+          </select>
+        </div>
+        <p class="busy"><span class="busy__dot" aria-hidden="true"></span> Live availability · checked 09:41</p>
+      </div>
+
+      <table class="week">
+        <caption>45-minute sessions, Helsinki time (EEST, UTC+3). Select a free time to hold it for 15 minutes.</caption>
+        <thead>
+          <tr>
+            <th scope="col"><span class="tiny">Time</span></th>
+            <th scope="col">Mon<span>12 May</span></th>
+            <th scope="col">Tue<span>13 May</span></th>
+            <th scope="col">Wed<span>14 May</span></th>
+            <th scope="col">Thu<span>15 May</span></th>
+            <th scope="col">Fri<span>16 May</span></th>
+            <th scope="col">Sat<span>17 May</span></th>
+            <th scope="col">Sun<span>18 May</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">08:00</th>
+            <td><button class="slot slot--taken" type="button" disabled aria-label="Monday 12 May at 08:00, taken"><span aria-hidden="true">—</span></button></td>
+            <td><button class="slot" type="button" aria-label="Tuesday 13 May at 08:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><button class="slot slot--taken" type="button" disabled aria-label="Wednesday 14 May at 08:00, taken"><span aria-hidden="true">—</span></button></td>
+            <td><button class="slot" type="button" aria-label="Thursday 15 May at 08:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><button class="slot" type="button" aria-label="Friday 16 May at 08:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><span class="slot slot--closed" role="img" aria-label="Saturday 17 May at 08:00, closed">—</span></td>
+            <td><span class="slot slot--closed" role="img" aria-label="Sunday 18 May, clinic closed">—</span></td>
+          </tr>
+          <tr>
+            <th scope="row">09:00</th>
+            <td><button class="slot" type="button" aria-label="Monday 12 May at 09:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><button class="slot" type="button" aria-label="Tuesday 13 May at 09:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><button class="slot" type="button" aria-label="Wednesday 14 May at 09:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><button class="slot slot--taken" type="button" disabled aria-label="Thursday 15 May at 09:00, taken"><span aria-hidden="true">—</span></button></td>
+            <td><button class="slot" type="button" aria-label="Friday 16 May at 09:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><button class="slot" type="button" aria-label="Saturday 17 May at 09:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><span class="slot slot--closed" role="img" aria-label="Sunday 18 May, clinic closed">—</span></td>
+          </tr>
+          <tr>
+            <th scope="row">10:00</th>
+            <td><button class="slot" type="button" aria-label="Monday 12 May at 10:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><button class="slot slot--taken" type="button" disabled aria-label="Tuesday 13 May at 10:00, taken"><span aria-hidden="true">—</span></button></td>
+            <td><button class="slot slot--selected" type="button" aria-pressed="true" aria-label="Wednesday 14 May at 10:00, selected"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#ffffff" stroke-width="2"><path d="M5 12.5l4.5 4.5L19 7"/></svg></button></td>
+            <td><button class="slot" type="button" aria-label="Thursday 15 May at 10:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><button class="slot" type="button" aria-label="Friday 16 May at 10:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><button class="slot" type="button" aria-label="Saturday 17 May at 10:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><span class="slot slot--closed" role="img" aria-label="Sunday 18 May, clinic closed">—</span></td>
+          </tr>
+          <tr>
+            <th scope="row">11:00</th>
+            <td><button class="slot slot--taken" type="button" disabled aria-label="Monday 12 May at 11:00, taken"><span aria-hidden="true">—</span></button></td>
+            <td><button class="slot" type="button" aria-label="Tuesday 13 May at 11:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><button class="slot slot--taken" type="button" disabled aria-label="Wednesday 14 May at 11:00, taken"><span aria-hidden="true">—</span></button></td>
+            <td><button class="slot" type="button" aria-label="Thursday 15 May at 11:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><button class="slot slot--taken" type="button" disabled aria-label="Friday 16 May at 11:00, taken"><span aria-hidden="true">—</span></button></td>
+            <td><button class="slot slot--taken" type="button" disabled aria-label="Saturday 17 May at 11:00, taken"><span aria-hidden="true">—</span></button></td>
+            <td><span class="slot slot--closed" role="img" aria-label="Sunday 18 May, clinic closed">—</span></td>
+          </tr>
+          <tr>
+            <th scope="row">13:00</th>
+            <td><button class="slot" type="button" aria-label="Monday 12 May at 13:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><button class="slot slot--taken" type="button" disabled aria-label="Tuesday 13 May at 13:00, taken"><span aria-hidden="true">—</span></button></td>
+            <td><button class="slot" type="button" aria-label="Wednesday 14 May at 13:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><button class="slot slot--taken" type="button" disabled aria-label="Thursday 15 May at 13:00, taken"><span aria-hidden="true">—</span></button></td>
+            <td><button class="slot" type="button" aria-label="Friday 16 May at 13:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><button class="slot" type="button" aria-label="Saturday 17 May at 13:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><span class="slot slot--closed" role="img" aria-label="Sunday 18 May, clinic closed">—</span></td>
+          </tr>
+          <tr>
+            <th scope="row">14:00</th>
+            <td><button class="slot" type="button" aria-label="Monday 12 May at 14:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><button class="slot" type="button" aria-label="Tuesday 13 May at 14:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><button class="slot" type="button" aria-label="Wednesday 14 May at 14:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><button class="slot slot--taken" type="button" disabled aria-label="Thursday 15 May at 14:00, taken"><span aria-hidden="true">—</span></button></td>
+            <td><button class="slot" type="button" aria-label="Friday 16 May at 14:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><span class="slot slot--closed" role="img" aria-label="Saturday 17 May at 14:00, closed">—</span></td>
+            <td><span class="slot slot--closed" role="img" aria-label="Sunday 18 May, clinic closed">—</span></td>
+          </tr>
+          <tr>
+            <th scope="row">15:00</th>
+            <td><button class="slot slot--taken" type="button" disabled aria-label="Monday 12 May at 15:00, taken"><span aria-hidden="true">—</span></button></td>
+            <td><button class="slot" type="button" aria-label="Tuesday 13 May at 15:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><button class="slot slot--taken" type="button" disabled aria-label="Wednesday 14 May at 15:00, taken"><span aria-hidden="true">—</span></button></td>
+            <td><button class="slot" type="button" aria-label="Thursday 15 May at 15:00, available"><span class="slot__dot" aria-hidden="true"></span></button></td>
+            <td><button class="slot slot--taken" type="button" disabled aria-label="Friday 16 May at 15:00, taken"><span aria-hidden="true">—</span></button></td>
+            <td><span class="slot slot--closed" role="img" aria-label="Saturday 17 May at 15:00, closed">—</span></td>
+            <td><span class="slot slot--closed" role="img" aria-label="Sunday 18 May, clinic closed">—</span></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="legend" aria-label="Slot states">
+        <span><i class="swatch" aria-hidden="true"></i> Free</span>
+        <span><i class="swatch swatch--taken" aria-hidden="true"></i> Taken</span>
+        <span><i class="swatch swatch--picked" aria-hidden="true"></i> Selected</span>
+        <span><i class="swatch swatch--closed" aria-hidden="true"></i> Clinic closed</span>
+      </div>
+
+      <div class="slot-empty" style="margin-top:24px">
+        <strong style="font-weight:400">Sunday 18 May is closed.</strong> The next Sunday clinic is 25 May, massage only. Weekday times update every morning at 08:00.
+      </div>
+    </section>
+
+    <aside class="card card--sticky" aria-labelledby="pick-heading">
+      <h2 id="pick-heading" style="font-size:19px;margin-bottom:4px">Your selection</h2>
+      <p class="tiny" style="margin:0 0 16px">Held for 15 minutes while you confirm.</p>
+      <div class="summary-who">
+        <div class="date-chip">
+          <strong>14</strong>
+          <span>May</span>
+        </div>
+        <div>
+          <strong>Wednesday 14 May</strong>
+          <p class="tiny" style="margin:2px 0 0">10:00–10:45 · Helsinki time</p>
+        </div>
+      </div>
+      <dl style="margin:14px 0 0">
+        <div class="summary-row"><dt>Service</dt><dd>Physiotherapy assessment</dd></div>
+        <div class="summary-row"><dt>Practitioner</dt><dd>Aino Kallio</dd></div>
+        <div class="summary-row"><dt>Duration</dt><dd>45 minutes</dd></div>
+        <div class="summary-row"><dt>Where</dt><dd>Iso Roobertinkatu 21</dd></div>
+      </dl>
+      <div class="summary-total"><span>Total</span><span>89 €</span></div>
+      <p class="tiny" style="margin:10px 0 0">Paid at the clinic by card. Cancellation is free until 24 hours before.</p>
+      <a class="btn btn--block" href="confirm.html" style="margin-top:18px">Continue</a>
+      <div style="display:flex;gap:14px;justify-content:space-between;margin-top:14px">
+        <a class="tiny" href="index.html">Change service</a>
+        <a class="tiny" href="bookings.html">See my bookings</a>
+      </div>
+      <hr class="divider">
+      <p class="label" style="margin-bottom:6px">Not quite right?</p>
+      <p class="tiny" style="margin:0">The next physiotherapy time with Aino after this week is Monday 19 May at 09:00. Tuomas has Friday 16 May at 13:00 free.</p>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="shell footer__inner">
+    <span>Terva Clinic · Iso Roobertinkatu 21, Helsinki · +358 9 612 40 88</span>
+    <nav aria-label="Footer">
+      <a href="index.html">Book a time</a>
+      <a href="bookings.html">My bookings</a>
+      <a href="slots.html" aria-current="page">This week’s times</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

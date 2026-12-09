@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Instrument · NVDA · Market Desk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to instrument detail</a>
+
+  <header class="topbar">
+    <div class="brand">Market<span>Desk</span></div>
+    <form class="sym-search" role="search" onsubmit="return false">
+      <label class="sr-only" for="sym-search">Search symbols</label>
+      <input id="sym-search" type="search" placeholder="Search symbol or name   /" autocomplete="off" data-filter-target=".wl-list .wl-item">
+      <button class="btn sm" type="submit">Go</button>
+    </form>
+    <div class="acct">
+      <span class="chip"><span class="lbl">Acct</span> 8841 · MARGIN</span>
+      <span class="chip"><span class="lbl">NAV</span> <strong>819,402.65</strong></span>
+      <div class="clock"><div class="t">15:42:07</div><div class="d">Mon 18 Nov 2024 · UTC</div></div>
+    </div>
+  </header>
+
+  <nav class="tabbar" aria-label="Market Desk screens">
+    <a href="index.html">Overview <span class="kbd">1</span></a>
+    <a href="instrument.html" aria-current="page">Instrument <span class="kbd">2</span></a>
+    <a href="watchlist.html">Watchlist <span class="kbd">3</span></a>
+    <a href="orders.html">Orders <span class="kbd">4</span></a>
+    <a href="positions.html">Positions <span class="kbd">5</span></a>
+    <div class="tab-right">
+      <span class="market-open">US session open</span>
+      <span>NVDA · NSQ · USD</span>
+    </div>
+  </nav>
+
+  <div class="shell">
+    <aside class="watchcol" aria-label="Watchlist">
+      <div class="watchcol-head">
+        <h2>Watchlist · Core</h2>
+        <span class="count">12/12</span>
+      </div>
+      <ul class="wl-list">
+        <li class="wl-item" data-symbol="NVDA NVIDIA">
+          <a class="s" href="instrument.html" aria-current="true">NVDA</a>
+          <a class="nm" href="instrument.html">NVIDIA Corp</a>
+          <span class="p">138.42</span><span class="c up">2.84%</span>
+        </li>
+        <li class="wl-item" data-symbol="AAPL Apple">
+          <a class="s" href="instrument.html">AAPL</a>
+          <a class="nm" href="instrument.html">Apple Inc</a>
+          <span class="p">232.17</span><span class="c up">0.61%</span>
+        </li>
+        <li class="wl-item" data-symbol="MSFT Microsoft">
+          <a class="s" href="instrument.html">MSFT</a>
+          <a class="nm" href="instrument.html">Microsoft Corp</a>
+          <span class="p">421.88</span><span class="c down">0.42%</span>
+        </li>
+        <li class="wl-item" data-symbol="TSLA Tesla">
+          <a class="s" href="instrument.html">TSLA</a>
+          <a class="nm" href="instrument.html">Tesla Inc</a>
+          <span class="p">248.09</span><span class="c down">1.87%</span>
+        </li>
+        <li class="wl-item" data-symbol="AMD Advanced Micro Devices">
+          <a class="s" href="instrument.html">AMD</a>
+          <a class="nm" href="instrument.html">Advanced Micro Devices</a>
+          <span class="p">156.34</span><span class="c up">1.12%</span>
+        </li>
+        <li class="wl-item" data-symbol="ASML ASML Holding">
+          <a class="s" href="instrument.html">ASML</a>
+          <a class="nm" href="instrument.html">ASML Holding NV</a>
+          <span class="p">742.90</span><span class="c down">0.68%</span>
+        </li>
+        <li class="wl-item" data-symbol="GOOGL Alphabet">
+          <a class="s" href="instrument.html">GOOGL</a>
+          <a class="nm" href="instrument.html">Alphabet Inc Cl A</a>
+          <span class="p">176.32</span><span class="c up">0.18%</span>
+        </li>
+        <li class="wl-item" data-symbol="META Meta Platforms">
+          <a class="s" href="instrument.html">META</a>
+          <a class="nm" href="instrument.html">Meta Platforms Inc</a>
+          <span class="p">588.14</span><span class="c up">1.42%</span>
+        </li>
+        <li class="wl-item" data-symbol="AVGO Broadcom">
+          <a class="s" href="instrument.html">AVGO</a>
+          <a class="nm" href="instrument.html">Broadcom Inc</a>
+          <span class="p">172.65</span><span class="c up">1.05%</span>
+        </li>
+        <li class="wl-item" data-symbol="SHEL Shell">
+          <a class="s" href="instrument.html">SHEL</a>
+          <a class="nm" href="instrument.html">Shell plc</a>
+          <span class="p">67.18</span><span class="c down">0.24%</span>
+        </li>
+        <li class="wl-item" data-symbol="JPM JPMorgan">
+          <a class="s" href="instrument.html">JPM</a>
+          <a class="nm" href="instrument.html">JPMorgan Chase &amp; Co</a>
+          <span class="p">241.08</span><span class="c down">0.12%</span>
+        </li>
+        <li class="wl-item" data-symbol="UNH UnitedHealth">
+          <a class="s" href="instrument.html">UNH</a>
+          <a class="nm" href="instrument.html">UnitedHealth Group</a>
+          <span class="p">512.44</span><span class="c down">2.31%</span>
+        </li>
+      </ul>
+      <div class="watchcol-foot">
+        <dl>
+          <div class="kv"><dt>Position</dt><dd>1,200 sh</dd></div>
+          <div class="kv"><dt>Avg cost</dt><dd>121.18</dd></div>
+          <div class="kv"><dt>Open P&amp;L</dt><dd class="up">+20,688.00</dd></div>
+        </dl>
+        <a class="manage-link" href="positions.html">Open position →</a>
+      </div>
+    </aside>
+
+    <main id="main">
+      <section class="instr-head" aria-labelledby="instr-h">
+        <div class="instr-id">
+          <h1 id="instr-h">NVDA<span class="ex">NSQ · USD</span></h1>
+          <div class="name">NVIDIA Corporation · Semiconductors · Common stock</div>
+          <div class="quote-meta">
+            <span>BID <b>138.42</b> × 1,460</span>
+            <span>ASK <b>138.43</b> × 1,910</span>
+            <span>SPREAD <b>0.01</b> · 0.72 bps</span>
+            <span>OPEN <b>134.88</b></span>
+            <span class="flag">HALT: none</span>
+            <span>ISIN US67066G1040</span>
+          </div>
+        </div>
+        <div class="instr-quote">
+          <div class="last">138.42</div>
+          <div class="chg up">+3.82&nbsp; +2.84%</div>
+          <div class="muted" style="font:10px var(--mono);margin-top:4px">vs prev close 134.60</div>
+          <div class="instr-actions">
+            <button class="btn" type="button" aria-pressed="true">Watching</button>
+            <a class="btn buy" href="orders.html">Buy NVDA</a>
+            <a class="btn sell" href="orders.html">Sell NVDA</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="chart-h">
+        <div class="panel-head">
+          <h2 id="chart-h">Daily candles · 18 Oct – 18 Nov 2024</h2>
+          <div class="head-actions" style="display:flex;gap:4px;align-items:center">
+            <span class="meta" style="margin-right:6px">VOL 214.6M</span>
+            <button class="btn sm" type="button" aria-pressed="false">1D</button>
+            <button class="btn sm" type="button" aria-pressed="false">5D</button>
+            <button class="btn sm primary" type="button" aria-pressed="true">1M</button>
+            <button class="btn sm" type="button" aria-pressed="false">3M</button>
+            <button class="btn sm" type="button" aria-pressed="false">1Y</button>
+            <select aria-label="Chart interval" style="margin-left:6px">
+              <option selected>Daily</option>
+              <option>30 min</option>
+              <option>5 min</option>
+            </select>
+          </div>
+        </div>
+        <div class="spark-wrap">
+          <svg viewBox="0 0 780 330" role="img" aria-label="NVDA daily candlestick chart from 18 October to 18 November 2024: price rises from 131.20 to 138.42 with a low of 129.80 and a high of 139.06 on the final session. Volume bars sit beneath the price panel.">
+            <g>
+                <line x1="44" y1="258.0" x2="770" y2="258.0" stroke="#232833" stroke-width="1"/>
+                <text x="38" y="261.0" fill="#6b7688" font-size="9" font-family="ui-monospace,Menlo,monospace" text-anchor="end">129.00</text>
+                <line x1="44" y1="213.3" x2="770" y2="213.3" stroke="#232833" stroke-width="1"/>
+                <text x="38" y="216.3" fill="#6b7688" font-size="9" font-family="ui-monospace,Menlo,monospace" text-anchor="end">131.00</text>
+                <line x1="44" y1="168.5" x2="770" y2="168.5" stroke="#232833" stroke-width="1"/>
+                <text x="38" y="171.5" fill="#6b7688" font-size="9" font-family="ui-monospace,Menlo,monospace" text-anchor="end">133.00</text>
+                <line x1="44" y1="123.8" x2="770" y2="123.8" stroke="#232833" stroke-width="1"/>
+                <text x="38" y="126.8" fill="#6b7688" font-size="9" font-family="ui-monospace,Menlo,monospace" text-anchor="end">135.00</text>
+                <line x1="44" y1="79.1" x2="770" y2="79.1" stroke="#232833" stroke-width="1"/>
+                <text x="38" y="82.1" fill="#6b7688" font-size="9" font-family="ui-monospace,Menlo,monospace" text-anchor="end">137.00</text>
+                <line x1="44" y1="34.4" x2="770" y2="34.4" stroke="#232833" stroke-width="1"/>
+                <text x="38" y="37.4" fill="#6b7688" font-size="9" font-family="ui-monospace,Menlo,monospace" text-anchor="end">139.00</text>
+                <line x1="44" y1="76.4" x2="770" y2="76.4" stroke="#ffb454" stroke-width="1" stroke-dasharray="4 3" opacity=".8"/>
+                <text x="48" y="72.4" fill="#ffb454" font-size="9" font-family="ui-monospace,Menlo,monospace" text-anchor="start">VWAP 137.12</text>
+                <line x1="60.5" y1="193.1" x2="60.5" y2="236.8" stroke="#2fd08a" stroke-width="1"/>
+                <rect x="53.5" y="208.8" width="14" height="8.9" fill="#2fd08a" opacity="1"/>
+                <rect x="53.5" y="275.8" width="14" height="32.2" fill="#2fd08a" opacity=".38"/>
+                <text x="60.5" y="321" fill="#6b7688" font-size="8.5" font-family="ui-monospace,Menlo,monospace" text-anchor="middle">18 Oct</text>
+                <line x1="93.5" y1="196.5" x2="93.5" y2="240.1" stroke="#ff5f6d" stroke-width="1"/>
+                <rect x="86.5" y="206.6" width="14" height="19.0" fill="#ff5f6d" opacity="0.85"/>
+                <rect x="86.5" y="278.8" width="14" height="29.2" fill="#ff5f6d" opacity=".38"/>
+                <line x1="126.5" y1="182.0" x2="126.5" y2="232.3" stroke="#2fd08a" stroke-width="1"/>
+                <rect x="119.5" y="188.7" width="14" height="33.5" fill="#2fd08a" opacity="1"/>
+                <rect x="119.5" y="280.1" width="14" height="27.9" fill="#2fd08a" opacity=".38"/>
+                <line x1="159.5" y1="160.7" x2="159.5" y2="204.3" stroke="#2fd08a" stroke-width="1"/>
+                <rect x="152.5" y="167.4" width="14" height="23.5" fill="#2fd08a" opacity="1"/>
+                <rect x="152.5" y="272.5" width="14" height="35.5" fill="#2fd08a" opacity=".38"/>
+                <text x="159.5" y="321" fill="#6b7688" font-size="8.5" font-family="ui-monospace,Menlo,monospace" text-anchor="middle">23 Oct</text>
+                <line x1="192.5" y1="155.1" x2="192.5" y2="208.8" stroke="#ff5f6d" stroke-width="1"/>
+                <rect x="185.5" y="166.3" width="14" height="29.1" fill="#ff5f6d" opacity="0.85"/>
+                <rect x="185.5" y="277.2" width="14" height="30.8" fill="#ff5f6d" opacity=".38"/>
+                <line x1="225.5" y1="168.5" x2="225.5" y2="211.0" stroke="#2fd08a" stroke-width="1"/>
+                <rect x="218.5" y="176.4" width="14" height="21.2" fill="#2fd08a" opacity="1"/>
+                <rect x="218.5" y="278.7" width="14" height="29.3" fill="#2fd08a" opacity=".38"/>
+                <line x1="258.5" y1="135.0" x2="258.5" y2="186.4" stroke="#2fd08a" stroke-width="1"/>
+                <rect x="251.5" y="141.7" width="14" height="31.3" fill="#2fd08a" opacity="1"/>
+                <rect x="251.5" y="273.9" width="14" height="34.1" fill="#2fd08a" opacity=".38"/>
+                <text x="258.5" y="321" fill="#6b7688" font-size="8.5" font-family="ui-monospace,Menlo,monospace" text-anchor="middle">28 Oct</text>
+                <line x1="291.5" y1="130.5" x2="291.5" y2="170.8" stroke="#ff5f6d" stroke-width="1"/>
+                <rect x="284.5" y="143.9" width="14" height="15.7" fill="#ff5f6d" opacity="0.85"/>
+                <rect x="284.5" y="280.6" width="14" height="27.4" fill="#ff5f6d" opacity=".38"/>
+                <line x1="324.5" y1="114.9" x2="324.5" y2="166.3" stroke="#2fd08a" stroke-width="1"/>
+                <rect x="317.5" y="121.6" width="14" height="35.8" fill="#2fd08a" opacity="1"/>
+                <rect x="317.5" y="270.9" width="14" height="37.1" fill="#2fd08a" opacity=".38"/>
+                <line x1="357.5" y1="110.4" x2="357.5" y2="150.7" stroke="#ff5f6d" stroke-width="1"/>
+                <rect x="350.5" y="123.8" width="14" height="10.1" fill="#ff5f6d" opacity="0.85"/>
+                <rect x="350.5" y="278.3" width="14" height="29.7" fill="#ff5f6d" opacity=".38"/>
+                <text x="357.5" y="321" fill="#6b7688" font-size="8.5" font-family="ui-monospace,Menlo,monospace" text-anchor="middle">31 Oct</text>
+                <line x1="390.5" y1="94.7" x2="390.5" y2="141.7" stroke="#2fd08a" stroke-width="1"/>
+                <rect x="383.5" y="101.0" width="14" height="29.5" fill="#2fd08a" opacity="1"/>
+                <rect x="383.5" y="274.8" width="14" height="33.2" fill="#2fd08a" opacity=".38"/>
+                <line x1="423.5" y1="91.4" x2="423.5" y2="132.8" stroke="#ff5f6d" stroke-width="1"/>
+                <rect x="416.5" y="103.7" width="14" height="15.7" fill="#ff5f6d" opacity="0.85"/>
+                <rect x="416.5" y="277.6" width="14" height="30.4" fill="#ff5f6d" opacity=".38"/>
+                <line x1="456.5" y1="105.9" x2="456.5" y2="161.8" stroke="#ff5f6d" stroke-width="1"/>
+                <rect x="449.5" y="121.6" width="14" height="28.0" fill="#ff5f6d" opacity="0.85"/>
+                <rect x="449.5" y="270.2" width="14" height="37.8" fill="#ff5f6d" opacity=".38"/>
+                <text x="456.5" y="321" fill="#6b7688" font-size="8.5" font-family="ui-monospace,Menlo,monospace" text-anchor="middle">05 Nov</text>
+                <line x1="489.5" y1="117.1" x2="489.5" y2="159.6" stroke="#2fd08a" stroke-width="1"/>
+                <rect x="482.5" y="126.1" width="14" height="21.2" fill="#2fd08a" opacity="1"/>
+                <rect x="482.5" y="276.0" width="14" height="32.0" fill="#2fd08a" opacity=".38"/>
+                <line x1="522.5" y1="85.8" x2="522.5" y2="143.9" stroke="#2fd08a" stroke-width="1"/>
+                <rect x="515.5" y="92.5" width="14" height="35.8" fill="#2fd08a" opacity="1"/>
+                <rect x="515.5" y="273.4" width="14" height="34.6" fill="#2fd08a" opacity=".38"/>
+                <line x1="555.5" y1="67.9" x2="555.5" y2="103.7" stroke="#2fd08a" stroke-width="1"/>
+                <rect x="548.5" y="75.7" width="14" height="19.0" fill="#2fd08a" opacity="1"/>
+                <rect x="548.5" y="276.5" width="14" height="31.5" fill="#2fd08a" opacity=".38"/>
+                <text x="555.5" y="321" fill="#6b7688" font-size="8.5" font-family="ui-monospace,Menlo,monospace" text-anchor="middle">08 Nov</text>
+                <line x1="588.5" y1="70.1" x2="588.5" y2="110.4" stroke="#ff5f6d" stroke-width="1"/>
+                <rect x="581.5" y="76.9" width="14" height="22.4" fill="#ff5f6d" opacity="0.85"/>
+                <rect x="581.5" y="279.2" width="14" height="28.8" fill="#ff5f6d" opacity=".38"/>
+                <line x1="621.5" y1="94.7" x2="621.5" y2="143.9" stroke="#ff5f6d" stroke-width="1"/>
+                <rect x="614.5" y="101.5" width="14" height="31.3" fill="#ff5f6d" opacity="0.85"/>
+                <rect x="614.5" y="274.6" width="14" height="33.4" fill="#ff5f6d" opacity=".38"/>
+                <line x1="654.5" y1="99.2" x2="654.5" y2="141.7" stroke="#2fd08a" stroke-width="1"/>
+                <rect x="647.5" y="107.0" width="14" height="23.5" fill="#2fd08a" opacity="1"/>
+                <rect x="647.5" y="277.6" width="14" height="30.4" fill="#2fd08a" opacity=".38"/>
+                <text x="654.5" y="321" fill="#6b7688" font-size="8.5" font-family="ui-monospace,Menlo,monospace" text-anchor="middle">13 Nov</text>
+                <line x1="687.5" y1="65.7" x2="687.5" y2="121.6" stroke="#2fd08a" stroke-width="1"/>
+                <rect x="680.5" y="74.6" width="14" height="31.3" fill="#2fd08a" opacity="1"/>
+                <rect x="680.5" y="271.8" width="14" height="36.2" fill="#2fd08a" opacity=".38"/>
+                <line x1="720.5" y1="59.0" x2="720.5" y2="101.5" stroke="#ff5f6d" stroke-width="1"/>
+                <rect x="713.5" y="76.9" width="14" height="12.3" fill="#ff5f6d" opacity="0.85"/>
+                <rect x="713.5" y="278.5" width="14" height="29.5" fill="#ff5f6d" opacity=".38"/>
+                <line x1="753.5" y1="33.0" x2="753.5" y2="134.8" stroke="#2fd08a" stroke-width="1"/>
+                <rect x="746.5" y="47.3" width="14" height="79.2" fill="#2fd08a" opacity="1"/>
+                <rect x="746.5" y="270.1" width="14" height="37.9" fill="#2fd08a" opacity=".38"/>
+                <text x="753.5" y="321" fill="#6b7688" font-size="8.5" font-family="ui-monospace,Menlo,monospace" text-anchor="middle">18 Nov</text>
+            </g>
+          </svg>
+        </div>
+        <div class="spark-note"><span>Source: consolidated tape, 15:42 UTC</span><span>Dashed line: session VWAP 137.12</span></div>
+      </section>
+
+      <section class="panel" aria-labelledby="stats-h">
+        <div class="panel-head">
+          <h2 id="stats-h">Key statistics</h2>
+          <span class="meta">Consolidated · intraday</span>
+        </div>
+        <dl class="stats-grid">
+          <div class="stat"><dt>Open</dt><dd>134.88</dd></div>
+          <div class="stat"><dt>Day high</dt><dd>139.06</dd></div>
+          <div class="stat"><dt>Day low</dt><dd>134.51</dd></div>
+          <div class="stat"><dt>Prev close</dt><dd>134.60</dd></div>
+          <div class="stat"><dt>VWAP</dt><dd>137.12</dd></div>
+          <div class="stat"><dt>Volume</dt><dd>214.6M</dd></div>
+          <div class="stat"><dt>Avg volume 30d</dt><dd>268.4M</dd></div>
+          <div class="stat"><dt>Turnover</dt><dd>29.4B</dd></div>
+          <div class="stat"><dt>52-week range</dt><dd>45.72 – 140.76</dd></div>
+          <div class="stat"><dt>Market cap</dt><dd>3.39T</dd></div>
+          <div class="stat"><dt>P/E (fwd)</dt><dd>68.4</dd></div>
+          <div class="stat"><dt>Beta (2y)</dt><dd>1.72</dd></div>
+        </dl>
+      </section>
+
+      <div class="cols cols-2">
+        <section class="panel" aria-labelledby="book-h">
+          <div class="panel-head">
+            <h2 id="book-h">Order book · Level 1</h2>
+            <span class="meta">Depth shown in lots · 100 sh</span>
+          </div>
+          <div class="panel-body flush">
+            <table class="ladder">
+              <thead>
+                <tr>
+                  <th scope="col">Side</th>
+                  <th scope="col" class="num">Price</th>
+                  <th scope="col" class="num">Size</th>
+                  <th scope="col" class="num">Orders</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="side-row"><td colspan="3">Asks · 5 levels</td><td class="tot">6,820</td></tr>
+                <tr class="ask"><td>Ask 5</td><td class="num px">138.47</td><td class="num sz depth" style="--d:39.7%"><span>1,240</span></td><td class="num">7</td></tr>
+                <tr class="ask"><td>Ask 4</td><td class="num px">138.46</td><td class="num sz depth" style="--d:28.2%"><span>880</span></td><td class="num">4</td></tr>
+                <tr class="ask"><td>Ask 3</td><td class="num px">138.45</td><td class="num sz depth" style="--d:68.9%"><span>2,150</span></td><td class="num">11</td></tr>
+                <tr class="ask"><td>Ask 2</td><td class="num px">138.44</td><td class="num sz depth" style="--d:20.5%"><span>640</span></td><td class="num">3</td></tr>
+                <tr class="ask"><td>Ask 1</td><td class="num px">138.43</td><td class="num sz depth" style="--d:61.2%"><span>1,910</span></td><td class="num">9</td></tr>
+                <tr class="spread-row"><td colspan="2"><span class="k">Spread</span> 0.01 · 0.72 bps</td><td class="num">MID 138.425</td><td class="num">15,770</td></tr>
+                <tr class="bid"><td>Bid 1</td><td class="num px">138.42</td><td class="num sz depth" style="--d:46.8%"><span>1,460</span></td><td class="num">6</td></tr>
+                <tr class="bid"><td>Bid 2</td><td class="num px">138.41</td><td class="num sz depth" style="--d:65.7%"><span>2,050</span></td><td class="num">10</td></tr>
+                <tr class="bid"><td>Bid 3</td><td class="num px">138.40</td><td class="num sz depth" style="--d:100%"><span>3,120</span></td><td class="num">14</td></tr>
+                <tr class="bid"><td>Bid 4</td><td class="num px">138.39</td><td class="num sz depth" style="--d:17.3%"><span>540</span></td><td class="num">2</td></tr>
+                <tr class="bid"><td>Bid 5</td><td class="num px">138.38</td><td class="num sz depth" style="--d:57.1%"><span>1,780</span></td><td class="num">8</td></tr>
+                <tr class="side-row"><td colspan="3">Bids · 5 levels</td><td class="tot">8,950</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="imbalance">
+            <span>Bid/ask imbalance <b class="up">+13.5%</b></span>
+            <span>Bid 8,950 · Ask 6,820</span>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="tape-h">
+          <div class="panel-head">
+            <h2 id="tape-h">Time &amp; sales</h2>
+            <span class="meta">14 prints · last 37 s</span>
+          </div>
+          <div class="panel-body flush">
+            <table class="tape">
+              <thead>
+                <tr>
+                  <th scope="col">Time</th>
+                  <th scope="col" class="num">Price</th>
+                  <th scope="col" class="num">Size</th>
+                  <th scope="col">Side</th>
+                  <th scope="col">Venue</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>15:41:58</td><td class="num price">138.42</td><td class="num">200</td><td class="buy">BUY</td><td class="venue">NSDQ</td></tr>
+                <tr><td>15:41:57</td><td class="num price">138.41</td><td class="num">1,100</td><td class="sell">SELL</td><td class="venue">ARCX</td></tr>
+                <tr><td>15:41:55</td><td class="num price">138.43</td><td class="num">400</td><td class="buy">BUY</td><td class="venue">EDGX</td></tr>
+                <tr><td>15:41:52</td><td class="num price">138.40</td><td class="num">2,300</td><td class="sell">SELL</td><td class="venue">NSDQ</td></tr>
+                <tr><td>15:41:49</td><td class="num price">138.44</td><td class="num">150</td><td class="buy">BUY</td><td class="venue">IEXG</td></tr>
+                <tr><td>15:41:46</td><td class="num price">138.39</td><td class="num">900</td><td class="sell">SELL</td><td class="venue">BATS</td></tr>
+                <tr><td>15:41:43</td><td class="num price">138.42</td><td class="num">600</td><td class="buy">BUY</td><td class="venue">ARCX</td></tr>
+                <tr><td>15:41:40</td><td class="num price">138.41</td><td class="num">1,400</td><td class="sell">SELL</td><td class="venue">NSDQ</td></tr>
+                <tr><td>15:41:38</td><td class="num price">138.43</td><td class="num">250</td><td class="buy">BUY</td><td class="venue">EDGX</td></tr>
+                <tr><td>15:41:35</td><td class="num price">138.40</td><td class="num">1,050</td><td class="sell">SELL</td><td class="venue">BATS</td></tr>
+                <tr><td>15:41:31</td><td class="num price">138.42</td><td class="num">3,200</td><td class="buy">BUY</td><td class="venue">NSDQ</td></tr>
+                <tr><td>15:41:28</td><td class="num price">138.44</td><td class="num">180</td><td class="buy">BUY</td><td class="venue">IEXG</td></tr>
+                <tr><td>15:41:24</td><td class="num price">138.41</td><td class="num">750</td><td class="sell">SELL</td><td class="venue">ARCX</td></tr>
+                <tr><td>15:41:21</td><td class="num price">138.39</td><td class="num">1,600</td><td class="sell">SELL</td><td class="venue">BATS</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="imbalance">
+            <span>Net printed <b class="up">+4,360 sh</b> in the last minute</span>
+            <a class="linkish" href="orders.html">Open ticket</a>
+          </div>
+        </section>
+      </div>
+
+      <section class="panel" aria-labelledby="note-h">
+        <div class="panel-head">
+          <h2 id="note-h">Desk note · NVDA</h2>
+          <span class="meta">Research · 15:30 UTC</span>
+        </div>
+        <div class="panel-body" style="display:grid;grid-template-columns:1fr 240px;gap:16px">
+          <p style="font-size:12px;line-height:1.55;max-width:70ch">
+            The stock opened lower at 134.88 after a soft Asia session, then reclaimed the
+            VWAP at 137.12 by 14:20 UTC on heavier prints. The ask stack is thin above
+            138.45 while the bid at 138.40 holds 3,120 lots, so a close above 138.60 keeps
+            the 140.76 high in play. Position is 1,200 shares at 121.18; do not add above
+            the 25% technology weighting cap without trimming ASML.
+          </p>
+          <div>
+            <div class="msg warn"><span class="glyph">!</span><span><strong>Liquidity note.</strong> The 138.45 ask is 2.4× the average level size. A 5,000-share market order would sweep three levels and pay 0.4 bps over mid.</span></div>
+            <a class="btn" href="watchlist.html" style="margin-top:8px;width:100%">Set price alert</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="statusbar">
+    <span class="conn">CONNECTED</span>
+    <span>ARCA · 14 ms</span>
+    <span>Feed 15:42:07 UTC</span>
+    <span class="warn">LSE delayed 15 min</span>
+    <div class="r">
+      <span>Entitlements: US L1, EU L1</span>
+      <button type="button" disabled title="No open orders are selected for cancellation">Cancel all</button>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

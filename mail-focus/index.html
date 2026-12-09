@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inbox · Broadsheet Mail</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the letters</a>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="mast-brand">
+        <span class="word">Broad<em>sheet</em></span>
+        <span class="est">Mail<br>Est. 2021</span>
+      </div>
+      <div class="dateline">
+        <span class="vol">Vol. IV · No. 212</span>
+        <b>Tuesday, 8 October 2024</b> · Vaasa
+      </div>
+      <div class="mast-tools">
+        <div class="account"><b>Elias Kempe</b><span>Newsroom · 4 unread</span></div>
+        <button class="reading-btn" type="button" id="reading-mode" aria-pressed="false">
+          <span class="dot" aria-hidden="true"></span>Reading mode
+        </button>
+      </div>
+    </div>
+    <div class="masthead-foot">
+      <div class="navlinks">
+        <a href="index.html" aria-current="page">Inbox</a>
+        <a href="message.html">Today's letter</a>
+        <a href="compose.html">Compose</a>
+        <a href="folders.html">Folders &amp; rules</a>
+      </div>
+      <span class="issue">Morning edition · final · 09:48</span>
+    </div>
+  </header>
+
+  <div class="shell">
+    <nav class="rail" aria-label="Folders">
+      <a class="compose-btn" href="compose.html">Write a letter</a>
+      <div class="rail-section">
+        <h2>Mailboxes</h2>
+        <ul class="folder-list">
+          <li><a class="folder" href="index.html" aria-current="page">Inbox <span class="n">4</span></a></li>
+          <li><a class="folder" href="compose.html">Drafts <span class="n">3</span></a></li>
+          <li><a class="folder dim" href="message.html">Today's letter <span class="n">1</span></a></li>
+          <li><a class="folder dim" href="folders.html">Folders &amp; rules</a></li>
+        </ul>
+      </div>
+      <div class="rail-section">
+        <h2>Archive</h2>
+        <ul class="folder-list">
+          <li><span class="folder dim">Sent <span class="n">212</span></span></li>
+          <li><span class="folder dim">Archive <span class="n">1,846</span></span></li>
+          <li><a class="folder dim" href="folders.html">Audit <span class="n">128</span></a></li>
+          <li><span class="folder dim">Spiked <span class="n">27</span></span></li>
+        </ul>
+      </div>
+      <div class="rail-note">
+        <b>Reading time</b><br>
+        4 unread letters, about 12 minutes. The final edition closes at 19:15.
+      </div>
+    </nav>
+
+    <main id="main">
+      <div class="page-head">
+        <div>
+          <h1>Inbox</h1>
+          <p class="sub">Tuesday, 8 October · 11 letters · 4 unread · final edition</p>
+        </div>
+        <form class="head-tools" role="search" onsubmit="return false">
+          <label class="sr-only" for="q">Search letters and senders</label>
+          <input id="q" type="search" placeholder="Search letters and senders" style="width:230px">
+          <button class="btn" type="submit">Search</button>
+          <select aria-label="Filter by label">
+            <option selected>All labels</option>
+            <option>Audit</option>
+            <option>Copy desk</option>
+            <option>Leader</option>
+            <option>Production</option>
+            <option>Wire</option>
+          </select>
+        </form>
+      </div>
+
+      <div class="selection-bar" id="selection-bar" aria-live="polite">
+        <label class="select-all"><input type="checkbox" id="select-all"> All</label>
+        <span class="count" id="sel-count">2 selected</span>
+        <div class="actions">
+          <button class="btn sm" type="button" data-sel-action>Archive</button>
+          <button class="btn sm" type="button" data-sel-action>Mark read</button>
+          <select aria-label="Apply a label to the selected letters" data-sel-action>
+            <option selected>Apply label…</option>
+            <option>Audit</option>
+            <option>Copy desk</option>
+            <option>Leader</option>
+            <option>Production</option>
+            <option>Wire</option>
+          </select>
+          <button class="btn sm" type="button" disabled title="Bulk delete is disabled in the newsroom archive">Delete</button>
+        </div>
+      </div>
+
+      <section class="date-group" aria-labelledby="day-today">
+        <div class="date-head" id="day-today"><b>Today</b><span>Tuesday, 8 October</span></div>
+        <ul class="msg-list">
+          <li class="msg-row unread selected">
+            <div class="checkbox-cell"><input class="msg-select" type="checkbox" checked aria-label="Select the letter from Marguerite Okonjo, The Vaasa audit is closed"></div>
+            <div class="from">
+              <span class="sender"><span class="unread-dot" aria-hidden="true"></span>Marguerite Okonjo</span>
+              <span class="org">Audit &amp; governance</span>
+            </div>
+            <div class="body">
+              <a class="subject" href="message.html">The Vaasa audit is closed — what we owe the board</a>
+              <span class="preview">The final file landed last night. Three findings matter for Tuesday's leader, and one is a number we have been quoting wrong since March.</span>
+            </div>
+            <div class="meta"><span class="time">09:42</span><span class="tag">Audit</span><span class="clip">2 files</span></div>
+          </li>
+          <li class="msg-row unread selected">
+            <div class="checkbox-cell"><input class="msg-select" type="checkbox" checked aria-label="Select the letter from Tobias Lindqvist, Print run for the November edition"></div>
+            <div class="from">
+              <span class="sender"><span class="unread-dot" aria-hidden="true"></span>Tobias Lindqvist</span>
+              <span class="org">Production</span>
+            </div>
+            <div class="body">
+              <a class="subject" href="message.html">Re: Print run for the November edition</a>
+              <span class="preview">21:40 is the latest the presses will hold. If the wraparound is not signed off by 18:00 we run 4,000 short again.</span>
+            </div>
+            <div class="meta"><span class="time">09:06</span><span class="tag">Press run</span></div>
+          </li>
+          <li class="msg-row unread">
+            <div class="checkbox-cell"><input class="msg-select" type="checkbox" aria-label="Select the letter from Elin Sandberg, Two corrections before we go to press"></div>
+            <div class="from">
+              <span class="sender"><span class="unread-dot" aria-hidden="true"></span>Elin Sandberg</span>
+              <span class="org">Copy desk</span>
+            </div>
+            <div class="body">
+              <a class="subject" href="message.html">Two corrections before we go to press</a>
+              <span class="preview">Both are on page 6. The harbour depth is 9.4 metres, not 9.9, and the councillor's first name is Aino, not Aila.</span>
+            </div>
+            <div class="meta"><span class="time">08:51</span><span class="tag">Copy desk</span></div>
+          </li>
+          <li class="msg-row unread">
+            <div class="checkbox-cell"><input class="msg-select" type="checkbox" aria-label="Select the letter from the Press Desk, wire budget for Tuesday"></div>
+            <div class="from">
+              <span class="sender"><span class="unread-dot" aria-hidden="true"></span>Press Desk</span>
+              <span class="org">Wire</span>
+            </div>
+            <div class="body">
+              <a class="subject" href="message.html">AP/Reuters budget for Tuesday 8 October</a>
+              <span class="preview">Six moves on the wires this morning: the Vaasa council vote, the Baltic cable repair, and four market stories.</span>
+            </div>
+            <div class="meta"><span class="time">07:30</span><span class="tag">Wire</span></div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="date-group" aria-labelledby="day-mon">
+        <div class="date-head" id="day-mon"><b>Monday</b><span>7 October</span></div>
+        <ul class="msg-list">
+          <li class="msg-row read">
+            <div class="checkbox-cell"><input class="msg-select" type="checkbox" aria-label="Select the letter from Henrik Dahl, editorial meeting notes"></div>
+            <div class="from">
+              <span class="sender"><span class="unread-dot" aria-hidden="true"></span>Henrik Dahl</span>
+              <span class="org">Editorial</span>
+            </div>
+            <div class="body">
+              <a class="subject" href="message.html">Notes from the 14:00 editorial meeting</a>
+              <span class="preview">We are holding the harbour story for Wednesday. Marguerite wants the audit response on the front, and the leader switched to the cable.</span>
+            </div>
+            <div class="meta"><span class="time">17:24</span><span class="tag">Editorial</span></div>
+          </li>
+          <li class="msg-row read">
+            <div class="checkbox-cell"><input class="msg-select" type="checkbox" aria-label="Select the letter from Priya Raghunathan, the lede needs a different verb"></div>
+            <div class="from">
+              <span class="sender"><span class="unread-dot" aria-hidden="true"></span>Priya Raghunathan</span>
+              <span class="org">Leader desk</span>
+            </div>
+            <div class="body">
+              <a class="subject" href="message.html">The lede needs a different verb</a>
+              <span class="preview">“Approved” is doing too much work in the first sentence. The council approved the budget frame, not the contract.</span>
+            </div>
+            <div class="meta"><span class="time">15:12</span><span class="tag">Leader</span></div>
+          </li>
+          <li class="msg-row read">
+            <div class="checkbox-cell"><input class="msg-select" type="checkbox" aria-label="Select the letter from Circulation, Nordhem Studio display booking"></div>
+            <div class="from">
+              <span class="sender"><span class="unread-dot" aria-hidden="true"></span>Circulation</span>
+              <span class="org">Advertising</span>
+            </div>
+            <div class="body">
+              <a class="subject" href="message.html">Display booking: Nordhem Studio, 1/2 page</a>
+              <span class="preview">Booking confirmed for 12 October, page 3, half page, 1,840.00 net. Artwork is due Wednesday at 17:00.</span>
+            </div>
+            <div class="meta"><span class="time">11:03</span><span class="tag">Advertising</span></div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="date-group" aria-labelledby="day-sun">
+        <div class="date-head" id="day-sun"><b>Sunday</b><span>6 October</span></div>
+        <ul class="msg-list">
+          <li class="msg-row read">
+            <div class="checkbox-cell"><input class="msg-select" type="checkbox" aria-label="Select the letter from Marguerite Okonjo, the harbour story"></div>
+            <div class="from">
+              <span class="sender"><span class="unread-dot" aria-hidden="true"></span>Marguerite Okonjo</span>
+              <span class="org">Audit &amp; governance</span>
+            </div>
+            <div class="body">
+              <a class="subject" href="message.html">Sunday read: the harbour story, 3,400 words</a>
+              <span class="preview">First draft attached. I have left the ending open because the ministry may respond on Monday.</span>
+            </div>
+            <div class="meta"><span class="time">20:15</span><span class="tag">Sunday read</span><span class="clip">1 file</span></div>
+          </li>
+          <li class="msg-row read">
+            <div class="checkbox-cell"><input class="msg-select" type="checkbox" aria-label="Select the letter from the Letters Desk, reader letters"></div>
+            <div class="from">
+              <span class="sender"><span class="unread-dot" aria-hidden="true"></span>Letters Desk</span>
+              <span class="org">Reader letters</span>
+            </div>
+            <div class="body">
+              <a class="subject" href="message.html">Reader letters for the 12 October page</a>
+              <span class="preview">Nine letters, four usable. The one about the cable is the strongest; the council one needs a legal read.</span>
+            </div>
+            <div class="meta"><span class="time">14:40</span><span class="tag">Letters</span></div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="date-group" aria-labelledby="day-fri">
+        <div class="date-head" id="day-fri"><b>Friday</b><span>4 October</span></div>
+        <ul class="msg-list">
+          <li class="msg-row read">
+            <div class="checkbox-cell"><input class="msg-select" type="checkbox" aria-label="Select the letter from Elin Sandberg, 1998 photo negatives"></div>
+            <div class="from">
+              <span class="sender"><span class="unread-dot" aria-hidden="true"></span>Elin Sandberg</span>
+              <span class="org">Archive</span>
+            </div>
+            <div class="body">
+              <a class="subject" href="message.html">Archive: 1998 photo negatives, found in the basement</a>
+              <span class="preview">Four envelopes, all labelled. Two rolls are water damaged but the harbour series looks salvageable.</span>
+            </div>
+            <div class="meta"><span class="time">16:22</span><span class="tag">Archive</span><span class="clip">4 files</span></div>
+          </li>
+          <li class="msg-row read">
+            <div class="checkbox-cell"><input class="msg-select" type="checkbox" aria-label="Select the letter from Tobias Lindqvist, presses booked for Thursday"></div>
+            <div class="from">
+              <span class="sender"><span class="unread-dot" aria-hidden="true"></span>Tobias Lindqvist</span>
+              <span class="org">Production</span>
+            </div>
+            <div class="body">
+              <a class="subject" href="message.html">Presses are booked for 21:40 Thursday</a>
+              <span class="preview">Confirmed with the plant. Copy deadline is 19:15 sharp, no exceptions for late sport.</span>
+            </div>
+            <div class="meta"><span class="time">10:05</span><span class="tag">Production</span></div>
+          </li>
+        </ul>
+      </section>
+
+      <div class="list-foot">
+        <span>Showing 11 of 11 letters · 4 unread · updated 09:48</span>
+        <button class="btn sm" type="button">Load older letters</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

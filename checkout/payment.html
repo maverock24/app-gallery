@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payment — Card details — Nordhem Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <nav class="topbar__nav" aria-label="Primary">
+      <a href="index.html">Shop</a>
+      <a href="index.html">Journal</a>
+    </nav>
+    <a class="brand" href="index.html">Nordhem <em>Studio</em></a>
+    <div class="topbar__right">
+      <span class="topbar__meta">Malmö · 12 May</span>
+      <a class="bag" href="cart.html">Bag <span class="bag__count">4</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="index.html">Shop</a></li>
+      <li><a href="cart.html">Bag</a></li>
+      <li><a href="shipping.html">Shipping</a></li>
+      <li>Payment</li>
+    </ol>
+  </nav>
+
+  <ol class="stepper" aria-label="Checkout progress">
+    <li class="is-done"><a href="cart.html">Bag</a></li>
+    <li class="is-done"><a href="shipping.html">Shipping</a></li>
+    <li><a href="payment.html" aria-current="step">Payment</a></li>
+    <li><a href="done.html">Done</a></li>
+  </ol>
+</div>
+
+<main class="wrap main" id="main">
+  <p class="eyebrow">Checkout · step 03</p>
+  <h1 style="font-size:48px">Payment</h1>
+  <p class="lede" style="max-width:54ch;margin-top:14px">Card details are handled by the studio's payment provider. Nordhem never stores the full number.</p>
+
+  <div class="split--checkout split" style="margin-top:40px">
+    <form aria-labelledby="payment-heading" novalidate>
+      <h2 id="payment-heading" style="font-size:24px;margin-bottom:18px">How would you like to pay?</h2>
+
+      <fieldset>
+        <legend class="form-label">Payment method</legend>
+        <label class="radio-row" for="method-saved">
+          <input type="radio" id="method-saved" name="method" value="saved">
+          <span class="radio-row__body">
+            <span class="radio-row__title"><strong>Saved card</strong><span>Visa ···· 4412</span></span>
+            <span class="radio-row__meta" style="display:block">Expires 09/27 · added 14 February 2025 · billing address on file</span>
+          </span>
+        </label>
+        <label class="radio-row" for="method-new">
+          <input type="radio" id="method-new" name="method" value="new" checked>
+          <span class="radio-row__body">
+            <span class="radio-row__title"><strong>Use a different card</strong><span>Visa, Mastercard, Amex</span></span>
+            <span class="radio-row__meta" style="display:block">You will be asked for 3-D Secure approval from your bank</span>
+          </span>
+        </label>
+      </fieldset>
+
+      <div class="saved-card">
+        <span class="card-mark" aria-hidden="true">VISA</span>
+        <span class="small">Visa ···· 4412, Ingrid Lindqvist, 09/27<br><span class="muted">Last used 2 May for order NH-20391</span></span>
+        <span style="margin-left:auto"><button class="linkish" type="button">Use this card</button></span>
+      </div>
+
+      <h3 style="font-size:18px;margin-top:34px">Card details</h3>
+      <div class="form-grid">
+        <div class="field field--wide">
+          <label class="form-label" for="card-number">Card number</label>
+          <input class="input" id="card-number" name="card-number" type="text" inputmode="numeric" autocomplete="cc-number" value="4242 4242 4242 4242" aria-describedby="card-hint">
+          <p class="hint" id="card-hint">16 digits, no spaces needed. This is the sandbox test card.</p>
+        </div>
+        <div class="field field--wide">
+          <label class="form-label" for="card-name">Name on card</label>
+          <input class="input" id="card-name" name="card-name" type="text" autocomplete="cc-name" value="Ingrid Lindqvist">
+        </div>
+        <div class="field">
+          <label class="form-label" for="expiry">Expiry date</label>
+          <input class="input" id="expiry" name="expiry" type="text" inputmode="numeric" autocomplete="cc-exp" value="13/26" aria-invalid="true" aria-describedby="expiry-error">
+          <p class="error" id="expiry-error" role="alert">
+            <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="#b3543a" stroke-width="1.4"><circle cx="8" cy="8" r="6.4"/><path d="M8 4.6v4.2M8 11.4v.1"/></svg>
+            Month 13 does not exist. Enter the date as MM/YY, for example 09/27.
+          </p>
+        </div>
+        <div class="field">
+          <label class="form-label" for="cvc">Security code</label>
+          <input class="input" id="cvc" name="cvc" type="text" inputmode="numeric" autocomplete="cc-csc" value="318" aria-describedby="cvc-hint">
+          <p class="hint" id="cvc-hint">Three digits on the back of the card.</p>
+        </div>
+      </div>
+
+      <label class="check" for="billing">
+        <input type="checkbox" id="billing" name="billing" checked>
+        <span>Billing address is the same as the delivery address, Norra Skolgatan 14, 211 34 Malmö.</span>
+      </label>
+
+      <div style="display:flex;gap:16px;align-items:center;margin-top:32px;flex-wrap:wrap">
+        <button class="btn" type="submit">Pay kr 4 070</button>
+        <button class="btn btn--ghost" type="button" disabled title="Not available for this order">Pay in 3 · Klarna</button>
+        <a class="quiet-link" href="shipping.html">Back to shipping</a>
+      </div>
+      <p class="small muted" style="margin-top:12px">Klarna instalments are unavailable for orders shipped outside Sweden.</p>
+
+      <p class="busy" style="margin-top:26px"><span class="busy__dot" aria-hidden="true"></span> Secure form loaded · 3-D Secure required</p>
+
+      <div class="panel" style="margin-top:30px">
+        <h3 style="font-size:17px;margin-bottom:8px">If the payment fails</h3>
+        <p class="small muted" style="margin:0">Nothing is charged until your bank approves. If the card is declined the bag is held for 30 minutes, then the pieces return to stock. Write to <a href="index.html">order@nordhem.studio</a> and we will hold them for you.</p>
+      </div>
+    </form>
+
+    <aside class="summary" aria-labelledby="pay-summary-heading">
+      <h2 id="pay-summary-heading" style="font-size:22px;margin-bottom:18px">Order summary</h2>
+      <dl style="margin:0">
+        <div class="summary__row"><dt>Subtotal · 4 pieces</dt><dd>kr 4 070</dd></div>
+        <div class="summary__row"><dt>Delivery, home</dt><dd>Free</dd></div>
+        <div class="summary__row"><dt>Gift wrapping</dt><dd>Not added</dd></div>
+        <div class="summary__row"><dt>VAT 25% included</dt><dd>kr 814</dd></div>
+        <div class="summary__row summary__row--total"><dt>Total</dt><dd>kr 4 070</dd></div>
+      </dl>
+      <div class="rule" style="margin:22px 0"></div>
+      <ul class="small" style="margin:0;padding-left:18px;color:var(--muted)">
+        <li>Vass linen throw, Undyed, × 2 — kr 2 960</li>
+        <li>Hage mugs, set of two — kr 420</li>
+        <li>Skarv serving board, 32 cm — kr 690</li>
+      </ul>
+      <p class="small muted" style="margin-top:18px">Delivering to Norra Skolgatan 14, 211 34 Malmö. Estimate 15–17 May.</p>
+      <p class="small muted" style="margin-top:8px"><a href="cart.html">Edit bag</a> · <a href="shipping.html">Edit address</a></p>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap" style="display:flex;justify-content:space-between;gap:30px;width:100%;align-items:baseline">
+    <span>Nordhem Studio · Friisgatan 8, Malmö</span>
+    <nav aria-label="Footer">
+      <a href="index.html">Shop</a>
+      <a href="cart.html">Bag</a>
+      <a href="shipping.html">Shipping</a>
+      <a href="payment.html" aria-current="page">Payment</a>
+      <a href="done.html">Orders</a>
+    </nav>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

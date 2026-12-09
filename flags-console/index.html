@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flags · Switchboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to flags</a>
+
+  <header class="topbar">
+    <a class="wordmark" href="index.html"><span class="glyph" aria-hidden="true"></span>Switchboard <small>flags</small></a>
+    <span class="plate"><span class="plate-tag">env</span><span class="plate-val">production</span></span>
+    <form class="searchbox" role="search" action="index.html" method="get">
+      <label for="q">find</label>
+      <input id="q" type="search" name="q" placeholder="flag key, owner, tag" autocomplete="off">
+    </form>
+    <span class="spacer"></span>
+    <span class="person"><span class="sig" aria-hidden="true"></span>a.osei · approver</span>
+  </header>
+
+  <div class="shell">
+    <nav class="rail" aria-label="Sections">
+      <div class="rail-title">Drawing set</div>
+      <a href="index.html" aria-current="page"><span class="idx">01</span>Flags</a>
+      <a href="flag.html"><span class="idx">02</span>Flag detail</a>
+      <a href="audit.html"><span class="idx">03</span>Audit log</a>
+      <a href="environments.html"><span class="idx">04</span>Environments</a>
+      <div class="measure rail-measure"><span>7</span><span class="line" aria-hidden="true"></span><span>flags</span></div>
+      <p class="rail-note">Workspace <b>helm / web</b>. Schema v14. Last promote <b>12 Mar 11:22</b> by t.lindqvist. Approvals required for production: <b>2</b>.</p>
+    </nav>
+
+    <main class="sheet" id="main">
+      <div class="sec-head">
+        <span class="idx">01</span>
+        <div>
+          <h1>Flags</h1>
+          <div class="sub">7 flags · 16 of 21 environment states enabled · 4 enabled in production · updated 12 Mar 11:02</div>
+        </div>
+        <div class="right">
+          <a class="btn" href="audit.html">Audit log</a>
+          <a class="btn primary" href="environments.html">Promote</a>
+        </div>
+      </div>
+      <div class="measure">
+        <span>sheet 1 of 4</span>
+        <span class="line" aria-hidden="true"></span>
+        <span class="val">7 keys</span>
+        <span class="line" aria-hidden="true"></span>
+        <span>scale 1:1</span>
+      </div>
+
+      <div class="msg ok" role="status">
+        <span class="tag">plan</span>
+        <p>All seven keys resolve in dev and five in staging. Production is one flag behind staging: <b>new_hype_player</b> sits at 25% while staging is at 100%, and the promote is held by a guardrail, not by a human.</p>
+      </div>
+
+      <form class="filters" action="index.html" method="get" aria-label="Filter flags">
+        <div class="field">
+          <label for="f-key">Key or tag</label>
+          <input id="f-key" type="search" name="key" placeholder="checkout, player, billing" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="f-owner">Owner</label>
+          <select id="f-owner" name="owner">
+            <option selected>All owners</option>
+            <option>a.osei</option>
+            <option>t.lindqvist</option>
+            <option>p.raman</option>
+            <option>e.voss</option>
+            <option>s.marchetti</option>
+            <option>h.sato</option>
+            <option>d.okonkwo</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-prod">Production state</label>
+          <select id="f-prod" name="prod">
+            <option selected>Any</option>
+            <option>Live at 100%</option>
+            <option>Ramping</option>
+            <option>Dark</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-tag">Tag</label>
+          <select id="f-tag" name="tag">
+            <option selected>Any tag</option>
+            <option>checkout</option>
+            <option>player</option>
+            <option>growth</option>
+            <option>search</option>
+            <option>ml</option>
+          </select>
+        </div>
+        <div class="push"></div>
+        <button class="btn primary" type="submit">Apply</button>
+        <button class="btn" type="reset">Reset</button>
+      </form>
+
+      <section class="panel" aria-labelledby="flags-h">
+        <div class="panel-head">
+          <h2 id="flags-h"><span class="idx">01.1</span>Key register</h2>
+          <span class="meta">dot = dev / staging / production</span>
+        </div>
+        <div class="sheet-body">
+          <table class="flags">
+            <caption class="sr">Feature flags with per-environment state, production rollout, owner and last update</caption>
+            <thead>
+              <tr>
+                <th scope="col" style="width:26px"><span class="sr">Select</span></th>
+                <th scope="col">Key</th>
+                <th scope="col" class="envcell">Dev</th>
+                <th scope="col" class="envcell">Stg</th>
+                <th scope="col" class="envcell">Prod</th>
+                <th scope="col">Rollout · prod</th>
+                <th scope="col">Owner</th>
+                <th scope="col">Updated</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><input type="checkbox" id="f1" aria-label="Select checkout_v2"></td>
+                <td class="key"><a href="flag.html">checkout_v2</a><span>new checkout flow, replaces legacy cart</span></td>
+                <td class="envcell"><span class="state-dot on" role="img" aria-label="Dev: enabled, 100 percent"></span></td>
+                <td class="envcell"><span class="state-dot on" role="img" aria-label="Staging: enabled, 100 percent"></span></td>
+                <td class="envcell"><span class="state-dot on" role="img" aria-label="Production: enabled, 100 percent"></span></td>
+                <td class="pct num"><b>100%</b></td>
+                <td class="owner">p.raman</td>
+                <td class="when num">12 Mar 09:14</td>
+              </tr>
+              <tr class="flagged">
+                <td><input type="checkbox" id="f2" aria-label="Select new_hype_player"></td>
+                <td class="key"><a href="flag.html">new_hype_player</a><span>player rewrite, phase 2</span></td>
+                <td class="envcell"><span class="state-dot on" role="img" aria-label="Dev: enabled, 100 percent"></span></td>
+                <td class="envcell"><span class="state-dot on" role="img" aria-label="Staging: enabled, 100 percent"></span></td>
+                <td class="envcell"><span class="state-dot partial" role="img" aria-label="Production: ramping, 25 percent"></span></td>
+                <td class="pct num"><b>25%</b> <i>of 100</i></td>
+                <td class="owner">t.lindqvist</td>
+                <td class="when num">12 Mar 11:02</td>
+              </tr>
+              <tr>
+                <td><input type="checkbox" id="f3" aria-label="Select dark_mode_shell"></td>
+                <td class="key"><a href="flag.html">dark_mode_shell</a><span>shell theming, no content impact</span></td>
+                <td class="envcell"><span class="state-dot on" role="img" aria-label="Dev: enabled, 100 percent"></span></td>
+                <td class="envcell"><span class="state-dot partial" role="img" aria-label="Staging: ramping, 50 percent"></span></td>
+                <td class="envcell"><span class="state-dot off" role="img" aria-label="Production: off"></span></td>
+                <td class="pct num"><b>0%</b> <i>dark</i></td>
+                <td class="owner">e.voss</td>
+                <td class="when num">11 Mar 17:40</td>
+              </tr>
+              <tr>
+                <td><input type="checkbox" id="f4" aria-label="Select search_rerank_v3"></td>
+                <td class="key"><a href="flag.html">search_rerank_v3</a><span>rerank model v3, search team</span></td>
+                <td class="envcell"><span class="state-dot on" role="img" aria-label="Dev: enabled, 100 percent"></span></td>
+                <td class="envcell"><span class="state-dot off" role="img" aria-label="Staging: off"></span></td>
+                <td class="envcell"><span class="state-dot off" role="img" aria-label="Production: off"></span></td>
+                <td class="pct num"><b>0%</b> <i>dark</i></td>
+                <td class="owner">s.marchetti</td>
+                <td class="when num">10 Mar 16:22</td>
+              </tr>
+              <tr>
+                <td><input type="checkbox" id="f5" aria-label="Select billing_dunning"></td>
+                <td class="key"><a href="flag.html">billing_dunning</a><span>dunning emails, revenue critical</span></td>
+                <td class="envcell"><span class="state-dot on" role="img" aria-label="Dev: enabled, 100 percent"></span></td>
+                <td class="envcell"><span class="state-dot on" role="img" aria-label="Staging: enabled, 100 percent"></span></td>
+                <td class="envcell"><span class="state-dot on" role="img" aria-label="Production: enabled, 100 percent"></span></td>
+                <td class="pct num"><b>100%</b></td>
+                <td class="owner">a.osei</td>
+                <td class="when num">08 Mar 10:05</td>
+              </tr>
+              <tr>
+                <td><input type="checkbox" id="f6" aria-label="Select onboarding_coach"></td>
+                <td class="key"><a href="flag.html">onboarding_coach</a><span>coach marks, growth experiment</span></td>
+                <td class="envcell"><span class="state-dot on" role="img" aria-label="Dev: enabled, 100 percent"></span></td>
+                <td class="envcell"><span class="state-dot on" role="img" aria-label="Staging: enabled, 100 percent"></span></td>
+                <td class="envcell"><span class="state-dot on" role="img" aria-label="Production: enabled, 100 percent"></span></td>
+                <td class="pct num"><b>100%</b></td>
+                <td class="owner">h.sato</td>
+                <td class="when num">06 Mar 14:30</td>
+              </tr>
+              <tr class="flagged">
+                <td><input type="checkbox" id="f7" aria-label="Select ai_caption_beta"></td>
+                <td class="key"><a href="flag.html">ai_caption_beta</a><span>auto captions, kill switch engaged</span></td>
+                <td class="envcell"><span class="state-dot on" role="img" aria-label="Dev: enabled, 100 percent"></span></td>
+                <td class="envcell"><span class="state-dot off" role="img" aria-label="Staging: off, kill switch engaged"></span></td>
+                <td class="envcell"><span class="state-dot off" role="img" aria-label="Production: off, kill switch engaged"></span></td>
+                <td class="pct num"><b>0%</b> <i>killed</i></td>
+                <td class="owner">d.okonkwo</td>
+                <td class="when num">05 Mar 09:48</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <aside class="callout c1" aria-label="Callout on new_hype_player">
+            <span class="tag">callout a</span>
+            <b>new_hype_player · 25%</b><br>
+            Ramp held since 12 Mar 11:02. Guardrail <i>checkout-failure-rate</i> reads 1.8% against a 1.0% ceiling. See <a href="flag.html">flag detail</a>.
+          </aside>
+
+          <aside class="callout warn c2" aria-label="Callout on ai_caption_beta">
+            <span class="tag">callout b</span>
+            <b>ai_caption_beta · killed</b><br>
+            Kill switch pulled by d.okonkwo 05 Mar 09:48 after caption drift on 312 clips. No promote can bypass it. See <a href="audit.html">audit</a>.
+          </aside>
+
+          <div class="tbl-foot">
+            <span>7 keys</span>
+            <span>·</span>
+            <span>row height 34</span>
+            <div class="right">
+              <button class="btn small" type="button" disabled aria-describedby="promote-why">Promote selected</button>
+              <button class="btn small" type="button">Export CSV</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <p class="errline" id="promote-why" style="margin-top:6px">Promote is disabled until at least one key is selected. Promotion always moves dev to staging first, and staging to production needs two approvals.</p>
+
+      <div class="legend-row" style="margin-top:14px">
+        <span><span class="state-dot on" aria-hidden="true"></span>live 100%</span>
+        <span><span class="state-dot partial" aria-hidden="true"></span>ramping</span>
+        <span><span class="state-dot off" aria-hidden="true"></span>dark</span>
+        <span>· production dot mirrors the rollout column</span>
+      </div>
+
+      <div class="foot">
+        <span>schema v14</span>
+        <a href="flag.html">flag detail</a>
+        <a href="audit.html">audit log</a>
+        <a href="environments.html">environments</a>
+        <span>drawn 12 Mar 2025 · 14:22</span>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

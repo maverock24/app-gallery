@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Filters and swimlanes · Blockboard</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+
+  <aside class="sidenav" aria-label="Blockboard navigation">
+    <a class="wordmark" href="index.html"><span class="mark" aria-hidden="true">B</span>Blockboard</a>
+
+    <div>
+      <p class="nav-label">Board views</p>
+      <a class="nav-board" href="index.html"><span class="glyph g-yellow" aria-hidden="true"></span>Board <span class="n">12</span></a>
+      <a class="nav-board" href="card.html"><span class="glyph g-blue" aria-hidden="true"></span>Card detail</a>
+      <a class="nav-board" href="filters.html" aria-current="page"><span class="glyph g-red" aria-hidden="true"></span>Filters</a>
+      <a class="nav-board" href="backlog.html"><span class="glyph g-green" aria-hidden="true"></span>Backlog <span class="n">5</span></a>
+    </div>
+
+    <div>
+      <p class="nav-label">Other boards</p>
+      <a class="nav-board" href="index.html"><span class="glyph" aria-hidden="true"></span>Payments</a>
+      <a class="nav-board" href="index.html"><span class="glyph" aria-hidden="true"></span>Webhooks</a>
+      <a class="nav-board" href="index.html"><span class="glyph" aria-hidden="true"></span>Design ops</a>
+    </div>
+
+    <div class="nav-foot">
+      <span class="avatar a1" aria-hidden="true">RD</span>
+      Rafa Duarte
+      <button type="button" aria-label="Account menu">&#8942;</button>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topstrip">
+      <button class="switcher" type="button">
+        Checkout rebuild
+        <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="#111" stroke-width="2"/></svg>
+      </button>
+
+      <nav class="views" aria-label="Board views">
+        <a class="view-tab" href="index.html">Board</a>
+        <a class="view-tab" href="filters.html" aria-current="page">Filters</a>
+        <a class="view-tab" href="backlog.html">Backlog</a>
+      </nav>
+
+      <div class="strip-right">
+        <span class="sync"><span class="pip" aria-hidden="true"></span>Synced 12 s ago</span>
+        <div class="stack" aria-label="Board members">
+          <span class="avatar a2" title="Hana Sato">HS</span>
+          <span class="avatar a3" title="Nina Kowalski">NK</span>
+          <span class="avatar a4" title="Owen Pike">OP</span>
+          <span class="avatar a1" title="Rafa Duarte">RD</span>
+          <span class="avatar a5" title="Milo Grant">MG</span>
+        </div>
+        <a class="btn dark" href="card.html">+ New card</a>
+      </div>
+    </header>
+
+    <div class="boardbar">
+      <div>
+        <h1>Filters and swimlanes</h1>
+        <p class="sub">12 cards · swimlanes by assignee · 2 saved views with results</p>
+      </div>
+      <div class="right">
+        <span class="tag y">Showing 12 of 12</span>
+        <a class="btn" href="index.html">Back to board</a>
+      </div>
+    </div>
+
+    <div class="page">
+
+      <section class="panel" aria-labelledby="builder-h">
+        <h2 id="builder-h">Filter builder <span class="n">2 conditions</span></h2>
+        <form action="filters.html" method="get">
+          <div class="builder-row">
+            <span class="conj">Where</span>
+            <div class="field" style="margin:0">
+              <label class="sr-only" for="f1-field">Field</label>
+              <select id="f1-field" name="f1-field">
+                <option selected>Label</option>
+                <option>Assignee</option>
+                <option>Priority</option>
+                <option>Column</option>
+              </select>
+            </div>
+            <div class="field" style="margin:0">
+              <label class="sr-only" for="f1-op">Operator</label>
+              <select id="f1-op" name="f1-op">
+                <option selected>is any of</option>
+                <option>is none of</option>
+                <option>is exactly</option>
+              </select>
+            </div>
+            <div class="field" style="margin:0">
+              <label class="sr-only" for="f1-value">Value</label>
+              <select id="f1-value" name="f1-value" aria-invalid="true" aria-describedby="f1-error">
+                <option value="" selected>Pick a label…</option>
+                <option>Payments</option>
+                <option>Frontend</option>
+                <option>Checkout</option>
+                <option>Email</option>
+                <option>Perf</option>
+                <option>i18n</option>
+              </select>
+            </div>
+            <div class="field" style="margin:0">
+              <label class="sr-only" for="f1-est">Estimate at least</label>
+              <input id="f1-est" name="f1-est" type="number" min="1" max="13" placeholder="Pts ≥">
+            </div>
+            <button class="remove" type="button" aria-label="Remove condition 1">×</button>
+          </div>
+          <p class="field-error" id="f1-error" role="alert" style="margin:-2px 0 10px 92px">Condition 1 needs a value before it can be applied.</p>
+
+          <div class="builder-row">
+            <span class="conj">And</span>
+            <div class="field" style="margin:0">
+              <label class="sr-only" for="f2-field">Field</label>
+              <select id="f2-field" name="f2-field">
+                <option>Label</option>
+                <option selected>Assignee</option>
+                <option>Priority</option>
+                <option>Column</option>
+              </select>
+            </div>
+            <div class="field" style="margin:0">
+              <label class="sr-only" for="f2-op">Operator</label>
+              <select id="f2-op" name="f2-op">
+                <option selected>is not</option>
+                <option>is</option>
+              </select>
+            </div>
+            <div class="field" style="margin:0">
+              <label class="sr-only" for="f2-value">Value</label>
+              <select id="f2-value" name="f2-value">
+                <option>Rafa Duarte</option>
+                <option selected>Milo Grant</option>
+                <option>Hana Sato</option>
+                <option>Nina Kowalski</option>
+                <option>Owen Pike</option>
+              </select>
+            </div>
+            <div class="field" style="margin:0">
+              <label class="sr-only" for="f2-est">Estimate at least</label>
+              <input id="f2-est" name="f2-est" type="number" min="1" max="13" placeholder="Pts ≥">
+            </div>
+            <button class="remove" type="button" aria-label="Remove condition 2">×</button>
+          </div>
+
+          <div style="display:flex;gap:8px;align-items:center;margin-top:6px">
+            <button class="btn" type="button">+ Add condition</button>
+            <button class="btn primary" type="submit">Apply filters</button>
+            <button class="btn ghost" type="button">Reset</button>
+            <span class="field-hint" style="margin-left:auto">Filters are not saved until you name the view.</span>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel" aria-labelledby="saved-h">
+        <h2 id="saved-h">Saved filters <span class="n">4</span></h2>
+        <ul class="saved-list">
+          <li>
+            <span class="avatar a1" aria-hidden="true">RD</span>
+            <span><span class="nm">My cards this sprint</span><span class="q">Assignee is Rafa Duarte · 2 cards</span></span>
+            <button class="btn sm" type="button">Apply</button>
+          </li>
+          <li>
+            <span class="avatar a4" aria-hidden="true">OP</span>
+            <span><span class="nm">Blocked anywhere</span><span class="q">Has blocking flag · 2 cards</span></span>
+            <button class="btn sm" type="button">Apply</button>
+          </li>
+          <li>
+            <span class="avatar a3" aria-hidden="true">NK</span>
+            <span><span class="nm">Ready for review</span><span class="q">Column is In progress and checklist complete · 0 cards</span></span>
+            <button class="btn sm" type="button" disabled aria-describedby="rf-why">Apply</button>
+          </li>
+          <li>
+            <span class="avatar a5" aria-hidden="true">MG</span>
+            <span><span class="nm">Untranslated strings</span><span class="q">Label is i18n · 1 card</span></span>
+            <button class="btn sm" type="button">Apply</button>
+          </li>
+        </ul>
+        <p class="field-hint" id="rf-why">No card in this sprint has a complete checklist yet, so this view is empty.</p>
+      </section>
+
+      <section aria-labelledby="lanes-h">
+        <div class="boardbar" style="padding:8px 0 10px">
+          <div>
+            <h2 id="lanes-h" style="font-size:13px">Swimlanes by assignee</h2>
+            <p class="sub">5 lanes · 12 cards · 0 unassigned</p>
+          </div>
+          <div class="right">
+            <button class="btn" type="button">Collapse all</button>
+            <button class="btn" type="button">Expand all</button>
+          </div>
+        </div>
+
+        <details class="swimlane" open>
+          <summary>
+            <span class="chev" aria-hidden="true"></span>
+            <span>Hana Sato</span>
+            <span class="n">2</span>
+            <span class="who"><span class="avatar a2" aria-hidden="true">HS</span></span>
+          </summary>
+          <div class="lane-body">
+            <a class="card" href="card.html">
+              <span class="id">BB-214</span>
+              <span class="status-tag over">In progress · over WIP</span>
+              <div class="labels"><span class="label pay">Payments</span></div>
+              <span class="title">Guest checkout drops the saved card on step 2</span>
+              <div class="foot"><span class="meta">7 comments</span><span class="meta">8 pts</span><span class="avatar a2" aria-hidden="true">HS</span></div>
+            </a>
+            <a class="card" href="card.html">
+              <span class="id">BB-231</span>
+              <span class="status-tag">Backlog</span>
+              <div class="labels"><span class="label pay">Payments</span></div>
+              <span class="title">Add Apple Pay to the cart summary</span>
+              <div class="foot"><span class="meta">2 comments</span><span class="meta">5 pts</span><span class="avatar a2" aria-hidden="true">HS</span></div>
+            </a>
+          </div>
+        </details>
+
+        <details class="swimlane" open>
+          <summary>
+            <span class="chev" aria-hidden="true"></span>
+            <span>Nina Kowalski</span>
+            <span class="n">3</span>
+            <span class="who"><span class="avatar a3" aria-hidden="true">NK</span></span>
+          </summary>
+          <div class="lane-body">
+            <a class="card" href="card.html">
+              <span class="id">BB-219</span>
+              <span class="status-tag over">In progress · over WIP</span>
+              <div class="labels"><span class="label check">Checkout</span></div>
+              <span class="title">Tax line rounds down a cent on multi-item orders</span>
+              <div class="foot"><span class="meta">5 comments</span><span class="meta">5 pts</span><span class="avatar a3" aria-hidden="true">NK</span></div>
+            </a>
+            <a class="card" href="card.html">
+              <span class="id">BB-236</span>
+              <span class="status-tag">Backlog</span>
+              <div class="labels"><span class="label check">Checkout</span></div>
+              <span class="title">Retry VAT lookup when the postcode changes</span>
+              <span class="blocked">Blocked by VAT-88</span>
+              <div class="foot"><span class="meta">1 comment</span><span class="meta">3 pts</span><span class="avatar a3" aria-hidden="true">NK</span></div>
+            </a>
+            <a class="card" href="card.html">
+              <span class="id">BB-209</span>
+              <span class="status-tag">Done</span>
+              <div class="labels"><span class="label pay">Payments</span></div>
+              <span class="title">Payment failure page links to support</span>
+              <div class="foot"><span class="meta">3 comments</span><span class="meta">1 pt</span><span class="avatar a3" aria-hidden="true">NK</span></div>
+            </a>
+          </div>
+        </details>
+
+        <details class="swimlane">
+          <summary>
+            <span class="chev" aria-hidden="true"></span>
+            <span>Owen Pike</span>
+            <span class="n">3</span>
+            <span class="who"><span class="avatar a4" aria-hidden="true">OP</span></span>
+          </summary>
+          <div class="lane-body">
+            <a class="card" href="card.html">
+              <span class="id">BB-232</span>
+              <span class="status-tag">Backlog</span>
+              <div class="labels"><span class="label email">Email</span></div>
+              <span class="title">Order confirmation email: fix the broken totals row</span>
+              <div class="foot"><span class="meta">4 comments</span><span class="meta">8 pts</span><span class="avatar a4" aria-hidden="true">OP</span></div>
+            </a>
+            <a class="card" href="card.html">
+              <span class="id">BB-226</span>
+              <span class="status-tag over">In progress · over WIP</span>
+              <div class="labels"><span class="label perf">Perf</span></div>
+              <span class="title">Cut abandoned-cart webhook latency under 800 ms</span>
+              <div class="foot"><span class="meta">4 comments</span><span class="meta">5 pts</span><span class="avatar a4" aria-hidden="true">OP</span></div>
+            </a>
+            <a class="card" href="card.html">
+              <span class="id">BB-211</span>
+              <span class="status-tag">Done</span>
+              <div class="labels"><span class="label email">Email</span></div>
+              <span class="title">Move cart events from Klaviyo to dotdigital</span>
+              <div class="foot"><span class="meta">2 comments</span><span class="meta">8 pts</span><span class="avatar a4" aria-hidden="true">OP</span></div>
+            </a>
+          </div>
+        </details>
+
+        <details class="swimlane">
+          <summary>
+            <span class="chev" aria-hidden="true"></span>
+            <span>Rafa Duarte</span>
+            <span class="n">2</span>
+            <span class="who"><span class="avatar a1" aria-hidden="true">RD</span></span>
+          </summary>
+          <div class="lane-body">
+            <a class="card" href="card.html">
+              <span class="id">BB-223</span>
+              <span class="status-tag over">In progress · over WIP</span>
+              <div class="labels"><span class="label front">Frontend</span></div>
+              <span class="title">Mobile: sticky pay bar covers the terms link</span>
+              <div class="foot"><span class="meta">2 comments</span><span class="meta">2 pts</span><span class="avatar a1" aria-hidden="true">RD</span></div>
+            </a>
+            <a class="card" href="card.html">
+              <span class="id">BB-241</span>
+              <span class="status-tag">Backlog</span>
+              <div class="labels"><span class="label front">Frontend</span></div>
+              <span class="title">Cart badge disappears after undo remove</span>
+              <div class="foot"><span class="meta">3 comments</span><span class="meta">3 pts</span><span class="avatar a1" aria-hidden="true">RD</span></div>
+            </a>
+          </div>
+        </details>
+
+        <details class="swimlane" open>
+          <summary>
+            <span class="chev" aria-hidden="true"></span>
+            <span>Milo Grant</span>
+            <span class="n">2</span>
+            <span class="who"><span class="avatar a5" aria-hidden="true">MG</span></span>
+          </summary>
+          <div class="lane-body">
+            <a class="card" href="card.html">
+              <span class="id">BB-238</span>
+              <span class="status-tag">Backlog</span>
+              <div class="labels"><span class="label i18n">i18n</span></div>
+              <span class="title">Translate the new error strings into Finnish and Swedish</span>
+              <div class="foot"><span class="meta">0 comments</span><span class="meta">2 pts</span><span class="avatar a5" aria-hidden="true">MG</span></div>
+            </a>
+            <a class="card" href="card.html">
+              <span class="id">BB-207</span>
+              <span class="status-tag">Done</span>
+              <div class="labels"><span class="label check">Checkout</span></div>
+              <span class="title">Show the per-item delivery estimate in the cart</span>
+              <div class="foot"><span class="meta">9 comments</span><span class="meta">3 pts</span><span class="avatar a5" aria-hidden="true">MG</span></div>
+            </a>
+          </div>
+        </details>
+
+        <details class="swimlane" open>
+          <summary>
+            <span class="chev" aria-hidden="true"></span>
+            <span>Unassigned</span>
+            <span class="n">0</span>
+            <span class="who"><span class="tag">Empty lane</span></span>
+          </summary>
+          <div class="lane-body">
+            <div class="empty-col" style="width:100%">
+              <span class="glyph" aria-hidden="true">0</span>
+              <strong>Every card has an owner</strong>
+              <p>Nothing in Sprint 24 is unassigned. New cards land here until someone picks them up.</p>
+            </div>
+          </div>
+        </details>
+      </section>
+
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catalog · Kortteli Bakery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the product table</a>
+
+  <header class="topstrip">
+    <a class="brand" href="index.html">
+      <span class="tillno">TILL 3</span>
+      <span class="shop">Kortteli Bakery<span>Katajanokka · Helsinki</span></span>
+    </a>
+    <nav class="topnav" aria-label="Till screens">
+      <a class="navlink" href="index.html">Till</a>
+      <a class="navlink" href="catalog.html" aria-current="page">Catalog</a>
+      <a class="navlink" href="receipt.html">Receipt</a>
+    </nav>
+    <div class="shiftinfo">
+      <div class="block"><b>Shift aamu</b>07:00–15:00</div>
+      <div class="block"><b>Aino Virtanen</b>Operator 118</div>
+      <div class="clock">10:24</div>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <div class="pagehead">
+      <h1>Catalog</h1>
+      <span class="meta">12 products · 5 categories · prices include VAT</span>
+      <span class="spacer"></span>
+      <button class="btn" type="button">Import price list</button>
+      <button class="btn dark" type="button">New product</button>
+    </div>
+
+    <p class="loadingline" role="status"><span class="loadbar" aria-hidden="true"></span> Loading today's sales · 41 of 116 receipts</p>
+
+    <div class="catstrip" role="group" aria-label="Product categories">
+      <button class="cat" type="button" aria-pressed="true">All <span class="n">12</span></button>
+      <button class="cat" type="button" aria-pressed="false">Bread <span class="n">3</span></button>
+      <button class="cat" type="button" aria-pressed="false">Pastries <span class="n">4</span></button>
+      <button class="cat" type="button" aria-pressed="false">Drinks <span class="n">3</span></button>
+      <button class="cat" type="button" aria-pressed="false">Seasonal <span class="n">2</span></button>
+      <button class="cat" type="button" aria-pressed="false">Wholesale <span class="n">0</span></button>
+    </div>
+
+    <div class="layout2">
+      <section class="panel" aria-labelledby="catalog-title">
+        <h2 id="catalog-title">Products</h2>
+        <div class="pad" style="padding-bottom:12px;">
+          <form class="toolbar" role="search" action="catalog.html" method="get" style="margin-bottom:0;">
+            <label for="psearch">Find product</label>
+            <input id="psearch" name="q" type="search" placeholder="Name, SKU or barcode">
+            <button class="btn" type="submit">Search</button>
+            <button class="btn" type="button">Show out of stock only</button>
+          </form>
+        </div>
+
+        <table class="prodtable">
+          <caption>All products, sorted by category then name</caption>
+          <thead>
+            <tr>
+              <th scope="col"><span class="sr-only">Select</span></th>
+              <th scope="col">Product</th>
+              <th scope="col">Category</th>
+              <th scope="col">Price</th>
+              <th scope="col">Available</th>
+              <th scope="col">Sold today</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><label class="rowcheck"><input type="checkbox" aria-label="Select Sourdough loaf"></label></td>
+              <td class="name">Sourdough loaf <span class="sku">B-101 · 14 left</span></td>
+              <td>Bread</td>
+              <td class="price">€6.50</td>
+              <td><span class="stockcell"><label class="switch"><input type="checkbox" checked aria-label="Sourdough loaf available"> In stock</label></span></td>
+              <td class="num">22</td>
+            </tr>
+            <tr>
+              <td><label class="rowcheck"><input type="checkbox" aria-label="Select Rye crisp"></label></td>
+              <td class="name">Rye crisp <span class="sku">B-102 · 9 left</span></td>
+              <td>Bread</td>
+              <td class="price">€5.10</td>
+              <td><span class="stockcell"><label class="switch"><input type="checkbox" checked aria-label="Rye crisp available"> In stock</label></span></td>
+              <td class="num">11</td>
+            </tr>
+            <tr>
+              <td><label class="rowcheck"><input type="checkbox" aria-label="Select Seeded baguette"></label></td>
+              <td class="name">Seeded baguette <span class="sku">B-103 · 6 left</span></td>
+              <td>Bread</td>
+              <td class="price">€4.80</td>
+              <td><span class="stockcell"><label class="switch"><input type="checkbox" checked aria-label="Seeded baguette available"> In stock</label></span></td>
+              <td class="num">8</td>
+            </tr>
+            <tr>
+              <td><label class="rowcheck"><input type="checkbox" aria-label="Select Cinnamon bun" checked></label></td>
+              <td class="name">Cinnamon bun <span class="sku">P-201 · 24 left</span></td>
+              <td>Pastries</td>
+              <td class="price">€3.90</td>
+              <td><span class="stockcell"><label class="switch"><input type="checkbox" checked aria-label="Cinnamon bun available"> In stock</label></span></td>
+              <td class="num">41</td>
+            </tr>
+            <tr>
+              <td><label class="rowcheck"><input type="checkbox" aria-label="Select Cardamom pulla" checked></label></td>
+              <td class="name">Cardamom pulla <span class="sku">P-202 · 12 left</span></td>
+              <td>Pastries</td>
+              <td class="price">€4.20</td>
+              <td><span class="stockcell"><label class="switch"><input type="checkbox" checked aria-label="Cardamom pulla available"> In stock</label></span></td>
+              <td class="num">17</td>
+            </tr>
+            <tr>
+              <td><label class="rowcheck"><input type="checkbox" aria-label="Select Blueberry pie slice" checked></label></td>
+              <td class="name">Blueberry pie slice <span class="sku">P-203 · 7 left</span></td>
+              <td>Pastries</td>
+              <td class="price">€5.80</td>
+              <td><span class="stockcell"><label class="switch"><input type="checkbox" checked aria-label="Blueberry pie slice available"> In stock</label></span></td>
+              <td class="num">14</td>
+            </tr>
+            <tr>
+              <td><label class="rowcheck"><input type="checkbox" aria-label="Select Korvapuusti"></label></td>
+              <td class="name">Korvapuusti <span class="sku">P-204 · 0 left</span></td>
+              <td>Pastries</td>
+              <td class="price">€5.20</td>
+              <td><span class="stockcell"><label class="switch"><input type="checkbox" aria-label="Korvapuusti available"> Out of stock</label></span></td>
+              <td class="num">6</td>
+            </tr>
+            <tr>
+              <td><label class="rowcheck"><input type="checkbox" aria-label="Select Flat white"></label></td>
+              <td class="name">Flat white <span class="sku">D-301 · made to order</span></td>
+              <td>Drinks</td>
+              <td class="price">€4.20</td>
+              <td><span class="stockcell"><label class="switch"><input type="checkbox" checked aria-label="Flat white available"> In stock</label></span></td>
+              <td class="num">33</td>
+            </tr>
+            <tr>
+              <td><label class="rowcheck"><input type="checkbox" aria-label="Select Filter coffee"></label></td>
+              <td class="name">Filter coffee <span class="sku">D-302 · made to order</span></td>
+              <td>Drinks</td>
+              <td class="price">€3.20</td>
+              <td><span class="stockcell"><label class="switch"><input type="checkbox" checked aria-label="Filter coffee available"> In stock</label></span></td>
+              <td class="num">58</td>
+            </tr>
+            <tr>
+              <td><label class="rowcheck"><input type="checkbox" aria-label="Select Oat latte"></label></td>
+              <td class="name">Oat latte <span class="sku">D-303 · made to order</span></td>
+              <td>Drinks</td>
+              <td class="price">€4.60</td>
+              <td><span class="stockcell"><label class="switch"><input type="checkbox" checked aria-label="Oat latte available"> In stock</label></span></td>
+              <td class="num">19</td>
+            </tr>
+            <tr>
+              <td><label class="rowcheck"><input type="checkbox" aria-label="Select Salmon sandwich"></label></td>
+              <td class="name">Salmon sandwich <span class="sku">S-401 · 4 left</span></td>
+              <td>Seasonal</td>
+              <td class="price">€8.50</td>
+              <td><span class="stockcell"><label class="switch"><input type="checkbox" checked aria-label="Salmon sandwich available"> In stock</label></span></td>
+              <td class="num">9</td>
+            </tr>
+            <tr>
+              <td><label class="rowcheck"><input type="checkbox" aria-label="Select Mushroom soup"></label></td>
+              <td class="name">Mushroom soup <span class="sku">S-402 · 5 left</span></td>
+              <td>Seasonal</td>
+              <td class="price">€7.20</td>
+              <td><span class="stockcell"><label class="switch"><input type="checkbox" checked aria-label="Mushroom soup available"> In stock</label></span></td>
+              <td class="num">6</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <div class="side">
+        <section class="panel" aria-labelledby="bulk-title">
+          <h2 id="bulk-title">Bulk price change</h2>
+          <div class="pad">
+            <p style="font-size:18px;font-weight:700;margin-bottom:12px;">3 products selected: Cinnamon bun, Cardamom pulla, Blueberry pie slice.</p>
+            <div class="field">
+              <label for="newprice">New price, VAT included (€)</label>
+              <input id="newprice" name="newprice" class="invalid" type="text" inputmode="decimal" value="0"
+                     aria-invalid="true" aria-describedby="price-err">
+            </div>
+            <div class="errbox" id="price-err" role="alert">
+              <span class="tag">Error</span>
+              <span>Enter a price between €0.50 and €50.00. Nothing has been changed yet.</span>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <button class="btn primary" type="button" disabled title="Select products and enter a valid price first">Apply to 3 selected</button>
+              <button class="btn" type="button">Cancel</button>
+            </div>
+            <p style="font-size:18px;font-weight:700;margin-top:12px;">Price changes are logged against operator 118 and take effect on the next sale.</p>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="wholesale-title">
+          <h2 id="wholesale-title">Wholesale · 0 products</h2>
+          <div class="pad">
+            <div class="empty">
+              <div class="glyph" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5">
+                  <path d="M4 7h16M4 12h16M4 17h10"/>
+                </svg>
+              </div>
+              <h3>Nothing in Wholesale yet</h3>
+              <p>Wholesale prices are set in the back office. Add a product there and it appears here the next time the till syncs.</p>
+              <button class="btn" type="button" style="margin-top:12px;">Open back office</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="stock-title">
+          <h2 id="stock-title">Stock alerts</h2>
+          <ul class="klist pad" style="padding-top:4px;padding-bottom:4px;">
+            <li><span>Korvapuusti</span><b>0 left · out</b></li>
+            <li><span>Seeded baguette</span><b>6 left</b></li>
+            <li><span>Blueberry pie</span><b>7 left</b></li>
+            <li><span>Salmon sandwich</span><b>4 left</b></li>
+          </ul>
+          <p class="note">Bake again at 12:00. Korvapuusti is not back until tomorrow 07:00.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div class="actionbar">
+    <p class="summary">3 products selected<br>New price €0.00 · not saved</p>
+    <button class="btn" type="button" disabled title="Enter a valid price first">Apply bulk price</button>
+    <button class="btn" type="button">Select all</button>
+    <span class="spacer"></span>
+    <button class="btn dark" type="button">Discard changes</button>
+    <button class="btn primary" type="button" disabled title="No valid change to save">Save changes</button>
+  </div>
+</body>
+</html>

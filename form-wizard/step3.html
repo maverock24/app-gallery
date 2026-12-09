@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grant Application — Step 3: budget</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="scanlines" aria-hidden="true"></div>
+
+<header class="masthead">
+  <div class="mast-left"><span class="prompt">#</span> grantos 2.4 <span class="sep">::</span> kulturfoerderung region nord <span class="sep">::</span> digital heritage 2025</div>
+  <div class="mast-right"><span>session</span> <b>0x4f2a</b> <span>appl</span> <b>0173</b> <span class="caret" aria-hidden="true"></span></div>
+</header>
+
+<div class="shell">
+  <nav class="steps" aria-label="Application steps">
+    <p class="steps-title"># steps</p>
+    <a class="step is-done" href="index.html"><span class="mk">[x]</span><span class="no">01</span><span class="nm">applicant</span></a>
+    <a class="step is-done" href="step2.html"><span class="mk">[x]</span><span class="no">02</span><span class="nm">project</span></a>
+    <a class="step is-current" href="step3.html" aria-current="page"><span class="mk">[..]</span><span class="no">03</span><span class="nm">budget</span></a>
+    <a class="step" href="review.html"><span class="mk">[ ]</span><span class="no">04</span><span class="nm">review</span></a>
+    <a class="step" href="done.html"><span class="mk">[ ]</span><span class="no">05</span><span class="nm">receipt</span></a>
+    <p class="steps-foot">
+      project<br>
+      <span class="k">RBSA-25</span><br>
+      axis <span class="k">B, digitisation</span>
+    </p>
+  </nav>
+
+  <main>
+    <div class="pagehead">
+      <h1>03 budget <span class="sub">/ 6 lines · 3 sources</span></h1>
+      <span class="stepof">step 3 of 4</span>
+    </div>
+    <div class="ascii" aria-hidden="true">──────────────────────────────────────────────────────────────────────────────────────────────</div>
+    <p class="crumb">home / applications / 0173 / <a href="step3.html">budget</a></p>
+
+    <form action="#" method="get" novalidate>
+      <fieldset>
+        <legend><span class="tag"># a.</span> cost lines <span class="tag">(EUR, net of VAT)</span></legend>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">line item</th>
+              <th scope="col">basis</th>
+              <th scope="col" class="num">amount EUR</th>
+              <th scope="col">del</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="idx">01</td>
+              <td>Field recording equipment hire</td>
+              <td class="dim">4 weeks @ 800.00</td>
+              <td class="num"><input type="text" class="amount" name="l1" value="3200.00" aria-label="Line 1 amount in euro"></td>
+              <td><button class="linkish" type="button">del</button></td>
+            </tr>
+            <tr>
+              <td class="idx">02</td>
+              <td>Digitisation workstation, 96 kHz / 24 bit</td>
+              <td class="dim">2 units @ 1,450.00</td>
+              <td class="num"><input type="text" class="amount" name="l2" value="2900.00" aria-label="Line 2 amount in euro"></td>
+              <td><button class="linkish" type="button">del</button></td>
+            </tr>
+            <tr>
+              <td class="idx">03</td>
+              <td>Archivist fees, transfer and metadata</td>
+              <td class="dim">18 days @ 280.00</td>
+              <td class="num"><input type="text" class="amount" name="l3" value="5040.00" aria-label="Line 3 amount in euro"></td>
+              <td><button class="linkish" type="button">del</button></td>
+            </tr>
+            <tr>
+              <td class="idx">04</td>
+              <td>Metadata clean-up and rights clearance</td>
+              <td class="dim">flat, 96 titles</td>
+              <td class="num"><input type="text" class="amount" name="l4" value="1860.00" aria-label="Line 4 amount in euro"></td>
+              <td><button class="linkish" type="button">del</button></td>
+            </tr>
+            <tr>
+              <td class="idx">05</td>
+              <td>Public listening station, build and install</td>
+              <td class="dim">materials + 3 days labour</td>
+              <td class="num"><input type="text" class="amount" name="l5" value="2400.00" aria-label="Line 5 amount in euro"></td>
+              <td><button class="linkish" type="button">del</button></td>
+            </tr>
+            <tr>
+              <td class="idx">06</td>
+              <td>Contingency reserve</td>
+              <td class="dim">flat, 3.9% of direct costs</td>
+              <td class="num"><input type="text" class="amount" name="l6" value="600.00" aria-label="Line 6 amount in euro"></td>
+              <td><button class="linkish" type="button">del</button></td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td></td>
+              <td colspan="2">total project cost</td>
+              <td class="num">16,000.00</td>
+              <td></td>
+            </tr>
+          </tfoot>
+        </table>
+        <div class="actions" style="margin-top:10px;border-top:0;padding-top:0">
+          <button class="btn" type="button" disabled><span class="b">[ </span>+ add cost line<span class="b"> ]</span></button>
+          <span class="dim">6 of 6 lines used for a project under 25,000 EUR</span>
+        </div>
+        <p class="msg hint" style="margin-top:8px">
+          <span class="busy"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span> recomputed 14:09:02</span>
+          &nbsp;sum check: 3200.00 + 2900.00 + 5040.00 + 1860.00 + 2400.00 + 600.00 = 16000.00 <span class="dim">[ok]</span>
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="tag"># b.</span> funding sources</legend>
+        <table>
+          <thead>
+            <tr><th scope="col">#</th><th scope="col">source</th><th scope="col">status</th><th scope="col" class="num">amount EUR</th><th scope="col" class="num">share</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="idx">s1</td>
+              <td>Kulturfoerderung Region Nord — requested grant</td>
+              <td><span class="dim">[x]</span> applied</td>
+              <td class="num">12,000.00</td>
+              <td class="num">75.00%</td>
+            </tr>
+            <tr>
+              <td class="idx">s2</td>
+              <td>Waldbach Kulturverein e.V. — own funds</td>
+              <td><span class="dim">[x]</span> committed</td>
+              <td class="num">2,800.00</td>
+              <td class="num">17.50%</td>
+            </tr>
+            <tr>
+              <td class="idx">s3</td>
+              <td>Stadt Waldbach — regional match</td>
+              <td><span class="amber">[..]</span> letter pending</td>
+              <td class="num">1,200.00</td>
+              <td class="num">7.50%</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr><td></td><td colspan="2">total financing</td><td class="num">16,000.00</td><td class="num">100.00%</td></tr>
+          </tfoot>
+        </table>
+        <div class="actions" style="margin-top:10px;border-top:0;padding-top:0">
+          <button class="btn" type="button"><span class="b">[ </span>+ add source<span class="b"> ]</span></button>
+          <button class="btn" type="button"><span class="b">[ </span>request match confirmation<span class="b"> ]</span></button>
+        </div>
+      </fieldset>
+
+      <div class="two-col">
+        <fieldset>
+          <legend><span class="tag"># c.</span> computed checks</legend>
+          <div class="summary-line"><span>total project cost</span><span>16,000.00 EUR</span></div>
+          <div class="summary-line"><span>grant requested</span><span>12,000.00 EUR</span></div>
+          <div class="summary-line"><span>co-funding required (25.00%)</span><span>4,000.00 EUR</span></div>
+          <div class="summary-line"><span>co-funding provided</span><span>4,000.00 EUR</span></div>
+          <div class="summary-line total"><span>co-funding ratio</span><span>25.00% <span class="dim">[ok]</span></span></div>
+          <div class="meter" aria-hidden="true"><span class="hot" style="width:100%"></span></div>
+          <p class="msg hint">threshold met exactly. any increase to line 01 or 03 pushes the grant above the axis B cap of 15,000.00 EUR.</p>
+          <div class="summary-line" style="margin-top:10px"><span>arc / axis B cap</span><span>15,000.00 EUR <span class="dim">[ok]</span></span></div>
+          <div class="summary-line"><span>grant share of cost (max 75%)</span><span>75.00% <span class="dim">[at limit]</span></span></div>
+        </fieldset>
+
+        <div>
+          <div class="notice ok">
+            <span class="hd">[ok] arithmetic</span>
+            <p>all six lines reconcile with the figure printed on budget_annex_A.xlsx (submitted in step 02).</p>
+          </div>
+          <div class="notice warn">
+            <span class="hd">[warn] missing letter</span>
+            <p>source s3, Stadt Waldbach, is counted as confirmed but no confirmation letter is attached. upload it in step 02 or the reviewer will discount the 1,200.00 EUR.</p>
+          </div>
+          <div class="notice err">
+            <span class="hd">[err] rate above guideline</span>
+            <p>archivist day rate 280.00 EUR exceeds the 2025 guideline of 265.00 EUR by 15.00 EUR per day. provide a short justification or the line is cut by 270.00 EUR at assessment.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <a class="btn" href="step2.html"><span class="b">[ </span>&#8592; back: 02 project<span class="b"> ]</span></a>
+        <button class="btn" type="submit"><span class="b">[ </span>save draft<span class="b"> ]</span></button>
+        <span class="spacer"></span>
+        <span class="dim">totals locked while a field is dirty</span>
+        <a class="btn btn-primary" href="review.html"><span class="b">[ </span>next: 04 review<span class="b"> → ]</span></a>
+      </div>
+    </form>
+  </main>
+
+  <aside class="help">
+    <h2><span class="pfx">--</span>help budget</h2>
+    <p>figures are net of VAT. VAT is not eligible on any axis. round to whole euro; the parser accepts two decimals but the annex rounds to one.</p>
+    <p class="cmd"><span class="flag">--caps</span> axis B</p>
+    <ul>
+      <li>grant ceiling 15,000.00 EUR</li>
+      <li>grant share max 75% of total cost</li>
+      <li>contingency max 4% of direct costs</li>
+      <li>no equipment purchase over 2,500.00 EUR per unit</li>
+    </ul>
+    <p class="cmd"><span class="flag">--cofunding</span> 25%</p>
+    <p>own funds and municipal match both count. volunteer hours count at 12.50 EUR per hour up to 8% of total cost.</p>
+
+    <h2><span class="pfx">--</span>rates 2025</h2>
+    <div class="kv"><span>archivist</span><b>265.00 / day</b></div>
+    <div class="kv"><span>audio engineer</span><b>410.00 / day</b></div>
+    <div class="kv"><span>student assistant</span><b>14.80 / hour</b></div>
+    <div class="kv"><span>tape rehousing</span><b>9.40 / reel</b></div>
+
+    <h2><span class="pfx">--</span>annex</h2>
+    <div class="empty">
+      <span class="big">[ ] no second annex</span>
+      only budget_annex_A.xlsx is present. a B annex is needed if you add a seventh line.
+    </div>
+  </aside>
+</div>
+
+<footer class="statusbar">
+  <span class="lbl">status:</span> step 3/4
+  <span class="lbl">total</span> 16,000.00 EUR
+  <span class="lbl">grant</span> 12,000.00 EUR (75%)
+  <span class="lbl">checks</span> <span class="ok">1 ok</span> / <span class="warn">1 warn</span> / <span class="red">1 err</span>
+  <span class="spacer"></span>
+  <span class="lbl">recomputed</span> 14:09:02
+</footer>
+</body>
+</html>

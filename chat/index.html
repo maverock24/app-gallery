@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Workspace (list + thread) · Loom Chat</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Loom</a>
+  <button class="ws-switch" type="button">
+    Loom Studio
+    <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="#241d33" stroke-width="1.6" stroke-linecap="round"/></svg>
+  </button>
+
+  <form class="global-search" role="search" action="search.html" method="get">
+    <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6" fill="none" stroke="#756d87" stroke-width="1.6"/><path d="M10.4 10.4L14 14" stroke="#756d87" stroke-width="1.6" stroke-linecap="round"/></svg>
+    <label class="sr-only" for="workspace-search">Search messages, files and people</label>
+    <input id="workspace-search" name="q" type="search" placeholder="Search messages, files, people" value="launch date">
+    <span class="kbd">Ctrl K</span>
+    <button class="go" type="submit">Go</button>
+  </form>
+
+  <div class="top-right">
+    <div class="presence" aria-label="5 teammates online">
+      <span class="ava v1" title="Priya Raman">PR</span>
+      <span class="ava v2" title="Tobias Lindqvist">TL</span>
+      <span class="ava v3" title="Mei Chen">MC</span>
+      <span class="ava v4" title="Amara Osei">AO</span>
+      <span class="ava v5" title="Jonas Weber">JW</span>
+    </div>
+    <button class="icon-btn" type="button" aria-label="Notifications, 4 unread">
+      <svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8a5 5 0 0110 0v3l1.6 2.6H3.4L5 11V8z" fill="none" stroke="#241d33" stroke-width="1.5" stroke-linejoin="round"/><path d="M8.2 16a1.9 1.9 0 003.6 0" fill="none" stroke="#241d33" stroke-width="1.5"/></svg>
+      <span class="dot" aria-hidden="true"></span>
+    </button>
+    <button class="icon-btn" type="button" aria-label="Your account, Rowan Hale">
+      <span class="ava sm me" aria-hidden="true">RH</span>
+    </button>
+  </div>
+</header>
+
+<main class="shell">
+
+  <nav class="rail" aria-label="Loom workspace">
+    <div class="rail-block">
+      <p class="rail-label">Workspace <span>24</span></p>
+      <a class="nav-link" href="index.html" aria-current="page">
+        <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="2" width="12" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5 6h6M5 9h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        Workspace <span class="count">11</span>
+      </a>
+      <a class="nav-link" href="thread.html">
+        <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6" cy="6" r="2.4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2.4 13c0-2 1.6-3.2 3.6-3.2S9.6 11 9.6 13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="6.6" r="1.8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        Thread and members
+      </a>
+      <a class="nav-link" href="search.html">
+        <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10.2 10.2L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        Search
+      </a>
+      <a class="nav-link" href="rooms.html">
+        <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="3" width="11" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5.5 6.5h5M5.5 9.5h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        Browse rooms
+      </a>
+    </div>
+
+    <div class="rail-block">
+      <p class="rail-label">Pinned rooms <span>2</span></p>
+      <a class="nav-link" href="thread.html"><span class="ava sm v2" aria-hidden="true">#</span> launch-brief</a>
+      <a class="nav-link" href="thread.html"><span class="ava sm v3" aria-hidden="true">#</span> design-crit</a>
+    </div>
+
+    <div class="rail-foot">
+      <p class="rail-member"><span class="ava sm me" aria-hidden="true">RH</span> Rowan Hale · you</p>
+      <p class="rail-member"><span class="ava sm v1" aria-hidden="true">PR</span> Priya Raman · admin</p>
+      <button class="invite" type="button">+ Invite teammates</button>
+    </div>
+  </nav>
+
+  <section class="thread-list" aria-label="Threads">
+    <div class="list-head">
+      <h2>Inbox</h2>
+      <p>11 unread across 3 rooms</p>
+      <div class="mini-search">
+        <svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.2" fill="none" stroke="#756d87" stroke-width="1.5"/><path d="M10.2 10.2L14 14" stroke="#756d87" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <label class="sr-only" for="thread-filter">Filter threads</label>
+        <input id="thread-filter" type="search" placeholder="Filter threads">
+      </div>
+    </div>
+
+    <div class="pills" role="group" aria-label="Filter threads">
+      <button class="pill" type="button" aria-pressed="true">All</button>
+      <button class="pill" type="button" aria-pressed="false">Unread 11</button>
+      <button class="pill" type="button" aria-pressed="false">Mentions 2</button>
+    </div>
+
+    <div class="thread-rows">
+      <a class="thread-row is-active" href="index.html" aria-current="true">
+        <span class="ava v2" aria-hidden="true">MC</span>
+        <span class="name"><span class="hash">#</span> launch-brief</span>
+        <span class="when">09:41</span>
+        <span class="snippet">Priya Raman: 42-char clamp is on staging.</span>
+      </a>
+
+      <a class="thread-row" href="thread.html">
+        <span class="ava v1" aria-hidden="true">PR</span>
+        <span class="name"><span class="hash">#</span> design-crit</span>
+        <span class="when">09:12</span>
+        <span class="snippet">Priya Raman: Uploaded v4 of the empty states.</span>
+        <span class="unread">3</span>
+      </a>
+
+      <a class="thread-row" href="thread.html">
+        <span class="ava v4" aria-hidden="true">TL</span>
+        <span class="name"><span class="hash">#</span> frontend</span>
+        <span class="when">08:58</span>
+        <span class="snippet">Tobias: Bundle is down to 138 kB.</span>
+        <span class="unread">1</span>
+      </a>
+
+      <a class="thread-row" href="thread.html">
+        <span class="ava v3" aria-hidden="true">SD</span>
+        <span class="name"><span class="hash">#</span> support-escalations</span>
+        <span class="when">Yest</span>
+        <span class="snippet">Sofia: Ticket 4471 needs a second pair of eyes.</span>
+        <span class="unread">7</span>
+      </a>
+
+      <a class="thread-row" href="thread.html">
+        <span class="ava v5" aria-hidden="true">AO</span>
+        <span class="name"><span class="hash">#</span> research</span>
+        <span class="when">Yest</span>
+        <span class="snippet">Amara: Five interviews transcribed and tagged.</span>
+      </a>
+
+      <a class="thread-row" href="thread.html">
+        <span class="ava v1" aria-hidden="true">PR</span>
+        <span class="name">Priya Raman</span>
+        <span class="when">Yest</span>
+        <span class="snippet">can you check the composer before demo?</span>
+        <span class="dm-mark">DM</span>
+      </a>
+
+      <a class="thread-row" href="thread.html">
+        <span class="ava v6" aria-hidden="true">JW</span>
+        <span class="name"><span class="hash">#</span> random</span>
+        <span class="when">Mon</span>
+        <span class="snippet">Jonas: lunch place, third time lucky?</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="thread" aria-label="#launch-brief">
+    <div class="thread-head">
+      <div>
+        <h1>#launch-brief</h1>
+        <p class="sub">12 members · Tidepool v2 ships 27 March</p>
+      </div>
+      <div class="actions">
+        <span class="chip mint">Pinned · 3</span>
+        <a class="btn" href="thread.html">Members and settings</a>
+        <button class="icon-btn" type="button" aria-label="Start a call in this room">
+          <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="4.5" width="7.5" height="7" rx="2" fill="none" stroke="#241d33" stroke-width="1.5"/><path d="M9.5 8l4.5-2.4v4.8L9.5 8z" fill="none" stroke="#241d33" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="messages">
+      <p class="skeleton-note" aria-live="polite">
+        <span class="skel w1"></span>
+        <span class="skel w2"></span>
+        Loading earlier messages…
+      </p>
+
+      <div class="day-divider">Tuesday 4 March</div>
+
+      <article class="msg">
+        <span class="ava v2" aria-hidden="true">MC</span>
+        <div class="body">
+          <div class="meta"><span class="who">Mei Chen</span><span class="at">09:02</span></div>
+          <div class="bubble">Morning all. Hero copy is locked: &ldquo;Ship the tide, not the tide chart.&rdquo; Two words shorter than v3.</div>
+          <div class="reactions">
+            <button class="reaction" type="button" aria-pressed="true">👍 <span>3</span></button>
+            <button class="reaction" type="button" aria-pressed="false">🙌 <span>1</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="msg grouped">
+        <span class="gutter" aria-hidden="true"></span>
+        <div class="body">
+          <div class="meta"><span class="at">09:03</span></div>
+          <div class="bubble">Rationale is in the doc, page 2 — the shorter line survives the 720 breakpoint.</div>
+        </div>
+      </article>
+
+      <article class="msg out">
+        <div class="body">
+          <div class="meta"><span class="who">You</span><span class="at">09:11</span></div>
+          <div class="bubble">Love it. Does that survive the German translation?</div>
+        </div>
+        <span class="ava me" aria-hidden="true">RH</span>
+      </article>
+
+      <article class="msg">
+        <span class="ava v1" aria-hidden="true">PR</span>
+        <div class="body">
+          <div class="meta"><span class="who">Priya Raman</span><span class="at">09:14</span></div>
+          <div class="bubble">German runs long. I&rsquo;d cap the headline at 42 characters and let the subhead carry the detail.</div>
+        </div>
+      </article>
+
+      <article class="msg out">
+        <div class="body">
+          <div class="meta"><span class="who">You</span><span class="at">09:16</span></div>
+          <div class="bubble">42 works. Subhead: &ldquo;Tidepool v2 ships on 27 March.&rdquo;</div>
+          <div class="reactions">
+            <button class="reaction mine" type="button" aria-pressed="true">✅ <span>2</span></button>
+            <button class="reaction" type="button" aria-pressed="false">🔥 <span>1</span></button>
+          </div>
+        </div>
+        <span class="ava me" aria-hidden="true">RH</span>
+      </article>
+
+      <article class="msg">
+        <span class="ava v2" aria-hidden="true">MC</span>
+        <div class="body">
+          <div class="meta"><span class="who">Mei Chen</span><span class="at">09:22</span></div>
+          <div class="bubble">Deck updated with both lengths.</div>
+          <a class="file-card" href="thread.html">
+            <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M6 2.5h5l4 4v11H6z" fill="none" stroke="#4a3aff" stroke-width="1.5" stroke-linejoin="round"/><path d="M11 2.5v4h4" fill="none" stroke="#4a3aff" stroke-width="1.5"/></svg>
+            <span><span class="ft">hero-copy-final.txt</span><br><span class="at">3 KB · pinned</span></span>
+          </a>
+        </div>
+      </article>
+
+      <article class="msg">
+        <span class="ava v4" aria-hidden="true">TL</span>
+        <div class="body">
+          <div class="meta"><span class="who">Tobias Lindqvist</span><span class="at">09:28</span></div>
+          <div class="bubble">Frontend: the new line fits 720 without the clamp hack. Bundle down to 138 kB.</div>
+          <div class="reactions">
+            <button class="reaction" type="button" aria-pressed="false">🎉 <span>4</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="msg out failed">
+        <div class="body">
+          <div class="meta"><span class="who">You</span><span class="at">09:33</span></div>
+          <div class="bubble">Then I&rsquo;ll fold the banner copy into the same file.</div>
+          <p class="msg-error" role="alert">
+            <svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="#a3183a" stroke-width="1.5"/><path d="M8 5v3.6M8 10.8v.2" stroke="#a3183a" stroke-width="1.6" stroke-linecap="round"/></svg>
+            Not delivered — connection lost
+            <button type="button">Retry</button>
+          </p>
+        </div>
+        <span class="ava me" aria-hidden="true">RH</span>
+      </article>
+
+      <article class="msg">
+        <span class="ava v1" aria-hidden="true">PR</span>
+        <div class="body">
+          <div class="meta"><span class="who">Priya Raman</span><span class="at">09:41</span></div>
+          <div class="bubble">42-char clamp is on staging. Copy deck updated, banner copy still yours.</div>
+        </div>
+      </article>
+
+      <p class="typing" aria-live="polite">
+        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        Tobias is typing…
+      </p>
+    </div>
+
+    <div class="composer-wrap">
+      <div class="scheduled">
+        <span class="chip">Scheduled · sends 08:00 tomorrow</span>
+        <span>to #launch-brief and #release-war-room</span>
+        <button class="btn" type="button">Edit schedule</button>
+      </div>
+      <form class="composer" action="index.html" method="post">
+        <label class="sr-only" for="message-body">Message #launch-brief</label>
+        <textarea id="message-body" name="body" rows="2">Folding the banner copy into hero-copy-final.txt now, will ping when it lands.</textarea>
+        <div class="composer-bar">
+          <button class="tool" type="button" aria-label="Attach a file">
+            <svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 6.5l-5 5a2.4 2.4 0 003.4 3.4l5.4-5.4a4 4 0 00-5.6-5.6l-5.4 5.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </button>
+          <button class="tool" type="button" aria-label="Add an image">
+            <svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="7.4" cy="7.8" r="1.4" fill="currentColor"/><path d="M4 14l4-4 3 3 2.5-2.5 3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="tool" type="button" aria-label="Add an emoji">
+            <svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7 12c.8 1.1 1.8 1.7 3 1.7s2.2-.6 3-1.7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="7.6" cy="8" r=".9" fill="currentColor"/><circle cx="12.4" cy="8" r=".9" fill="currentColor"/></svg>
+          </button>
+          <button class="tool" type="button" aria-label="Record a voice note" disabled title="Voice notes need microphone access, unavailable in this demo">
+            <svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><rect x="7.4" y="3" width="5.2" height="8.5" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5 9.5a5 5 0 0010 0M10 14.5V17" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </button>
+          <span class="hint">Enter sends · Shift Enter adds a line</span>
+          <button class="send" type="submit">Send</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

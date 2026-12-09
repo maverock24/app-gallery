@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Library · Kesa Archive</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-view="masonry">
+<a class="skip" href="#main">Skip to photographs</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <button class="drawer-toggle" type="button" id="drawer-toggle" aria-expanded="false" aria-controls="drawer">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <path d="M2 4h12M2 8h12M2 12h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      Collections
+    </button>
+    <a class="wordmark" href="index.html">Kesa <em>Archive</em></a>
+
+    <nav class="pages" aria-label="Archive screens">
+      <a href="index.html" aria-current="page">Library</a>
+      <a href="asset.html">Asset view</a>
+      <a href="album.html">Album</a>
+      <a href="upload.html">Upload</a>
+    </nav>
+
+    <form class="search" role="search">
+      <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <circle cx="7" cy="7" r="4.6" stroke="#8a7f76" stroke-width="1.5"/>
+        <path d="m10.5 10.5 3 3" stroke="#8a7f76" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <label class="sr-only" for="q">Search photographs</label>
+      <input id="q" name="q" type="search" placeholder="Search captions or tags">
+    </form>
+
+    <span class="avatar" title="Aino Kesa">AK</span>
+  </div>
+
+  <div class="albumstrip">
+    <span class="strip-label">Albums</span>
+    <nav class="pills" aria-label="Albums">
+      <a class="pill" href="album.html">Lofoten, February <span class="n">48</span></a>
+      <a class="pill" href="album.html">Kesämökki <span class="n">26</span></a>
+      <a class="pill" href="album.html">Studio clay <span class="n">19</span></a>
+      <a class="pill" href="album.html">Helsinki walks <span class="n">61</span></a>
+      <a class="pill" href="album.html">Sauna light <span class="n">14</span></a>
+      <a class="pill" href="album.html">Archive 2024 <span class="n">46</span></a>
+    </nav>
+    <div class="viewtoggle" role="group" aria-label="View mode">
+      <button type="button" data-view="masonry" aria-pressed="true">Masonry</button>
+      <button type="button" data-view="grid" aria-pressed="false">Grid</button>
+      <button type="button" data-view="list" aria-pressed="false">List</button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer-scrim" id="drawer-scrim" hidden></div>
+<aside class="drawer" id="drawer" data-open="false" aria-label="Collections">
+  <button class="drawer-close" type="button" id="drawer-close" aria-label="Close collections">×</button>
+  <h2>Collections</h2>
+  <p class="drawer-sub">Aino Kesa · 214 photographs</p>
+  <ul class="collection-list">
+    <li><a href="index.html" aria-current="page">All photographs <span class="n">214</span></a></li>
+    <li><a href="album.html">Lofoten, February <span class="n">48</span></a></li>
+    <li><a href="album.html">Kesämökki <span class="n">26</span></a></li>
+    <li><a href="album.html">Studio clay <span class="n">19</span></a></li>
+    <li><a href="album.html">Helsinki walks <span class="n">61</span></a></li>
+    <li><a href="album.html">Sauna light <span class="n">14</span></a></li>
+    <li><a href="album.html">Archive 2024 <span class="n">46</span></a></li>
+    <li><a href="upload.html">Unsorted <span class="n">0</span></a></li>
+  </ul>
+  <div class="drawer-foot">
+    <strong>Storage 62.4 GB of 100 GB</strong>
+    168 photographs are in albums, 46 in Archive 2024. Last import 16 Mar 2025.
+  </div>
+</aside>
+
+<main class="main" id="main">
+  <div class="page-head">
+    <div>
+      <h1>Library</h1>
+      <p>Everything Aino Kesa has kept since 2019, newest first by capture date. Fourteen photographs were added this month.</p>
+    </div>
+    <div class="head-actions">
+      <a class="btn btn-ghost" href="asset.html">Open last import</a>
+      <a class="btn" href="upload.html">Upload photographs</a>
+    </div>
+  </div>
+
+  <div class="chips" role="group" aria-label="Filter by subject">
+    <button class="chip" type="button" aria-pressed="true">All subjects</button>
+    <button class="chip" type="button" aria-pressed="false">Landscapes</button>
+    <button class="chip" type="button" aria-pressed="false">Studio</button>
+    <button class="chip" type="button" aria-pressed="false">Family</button>
+    <button class="chip" type="button" aria-pressed="false">Film scans</button>
+  </div>
+
+  <div class="toolbar">
+    <span class="count">Showing 14 of 214 photographs</span>
+    <label for="sort">Sort
+      <select class="select" id="sort">
+        <option selected>Date taken, newest</option>
+        <option>Date taken, oldest</option>
+        <option>Date added</option>
+        <option>Album name</option>
+      </select>
+    </label>
+    <label><input type="checkbox" id="select-all"> Select all on screen</label>
+    <span class="spacer"></span>
+    <span class="count" id="sel-count">0 selected</span>
+    <button class="btn btn-ghost btn-sm" type="button" id="bulk-download" disabled>Download selected</button>
+  </div>
+
+  <div class="library-layout">
+    <div>
+      <div class="library">
+        <figure class="tile">
+          <div class="art sc-reine h-16" role="img" aria-label="Dawn light over the harbour at Reine, pink sky above dark water"></div>
+          <figcaption>
+            <div class="cap-row">
+              <p class="cap">First light over Reine</p>
+              <label class="pick"><input type="checkbox" class="pick-box"><span class="sr-only">Select First light over Reine</span></label>
+            </div>
+            <p class="cap-meta">8 Feb 2025 · Lofoten, February</p>
+          </figcaption>
+        </figure>
+
+        <figure class="tile">
+          <div class="art sc-harbour h-43" role="img" aria-label="Rows of fishing boat masts against a pale grey sky"></div>
+          <figcaption>
+            <div class="cap-row">
+              <p class="cap">Harbour ropes, Reine</p>
+              <label class="pick"><input type="checkbox" class="pick-box"><span class="sr-only">Select Harbour ropes, Reine</span></label>
+            </div>
+            <p class="cap-meta">8 Feb 2025 · Lofoten, February</p>
+          </figcaption>
+        </figure>
+
+        <figure class="tile">
+          <div class="art sc-cabin h-11" role="img" aria-label="Morning light falling through a cabin window onto a pine wall"></div>
+          <figcaption>
+            <div class="cap-row">
+              <p class="cap">Mökki kitchen, 7:20</p>
+              <label class="pick"><input type="checkbox" class="pick-box"><span class="sr-only">Select Mökki kitchen, 7:20</span></label>
+            </div>
+            <p class="cap-meta">22 Jun 2024 · Kesämökki</p>
+          </figcaption>
+        </figure>
+
+        <figure class="tile">
+          <div class="art sc-forest h-35" role="img" aria-label="A dense spruce line with fog caught between the trunks"></div>
+          <figcaption>
+            <div class="cap-row">
+              <p class="cap">Spruce line after rain</p>
+              <label class="pick"><input type="checkbox" class="pick-box"><span class="sr-only">Select Spruce line after rain</span></label>
+            </div>
+            <p class="cap-meta">14 Sep 2024 · Kesämökki</p>
+          </figcaption>
+        </figure>
+
+        <figure class="tile">
+          <div class="art sc-clay h-43" role="img" aria-label="Three unglazed clay pots on a paper backdrop"></div>
+          <figcaption>
+            <div class="cap-row">
+              <p class="cap">Three pots, cone 6</p>
+              <label class="pick"><input type="checkbox" class="pick-box"><span class="sr-only">Select Three pots, cone 6</span></label>
+            </div>
+            <p class="cap-meta">3 Nov 2024 · Studio clay</p>
+          </figcaption>
+        </figure>
+
+        <figure class="tile">
+          <div class="art sc-street h-11" role="img" aria-label="Lit windows on a stone facade at dusk on Kalevankatu"></div>
+          <figcaption>
+            <div class="cap-row">
+              <p class="cap">Kalevankatu, 16:40</p>
+              <label class="pick"><input type="checkbox" class="pick-box"><span class="sr-only">Select Kalevankatu, 16:40</span></label>
+            </div>
+            <p class="cap-meta">6 Mar 2025 · Helsinki walks</p>
+          </figcaption>
+        </figure>
+
+        <figure class="tile">
+          <div class="art sc-sauna h-16" role="img" aria-label="Steam rising off the top bench of a wood-lined sauna"></div>
+          <figcaption>
+            <div class="cap-row">
+              <p class="cap">Steam on the top bench</p>
+              <label class="pick"><input type="checkbox" class="pick-box"><span class="sr-only">Select Steam on the top bench</span></label>
+            </div>
+            <p class="cap-meta">19 Jul 2024 · Sauna light</p>
+          </figcaption>
+        </figure>
+
+        <figure class="tile">
+          <div class="art sc-snow h-32" role="img" aria-label="A snow-covered ridge above the beach at Kvalvika"></div>
+          <figcaption>
+            <div class="cap-row">
+              <p class="cap">Ridge above Kvalvika</p>
+              <label class="pick"><input type="checkbox" class="pick-box"><span class="sr-only">Select Ridge above Kvalvika</span></label>
+            </div>
+            <p class="cap-meta">9 Feb 2025 · Lofoten, February</p>
+          </figcaption>
+        </figure>
+
+        <figure class="tile">
+          <div class="art sc-berries h-43" role="img" aria-label="Lingonberries low in moss, shot close with a shallow depth of field"></div>
+          <figcaption>
+            <div class="cap-row">
+              <p class="cap">Lingonberries, late</p>
+              <label class="pick"><input type="checkbox" class="pick-box"><span class="sr-only">Select Lingonberries, late</span></label>
+            </div>
+            <p class="cap-meta">2 Sep 2024 · Kesämökki</p>
+          </figcaption>
+        </figure>
+
+        <figure class="tile">
+          <div class="art sc-ice h-11" role="img" aria-label="Cracked ice along a wooden jetty, pale blue in flat light"></div>
+          <figcaption>
+            <div class="cap-row">
+              <p class="cap">Ice at the jetty</p>
+              <label class="pick"><input type="checkbox" class="pick-box"><span class="sr-only">Select Ice at the jetty</span></label>
+            </div>
+            <p class="cap-meta">10 Feb 2025 · Lofoten, February</p>
+          </figcaption>
+        </figure>
+
+        <figure class="tile">
+          <div class="art sc-lake h-43" role="img" aria-label="Still lake water with a pale band of reflected sky"></div>
+          <figcaption>
+            <div class="cap-row">
+              <p class="cap">Still water, Enningvass</p>
+              <label class="pick"><input type="checkbox" class="pick-box"><span class="sr-only">Select Still water, Enningvass</span></label>
+            </div>
+            <p class="cap-meta">5 Aug 2024 · Archive 2024</p>
+          </figcaption>
+        </figure>
+
+        <figure class="tile">
+          <div class="art sc-studio h-16" role="img" aria-label="A grey paper backdrop test with soft shadow along the bottom edge"></div>
+          <figcaption>
+            <div class="cap-row">
+              <p class="cap">Backdrop test, grey</p>
+              <label class="pick"><input type="checkbox" class="pick-box"><span class="sr-only">Select Backdrop test, grey</span></label>
+            </div>
+            <p class="cap-meta">12 Jan 2025 · Studio clay</p>
+          </figcaption>
+        </figure>
+
+        <figure class="tile">
+          <div class="art sc-moss h-11" role="img" aria-label="Moss and lichen on the north wall of the cabin"></div>
+          <figcaption>
+            <div class="cap-row">
+              <p class="cap">Moss on the north wall</p>
+              <label class="pick"><input type="checkbox" class="pick-box"><span class="sr-only">Select Moss on the north wall</span></label>
+            </div>
+            <p class="cap-meta">21 Sep 2024 · Kesämökki</p>
+          </figcaption>
+        </figure>
+
+        <figure class="tile">
+          <div class="art sc-window h-32" role="img" aria-label="Afternoon sun through a tall studio window on Iso Roobertinkatu"></div>
+          <figcaption>
+            <div class="cap-row">
+              <p class="cap">Window, Iso Roobertinkatu</p>
+              <label class="pick"><input type="checkbox" class="pick-box"><span class="sr-only">Select Window, Iso Roobertinkatu</span></label>
+            </div>
+            <p class="cap-meta">28 Feb 2025 · Helsinki walks</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <aside class="side-panel">
+      <section class="panel-card">
+        <h2>Unsorted</h2>
+        <p class="panel-sub">New uploads wait here until they join an album.</p>
+        <div class="empty">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="3" y="4.5" width="18" height="15" rx="2.5" stroke="#8a7f76" stroke-width="1.4"/>
+            <path d="m4 16 4.5-4.5 3.5 3.5 3-2.5L20 16" stroke="#8a7f76" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="15.5" cy="9" r="1.4" fill="#8a7f76"/>
+          </svg>
+          <h3>Nothing waiting</h3>
+          <p>Every photograph from the March upload is filed. New files appear here until you sort them.</p>
+          <a class="btn btn-ghost btn-sm" href="upload.html">Upload photographs</a>
+        </div>
+      </section>
+
+      <section class="panel-card">
+        <h2>Archive space</h2>
+        <p class="panel-sub">62.4 GB of 100 GB used. Originals are kept for 30 days after editing.</p>
+        <div class="meter-row">
+          <div class="meter-top"><span>Photographs</span><b>214</b></div>
+          <div class="meter"><i style="width:62%"></i></div>
+        </div>
+        <div class="meter-row" style="margin-bottom:0;">
+          <div class="meter-top"><span>Video clips</span><b>3</b></div>
+          <div class="meter clay"><i style="width:8%"></i></div>
+        </div>
+      </section>
+
+      <section class="panel-card">
+        <h2>Recent activity</h2>
+        <p class="panel-sub">Across the whole archive.</p>
+        <ul class="activity">
+          <li><span class="dot" aria-hidden="true"></span><span>Aino Kesa added 12 photographs to Lofoten, February<time datetime="2025-02-16">16 Feb 2025</time></span></li>
+          <li><span class="dot clay" aria-hidden="true"></span><span>Ilse Vartiainen commented on Harbour ropes, Reine<time datetime="2025-02-14">14 Feb 2025</time></span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>Sofia Berg accepted a share link<time datetime="2025-02-11">11 Feb 2025</time></span></li>
+        </ul>
+      </section>
+    </aside>
+  </div>
+</main>
+
+<script src="app.js" defer></script>
+</body>
+</html>

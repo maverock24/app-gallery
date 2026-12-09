@@ -1,0 +1,342 @@
+[
+  {
+    "id": "ops-console",
+    "name": "Sentinel Ops",
+    "group": "Dashboards",
+    "type": "Monitoring dashboard",
+    "design": "Dense dark console",
+    "entry": "index.html",
+    "screens": [
+      { "file": "index.html", "title": "Fleet overview" },
+      { "file": "service.html", "title": "Service detail" },
+      { "file": "incident.html", "title": "Incident timeline" },
+      { "file": "alerts.html", "title": "Alert rules" }
+    ]
+  },
+  {
+    "id": "market-desk",
+    "name": "Market Desk",
+    "group": "Dashboards",
+    "type": "Markets dashboard",
+    "design": "Trading terminal, slate and amber",
+    "entry": "index.html",
+    "screens": [
+      { "file": "index.html", "title": "Market overview" },
+      { "file": "instrument.html", "title": "Instrument" },
+      { "file": "watchlist.html", "title": "Watchlist" },
+      { "file": "orders.html", "title": "Orders" },
+      { "file": "positions.html", "title": "Positions" }
+    ]
+  },
+  {
+    "id": "energy-ledger",
+    "name": "Vaasa Energy Ledger",
+    "group": "Dashboards",
+    "type": "Finance dashboard",
+    "design": "Green-bar printout ledger",
+    "entry": "index.html",
+    "screens": [
+      { "file": "index.html", "title": "Period summary" },
+      { "file": "monthly.html", "title": "Monthly ledger" },
+      { "file": "invoices.html", "title": "Invoices" },
+      { "file": "accounts.html", "title": "Accounts" }
+    ]
+  },
+  {
+    "id": "admin-users",
+    "name": "Helm Admin",
+    "group": "Admin panels",
+    "type": "Users and roles admin",
+    "design": "Clinical white, single blue",
+    "entry": "index.html",
+    "screens": [
+      { "file": "index.html", "title": "Users" },
+      { "file": "user.html", "title": "User detail" },
+      { "file": "roles.html", "title": "Roles and permissions" },
+      { "file": "invites.html", "title": "Invites" }
+    ]
+  },
+  {
+    "id": "moderation",
+    "name": "Hype Moderation",
+    "group": "Admin panels",
+    "type": "Content moderation queue",
+    "design": "Cyberpunk HUD, clipped corners",
+    "entry": "index.html",
+    "screens": [
+      { "file": "index.html", "title": "Queue" },
+      { "file": "item.html", "title": "Review item" },
+      { "file": "reports.html", "title": "Reports" },
+      { "file": "policies.html", "title": "Policies" }
+    ]
+  },
+  {
+    "id": "flags-console",
+    "name": "Switchboard",
+    "group": "Admin panels",
+    "type": "Feature flags and audit",
+    "design": "Blueprint technical drawing",
+    "entry": "index.html",
+    "screens": [
+      { "file": "index.html", "title": "Flags" },
+      { "file": "flag.html", "title": "Flag detail" },
+      { "file": "audit.html", "title": "Audit log" },
+      { "file": "environments.html", "title": "Environments" }
+    ]
+  },
+  {
+    "id": "mail-focus",
+    "name": "Broadsheet Mail",
+    "group": "Email clients",
+    "type": "Email client",
+    "design": "Newspaper, serif headlines",
+    "entry": "index.html",
+    "screens": [
+      { "file": "index.html", "title": "Inbox" },
+      { "file": "message.html", "title": "Message" },
+      { "file": "compose.html", "title": "Compose" },
+      { "file": "folders.html", "title": "Folders and rules" }
+    ]
+  },
+  {
+    "id": "mail-postal",
+    "name": "Airmail",
+    "group": "Email clients",
+    "type": "Email client",
+    "design": "Postal, stamps and airmail stripes",
+    "entry": "index.html",
+    "screens": [
+      { "file": "index.html", "title": "Inbox" },
+      { "file": "message.html", "title": "Letter" },
+      { "file": "compose.html", "title": "Compose" },
+      { "file": "rules.html", "title": "Rules" }
+    ]
+  },
+  {
+    "id": "mail-dense",
+    "name": "Korrespond",
+    "group": "Email clients",
+    "type": "Email client",
+    "design": "Dense enterprise gray, red accent",
+    "entry": "index.html",
+    "screens": [
+      { "file": "index.html", "title": "Inbox" },
+      { "file": "message.html", "title": "Message" },
+      { "file": "compose.html", "title": "Compose" },
+      { "file": "search.html", "title": "Search" }
+    ]
+  },
+  {
+    "id": "checkout",
+    "name": "Nordhem Studio",
+    "group": "Commerce",
+    "type": "E-commerce checkout",
+    "design": "Editorial retail, serif display",
+    "entry": "index.html",
+    "screens": [
+      { "file": "index.html", "title": "Product" },
+      { "file": "cart.html", "title": "Cart" },
+      { "file": "shipping.html", "title": "Shipping" },
+      { "file": "payment.html", "title": "Payment" },
+      { "file": "done.html", "title": "Order confirmed" }
+    ]
+  },
+  {
+    "id": "pos",
+    "name": "Till",
+    "group": "Commerce",
+    "type": "Point of sale",
+    "design": "High-contrast accessible, yellow and black",
+    "entry": "index.html",
+    "screens": [
+      { "file": "index.html", "title": "Till" },
+      { "file": "catalog.html", "title": "Catalog" },
+      { "file": "receipt.html", "title": "Receipt" }
+    ]
+  },
+  {
+    "id": "booking",
+    "name": "Terva Clinic",
+    "group": "Commerce",
+    "type": "Booking and scheduling",
+    "design": "Soft Nordic, airy",
+    "entry": "index.html",
+    "screens": [
+      { "file": "index.html", "title": "Choose service" },
+      { "file": "slots.html", "title": "Choose time" },
+      { "file": "confirm.html", "title": "Confirm booking" },
+      { "file": "bookings.html", "title": "My bookings" }
+    ]
+  },
+  {
+    "id": "chat",
+    "name": "Loom Chat",
+    "group": "Communication and support",
+    "type": "Chat and messaging",
+    "design": "Playful pastel, rounded bubbles",
+    "entry": "index.html",
+    "screens": [
+      { "file": "index.html", "title": "Workspace" },
+      { "file": "thread.html", "title": "Thread with members" },
+      { "file": "search.html", "title": "Search results" },
+      { "file": "rooms.html", "title": "Browse rooms" }
+    ]
+  },
+  {
+    "id": "support-desk",
+    "name": "Pomelo Support",
+    "group": "Communication and support",
+    "type": "Helpdesk tickets",
+    "design": "Neo-Memphis geometry",
+    "entry": "index.html",
+    "screens": [
+      { "file": "index.html", "title": "Queue" },
+      { "file": "ticket.html", "title": "Ticket" },
+      { "file": "customers.html", "title": "Customers" },
+      { "file": "macros.html", "title": "Macros" }
+    ]
+  },
+  {
+    "id": "kanban",
+    "name": "Blockboard",
+    "group": "Workspace",
+    "type": "Kanban board",
+    "design": "Neo-brutalist, hard shadows",
+    "entry": "index.html",
+    "screens": [
+      { "file": "index.html", "title": "Board" },
+      { "file": "card.html", "title": "Card detail" },
+      { "file": "filters.html", "title": "Filters and swimlanes" },
+      { "file": "backlog.html", "title": "Backlog" }
+    ]
+  },
+  {
+    "id": "calendar",
+    "name": "Afterglow Schedule",
+    "group": "Workspace",
+    "type": "Team calendar",
+    "design": "Synthwave neon grid",
+    "entry": "index.html",
+    "screens": [
+      { "file": "index.html", "title": "Month" },
+      { "file": "day.html", "title": "Day" },
+      { "file": "event.html", "title": "Event" },
+      { "file": "agenda.html", "title": "Agenda" }
+    ]
+  },
+  {
+    "id": "files",
+    "name": "Cellar Files",
+    "group": "Workspace",
+    "type": "File manager",
+    "design": "Tactile neumorphic felt",
+    "entry": "index.html",
+    "screens": [
+      { "file": "index.html", "title": "Browse" },
+      { "file": "file.html", "title": "File detail" },
+      { "file": "sharing.html", "title": "Sharing" },
+      { "file": "upload.html", "title": "Upload" }
+    ]
+  },
+  {
+    "id": "wiki",
+    "name": "Wireframe Docs",
+    "group": "Workspace",
+    "type": "Wiki and documentation",
+    "design": "Mono-line wireframe",
+    "entry": "index.html",
+    "screens": [
+      { "file": "index.html", "title": "Home" },
+      { "file": "article.html", "title": "Article" },
+      { "file": "search.html", "title": "Search" },
+      { "file": "edit.html", "title": "Edit page" }
+    ]
+  },
+  {
+    "id": "crm",
+    "name": "Meridian CRM",
+    "group": "Records, forms and settings",
+    "type": "CRM and table CRUD",
+    "design": "Swiss modernist, hairline grid",
+    "entry": "index.html",
+    "screens": [
+      { "file": "index.html", "title": "Accounts" },
+      { "file": "account.html", "title": "Account record" },
+      { "file": "edit.html", "title": "Edit account" },
+      { "file": "reports.html", "title": "Pipeline report" }
+    ]
+  },
+  {
+    "id": "data-explorer",
+    "name": "Tessera Explorer",
+    "group": "Records, forms and settings",
+    "type": "Data explorer",
+    "design": "Material elevation and chips",
+    "entry": "index.html",
+    "screens": [
+      { "file": "index.html", "title": "Datasets" },
+      { "file": "explore.html", "title": "Table with filters" },
+      { "file": "column.html", "title": "Column detail" },
+      { "file": "query.html", "title": "Query builder" }
+    ]
+  },
+  {
+    "id": "form-wizard",
+    "name": "Grant Application",
+    "group": "Records, forms and settings",
+    "type": "Form wizard",
+    "design": "Utilitarian terminal, phosphor",
+    "entry": "index.html",
+    "screens": [
+      { "file": "index.html", "title": "Step 1: applicant" },
+      { "file": "step2.html", "title": "Step 2: project" },
+      { "file": "step3.html", "title": "Step 3: budget" },
+      { "file": "review.html", "title": "Step 4: review" },
+      { "file": "done.html", "title": "Submitted" }
+    ]
+  },
+  {
+    "id": "auth-settings",
+    "name": "Halo Account",
+    "group": "Records, forms and settings",
+    "type": "Auth and settings",
+    "design": "Glassmorphic dark neon",
+    "entry": "signin.html",
+    "screens": [
+      { "file": "signin.html", "title": "Sign in" },
+      { "file": "verify.html", "title": "Two-factor" },
+      { "file": "profile.html", "title": "Settings: profile" },
+      { "file": "security.html", "title": "Settings: security" },
+      { "file": "notifications.html", "title": "Settings: notifications" },
+      { "file": "billing.html", "title": "Settings: billing" }
+    ]
+  },
+  {
+    "id": "media-gallery",
+    "name": "Kesa Archive",
+    "group": "Media",
+    "type": "Media gallery",
+    "design": "Warm organic, masonry",
+    "entry": "index.html",
+    "screens": [
+      { "file": "index.html", "title": "Library" },
+      { "file": "asset.html", "title": "Asset view" },
+      { "file": "album.html", "title": "Album" },
+      { "file": "upload.html", "title": "Upload" }
+    ]
+  },
+  {
+    "id": "streaming",
+    "name": "Nocturne",
+    "group": "Media",
+    "type": "Streaming catalog",
+    "design": "Cinema dark, warm brown and gold",
+    "entry": "home.html",
+    "screens": [
+      { "file": "home.html", "title": "Home" },
+      { "file": "title.html", "title": "Title" },
+      { "file": "search.html", "title": "Search" },
+      { "file": "watchlist.html", "title": "Watchlist" }
+    ]
+  }
+]

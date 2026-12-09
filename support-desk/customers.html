@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customers · Pomelo Support</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="memphis" aria-hidden="true">
+  <span class="shape shape--ring"></span>
+  <span class="shape shape--ring-sm"></span>
+  <span class="shape shape--disc"></span>
+  <span class="shape shape--tri"></span>
+  <span class="shape shape--squiggle"></span>
+</div>
+
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Pomelo Support</a>
+
+  <form class="topsearch" role="search" action="index.html" method="get">
+    <label class="sr-only" for="global-search">Search tickets, customers and macros</label>
+    <input id="global-search" name="q" type="search" placeholder="Search tickets, customers, macros" value="meridian">
+    <span class="kbd">/</span>
+    <button class="go" type="submit">Search</button>
+  </form>
+
+  <div class="topbar-right">
+    <button class="btn primary" type="button">New ticket</button>
+    <button class="icon-btn" type="button" aria-label="Notifications, 4 unread">
+      <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8a5 5 0 0110 0v3l1.6 2.6H3.4L5 11V8z" fill="none" stroke="#1b1b1b" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.2 16a1.9 1.9 0 003.6 0" fill="none" stroke="#1b1b1b" stroke-width="1.8"/></svg>
+      <span class="dot" aria-hidden="true"></span>
+    </button>
+    <button class="agent-chip" type="button">
+      <span class="avatar" aria-hidden="true">RH</span>
+      <span>
+        <span class="who">Rowan Hale</span>
+        <span class="role">Support lead</span>
+      </span>
+    </button>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="rail" aria-label="Queues and records">
+    <span class="rail-label">Queues</span>
+    <nav class="rail-nav" aria-label="Queues">
+      <a class="q-link" href="index.html">
+        <span class="q-mark" aria-hidden="true"></span>
+        <span>All open</span>
+        <span class="q-num">10</span>
+      </a>
+      <a class="q-link" href="index.html?priority=urgent">
+        <span class="q-mark urgent" aria-hidden="true"></span>
+        <span>Urgent</span>
+        <span class="q-num">2</span>
+      </a>
+      <a class="q-link" href="index.html?assignee=none">
+        <span class="q-mark unassigned" aria-hidden="true"></span>
+        <span>Unassigned</span>
+        <span class="q-num">2</span>
+      </a>
+      <a class="q-link" href="index.html?status=pending">
+        <span class="q-mark pending" aria-hidden="true"></span>
+        <span>Pending</span>
+        <span class="q-num">2</span>
+      </a>
+      <a class="q-link" href="index.html?assignee=me">
+        <span class="q-mark mine" aria-hidden="true"></span>
+        <span>Assigned to me</span>
+        <span class="q-num">3</span>
+      </a>
+    </nav>
+
+    <span class="rail-label">Records</span>
+    <nav class="rail-nav" aria-label="Records">
+      <a class="q-link" href="customers.html" aria-current="page">
+        <span class="q-mark" aria-hidden="true"></span>
+        <span>Customers</span>
+        <span class="q-num">248</span>
+      </a>
+      <a class="q-link" href="macros.html">
+        <span class="q-mark" aria-hidden="true"></span>
+        <span>Macros</span>
+        <span class="q-num">18</span>
+      </a>
+      <a class="q-link" href="ticket.html">
+        <span class="q-mark urgent" aria-hidden="true"></span>
+        <span>Open #4821</span>
+      </a>
+    </nav>
+
+    <div class="rail-card">
+      <p class="rail-card-title">Accounts at risk</p>
+      <p class="rail-card-big">2</p>
+      <p class="rail-card-sub">Copperline Media · Terva Clinic</p>
+      <div class="sla-bar" role="img" aria-label="2 of 248 accounts are flagged at risk"><span style="width:22%;background:#ff6b6b"></span></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="wrap">
+
+      <div class="page-head">
+        <div class="grow">
+          <p class="eyebrow">Records · 248 accounts</p>
+          <h1>Customers</h1>
+          <p class="lede">7 accounts have an open ticket today, worth $22,136 in monthly recurring revenue.</p>
+        </div>
+        <div class="page-actions">
+          <button class="btn" type="button">Export CSV</button>
+          <button class="btn primary" type="button">New customer</button>
+        </div>
+      </div>
+
+      <form class="filters" action="customers.html" method="get" role="search" aria-label="Filter customers">
+        <div class="field grow">
+          <label for="c-search">Search accounts</label>
+          <input id="c-search" name="q" type="search" placeholder="Name, contact or domain">
+        </div>
+        <div class="field">
+          <label for="c-plan">Plan</label>
+          <select id="c-plan" name="plan">
+            <option value="">All plans</option>
+            <option value="starter">Starter</option>
+            <option value="studio">Studio</option>
+            <option value="business">Business</option>
+            <option value="enterprise" selected>Enterprise</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="c-health">Health</label>
+          <select id="c-health" name="health">
+            <option value="">Any health</option>
+            <option value="good">Healthy, 80 and above</option>
+            <option value="watch">Watch, 60 to 79</option>
+            <option value="risk">At risk, below 60</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="c-sort">Sort</label>
+          <select id="c-sort" name="sort">
+            <option value="mrr">MRR, highest</option>
+            <option value="tickets">Open tickets</option>
+            <option value="health">Health, lowest</option>
+            <option value="name">Name</option>
+          </select>
+        </div>
+        <button class="btn primary" type="submit">Apply</button>
+        <a class="btn ghost" href="customers.html">Reset</a>
+      </form>
+
+      <p class="field-error" style="margin:-8px 0 16px;">Search needs at least two characters. Showing all 7 accounts with open tickets instead.</p>
+
+      <div class="customer-grid">
+        <div>
+          <section class="panel" aria-labelledby="accounts-title">
+            <div class="panel-head">
+              <h2 id="accounts-title">Accounts with open tickets</h2>
+              <span class="count">7</span>
+              <span class="push muted" style="font-size:12px;">MRR $22,136</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <caption class="sr-only">Accounts with at least one open ticket, including plan, revenue and health score</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Customer</th>
+                    <th scope="col">Plan</th>
+                    <th scope="col">Open</th>
+                    <th scope="col">MRR</th>
+                    <th scope="col">Last contact</th>
+                    <th scope="col">Health</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><a href="customers.html?account=meridian-labs"><strong>Meridian Labs</strong></a><br><span class="muted" style="font-size:12px;">Julian Wei</span></td>
+                    <td><span class="plan enterprise">Enterprise</span></td>
+                    <td class="num">2</td>
+                    <td class="num">$9,600</td>
+                    <td class="num">5 Dec, 09:42</td>
+                    <td><span class="health"><span class="bar" aria-hidden="true"><span style="width:88%"></span></span>88</span></td>
+                  </tr>
+                  <tr>
+                    <td><a href="customers.html?account=copperline-media"><strong>Copperline Media</strong></a><br><span class="muted" style="font-size:12px;">Grace Nwosu</span></td>
+                    <td><span class="plan enterprise">Enterprise</span></td>
+                    <td class="num">2</td>
+                    <td class="num">$7,200</td>
+                    <td class="num">5 Dec, 08:55</td>
+                    <td><span class="health watch"><span class="bar" aria-hidden="true"><span style="width:74%"></span></span>74</span></td>
+                  </tr>
+                  <tr>
+                    <td><a href="customers.html?account=northline-freight"><strong>Northline Freight</strong></a><br><span class="muted" style="font-size:12px;">Dana Okoro</span></td>
+                    <td><span class="plan business">Business</span></td>
+                    <td class="num">2</td>
+                    <td class="num">$2,560</td>
+                    <td class="num">5 Dec, 09:10</td>
+                    <td><span class="health"><span class="bar" aria-hidden="true"><span style="width:91%"></span></span>91</span></td>
+                  </tr>
+                  <tr>
+                    <td><a href="customers.html?account=blue-hive"><strong>Blue Hive Co</strong></a><br><span class="muted" style="font-size:12px;">Omar Haddad</span></td>
+                    <td><span class="plan business">Business</span></td>
+                    <td class="num">1</td>
+                    <td class="num">$1,800</td>
+                    <td class="num">4 Dec, 16:20</td>
+                    <td><span class="health"><span class="bar" aria-hidden="true"><span style="width:83%"></span></span>83</span></td>
+                  </tr>
+                  <tr>
+                    <td><a href="customers.html?account=terva-clinic"><strong>Terva Clinic</strong></a><br><span class="muted" style="font-size:12px;">Liisa Korhonen</span></td>
+                    <td><span class="plan studio">Studio</span></td>
+                    <td class="num">1</td>
+                    <td class="num">$540</td>
+                    <td class="num">5 Dec, 07:15</td>
+                    <td><span class="health risk"><span class="bar" aria-hidden="true"><span style="width:68%"></span></span>68</span></td>
+                  </tr>
+                  <tr>
+                    <td><a href="customers.html?account=fjord-pine"><strong>Fjord &amp; Pine</strong></a><br><span class="muted" style="font-size:12px;">Sanna Rautio</span></td>
+                    <td><span class="plan studio">Studio</span></td>
+                    <td class="num">1</td>
+                    <td class="num">$360</td>
+                    <td class="num">5 Dec, 08:02</td>
+                    <td><span class="health"><span class="bar" aria-hidden="true"><span style="width:79%"></span></span>79</span></td>
+                  </tr>
+                  <tr>
+                    <td><a href="customers.html?account=kesa-archive"><strong>Kesa Archive</strong></a><br><span class="muted" style="font-size:12px;">Ilona Mäki</span></td>
+                    <td><span class="plan starter">Starter</span></td>
+                    <td class="num">1</td>
+                    <td class="num">$76</td>
+                    <td class="num">4 Dec, 18:40</td>
+                    <td><span class="health"><span class="bar" aria-hidden="true"><span style="width:95%"></span></span>95</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="segments-title">
+            <div class="panel-head">
+              <h2 id="segments-title">Saved segments</h2>
+              <a class="push" href="customers.html" style="font-size:12px;font-weight:700;">Save this filter</a>
+            </div>
+            <div class="empty">
+              <span class="empty-ring" aria-hidden="true">+</span>
+              <h3>No saved segments yet</h3>
+              <p>Save a filter combination to reuse it in the queue or in a weekly report.</p>
+            </div>
+          </section>
+        </div>
+
+        <div class="side">
+          <section class="detail-card" aria-labelledby="detail-title">
+            <div class="detail-top">
+              <div class="customer-head" style="margin:0;">
+                <span class="avatar" aria-hidden="true">ML</span>
+                <div>
+                  <strong id="detail-title">Meridian Labs</strong>
+                  <span><span class="plan enterprise">Enterprise</span></span>
+                </div>
+              </div>
+            </div>
+            <div class="detail-body">
+              <dl class="kv">
+                <dt>Contact</dt><dd>Julian Wei</dd>
+                <dt>Email</dt><dd>julian.wei@meridianlabs.com</dd>
+                <dt>Seats</dt><dd>240</dd>
+                <dt>MRR</dt><dd>$9,600</dd>
+                <dt>ARR</dt><dd>$115,200</dd>
+                <dt>Customer since</dt><dd>Mar 2021</dd>
+                <dt>Account owner</dt><dd>Amara Osei</dd>
+                <dt>Health</dt><dd><span class="health"><span class="bar" aria-hidden="true"><span style="width:88%"></span></span>88</span></dd>
+              </dl>
+
+              <p class="subhead">Open tickets</p>
+              <ul class="side-list">
+                <li><span class="id">#4821</span><a href="ticket.html">Checkout fails on Safari 17</a></li>
+                <li><span class="id">#4810</span><a href="ticket.html">Dark mode contrast on report charts</a></li>
+              </ul>
+
+              <p class="subhead">Account notes</p>
+              <ul class="note-list">
+                <li class="note-item">
+                  <b>3 Dec · Rowan Hale</b>
+                  Renewed at 240 seats. Procurement asked for one annual invoice from January instead of monthly.
+                </li>
+                <li class="note-item">
+                  <b>27 Nov · Amara Osei</b>
+                  Q4 review went well. Only complaint is report load time above 5,000 rows.
+                </li>
+              </ul>
+
+              <div style="display:flex;gap:8px;margin-top:16px;flex-wrap:wrap;">
+                <button class="btn sm primary" type="button">Log a note</button>
+                <a class="btn sm" href="ticket.html">Open #4821</a>
+              </div>
+            </div>
+          </section>
+
+          <section class="side-card" aria-labelledby="import-title">
+            <h2 id="import-title">Contact import</h2>
+            <div class="busy" role="status">
+              <span class="spinner" aria-hidden="true"></span>
+              Importing contacts, 840 of 1,200
+            </div>
+            <div class="sla-bar" style="margin:10px 0 6px;" role="img" aria-label="Import is 70 percent complete"><span style="width:70%"></span></div>
+            <p class="muted" style="margin:0 0 12px;font-size:12px;">Started 09:31 by Priya Raman. Duplicate rows are skipped.</p>
+            <button class="btn sm" type="button">Cancel import</button>
+          </section>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+</body>
+</html>

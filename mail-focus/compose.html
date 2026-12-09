@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compose · Broadsheet Mail</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the letter form</a>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="mast-brand">
+        <span class="word">Broad<em>sheet</em></span>
+        <span class="est">Mail<br>Est. 2021</span>
+      </div>
+      <div class="dateline">
+        <span class="vol">Vol. IV · No. 212</span>
+        <b>Tuesday, 8 October 2024</b> · Vaasa
+      </div>
+      <div class="mast-tools">
+        <div class="account"><b>Elias Kempe</b><span>Newsroom · 4 unread</span></div>
+        <button class="reading-btn" type="button" id="reading-mode" aria-pressed="false">
+          <span class="dot" aria-hidden="true"></span>Reading mode
+        </button>
+      </div>
+    </div>
+    <div class="masthead-foot">
+      <div class="navlinks">
+        <a href="index.html">Inbox</a>
+        <a href="message.html">Today's letter</a>
+        <a href="compose.html" aria-current="page">Compose</a>
+        <a href="folders.html">Folders &amp; rules</a>
+      </div>
+      <span class="issue">Draft · autosaved 09:46</span>
+    </div>
+  </header>
+
+  <div class="shell">
+    <nav class="rail" aria-label="Folders">
+      <a class="compose-btn" href="compose.html">Write a letter</a>
+      <div class="rail-section">
+        <h2>Mailboxes</h2>
+        <ul class="folder-list">
+          <li><a class="folder" href="index.html">Inbox <span class="n">4</span></a></li>
+          <li><a class="folder" href="compose.html" aria-current="page">Drafts <span class="n">3</span></a></li>
+          <li><a class="folder dim" href="message.html">Today's letter <span class="n">1</span></a></li>
+          <li><a class="folder dim" href="folders.html">Folders &amp; rules</a></li>
+        </ul>
+      </div>
+      <div class="rail-section">
+        <h2>Drafts</h2>
+        <ul class="folder-list">
+          <li><a class="folder dim" href="compose.html">Re: Vaasa audit <span class="n">09:46</span></a></li>
+          <li><a class="folder dim" href="compose.html">Leader, Tuesday <span class="n">08:12</span></a></li>
+          <li><a class="folder dim" href="compose.html">Harbour, 3,400 w <span class="n">Mon</span></a></li>
+        </ul>
+      </div>
+      <div class="rail-note">
+        <b>House style</b><br>
+        No serial comma in headlines. Spell out per cent in body copy. Distances in metres.
+      </div>
+    </nav>
+
+    <main id="main">
+      <div class="compose">
+        <div class="compose-head">
+          <h1>Compose</h1>
+          <span class="mode">Draft · reply to Marguerite Okonjo · autosaved 09:46</span>
+        </div>
+
+        <form class="letter-form" onsubmit="return false">
+          <div class="addr-row">
+            <label for="to">To</label>
+            <input class="addr-input" id="to" type="email" value="m.okonjo@broadsheet.fi" autocomplete="off">
+            <span class="side"><button class="linkish" type="button">Cc</button><button class="linkish" type="button">Bcc</button></span>
+          </div>
+
+          <div class="addr-row">
+            <label for="cc">Cc</label>
+            <input class="addr-input" id="cc" type="email" value="desk@broadsheet" aria-invalid="true" aria-describedby="cc-err">
+            <span class="side"><button class="linkish" type="button">Remove</button></span>
+          </div>
+          <div class="err" id="cc-err" role="alert">
+            <span class="g">✕</span>
+            <span><b>desk@broadsheet is not a complete address.</b> Add a domain, for example desk@broadsheet.fi. This copy will not be sent until it is fixed.</span>
+          </div>
+
+          <div class="addr-row">
+            <label for="bcc">Bcc</label>
+            <input class="addr-input" id="bcc" type="email" placeholder="Add a blind copy" autocomplete="off">
+            <span class="side"><button class="linkish" type="button">Add</button></span>
+          </div>
+
+          <div class="subject-row">
+            <label for="subject">Subject</label>
+            <input id="subject" type="text" value="Re: The Vaasa audit is closed — what we owe the board">
+          </div>
+
+          <div class="toolbar" role="toolbar" aria-label="Text formatting">
+            <button type="button" aria-pressed="false" title="Bold"><b>B</b></button>
+            <button type="button" aria-pressed="false" title="Italic"><i>I</i></button>
+            <button type="button" aria-pressed="false" title="Underline"><u>U</u></button>
+            <span class="sep" aria-hidden="true"></span>
+            <button type="button">Quote</button>
+            <button type="button">Link</button>
+            <button type="button">List</button>
+            <span class="sep" aria-hidden="true"></span>
+            <button type="button" class="mono">Aa</button>
+            <span class="hint">Georgia 15 / plain text</span>
+          </div>
+
+          <label class="sr-only" for="body">Letter body</label>
+          <textarea class="body-area" id="body" spellcheck="true">Marguerite,
+
+Running findings 1 and 2 on Tuesday, with the engagement letter held until Sofia has read paragraph 12. Can you send the invoice references for the cable repair before 14:00?
+
+If the board responds, I will add two lines and keep the leader at 480 words.
+
+Elias</textarea>
+
+          <div class="compose-foot">
+            <button class="btn solid" type="submit">Send</button>
+            <button class="btn" type="button" disabled title="Scheduled sends need a date and time; none is set on this draft">Schedule send</button>
+            <button class="btn" type="button">Attach file</button>
+            <button class="btn plain" type="button">Save draft</button>
+            <span class="grow" aria-hidden="true"></span>
+            <button class="btn plain" type="button">Discard</button>
+          </div>
+
+          <div class="compose-meta">
+            <div>Sending as <b>Elias Kempe &lt;e.kempe@broadsheet.fi&gt;</b></div>
+            <label style="display:flex;align-items:center;gap:6px"><input type="checkbox" checked> Include the original letter</label>
+            <label style="display:flex;align-items:center;gap:6px"><input type="checkbox"> Request a read receipt</label>
+            <div><b>Word count 54</b> · autosaved 09:46</div>
+          </div>
+        </form>
+
+        <div class="note-line">
+          Replies to this thread are kept under the Audit label for seven years. If the address in Cc is corrected, the rule “Board and audit mail is kept” applies to the sent copy.
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

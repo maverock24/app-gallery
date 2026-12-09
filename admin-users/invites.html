@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Invites · Helm Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brandmark" aria-hidden="true">H</span>Helm <span class="brand-sub">Admin</span></a>
+    <nav class="crumb" aria-label="Breadcrumb">
+      <a href="index.html">Helm Workspace</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <a href="index.html">Users</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <strong aria-current="page">Invitations</strong>
+    </nav>
+    <form class="gsearch" role="search" action="index.html" method="get">
+      <label class="sr" for="global-q">Search people, roles and invitations</label>
+      <input id="global-q" type="search" name="q" placeholder="Search people, roles, invitations" autocomplete="off">
+      <kbd aria-hidden="true">/</kbd>
+    </form>
+    <span class="who"><span class="avatar" aria-hidden="true">AO</span>Amara Osei</span>
+  </header>
+
+  <div class="shell">
+    <aside class="tree" aria-label="Admin sections">
+      <div class="tree-group">
+        <div class="tree-label">People</div>
+        <a href="index.html">All users <span class="count">10</span></a>
+        <a href="user.html" class="sub">Priya Raman</a>
+        <a href="invites.html" aria-current="page">Invitations <span class="count">2</span></a>
+      </div>
+      <div class="tree-group">
+        <div class="tree-label">Access</div>
+        <a href="roles.html">Roles and permissions <span class="count">5</span></a>
+        <a href="roles.html#matrix">Permission matrix</a>
+      </div>
+      <div class="tree-group">
+        <div class="tree-label">Workspace</div>
+        <span class="tree-item"><span class="dot" aria-hidden="true"></span>SSO enforcement <span class="count">On</span></span>
+        <span class="tree-item"><span class="dot" aria-hidden="true"></span>Audit log <span class="count">30d</span></span>
+        <span class="tree-item"><span class="dot" aria-hidden="true"></span>API keys <span class="count">4</span></span>
+      </div>
+      <p class="tree-note">Signed in as <b>Amara Osei</b>, Owner. Seat usage <b>10 of 25</b>. Billing renews 1 Apr 2025.</p>
+    </aside>
+
+    <main class="main" id="main">
+      <div class="page-head">
+        <div>
+          <h1>Invitations</h1>
+          <p class="lede">2 pending · 1 expired · invitations expire after 14 days · 15 of 25 seats free</p>
+        </div>
+        <div class="right">
+          <button class="btn" type="button">Download history</button>
+        </div>
+      </div>
+
+      <div class="split">
+        <section class="panel" aria-labelledby="invite-h">
+          <div class="panel-head">
+            <h2 id="invite-h">Invite people</h2>
+            <span class="meta">helmworks.io only</span>
+          </div>
+          <div class="panel-body">
+            <form class="invite-form" action="invites.html" method="post">
+              <div class="field">
+                <label for="inv-email">Email address</label>
+                <input id="inv-email" type="email" name="email" class="invalid" value="daniel.okonkwo@helmworks.io"
+                       aria-invalid="true" aria-describedby="inv-email-err" autocomplete="off" required>
+                <span class="errline" id="inv-email-err">A pending invitation for daniel.okonkwo@helmworks.io already exists, sent 06 Mar 2025. Resend it from the table below instead of creating a duplicate.</span>
+              </div>
+
+              <div class="two">
+                <div class="field">
+                  <label for="inv-role">Role</label>
+                  <select id="inv-role" name="role">
+                    <option selected>Editor</option>
+                    <option>Admin</option>
+                    <option>Analyst</option>
+                    <option>Viewer</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="inv-scope">Project scope</label>
+                  <select id="inv-scope" name="scope">
+                    <option selected>Whole workspace</option>
+                    <option>Atlas project only</option>
+                    <option>Billing workspace only</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="inv-expiry">Invitation expires</label>
+                <select id="inv-expiry" name="expiry">
+                  <option>After 7 days</option>
+                  <option selected>After 14 days</option>
+                  <option>After 30 days</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="inv-note">Personal note (optional)</label>
+                <textarea id="inv-note" name="note" placeholder="Added to the invitation email, 400 characters maximum.">Daniel, this covers the Atlas content calendar. Shout if you need the archive permissions as well.</textarea>
+              </div>
+
+              <label class="checkline" for="inv-copy">
+                <input type="checkbox" id="inv-copy" name="copy" checked>
+                <span>Send me a copy of the invitation for the audit trail</span>
+              </label>
+
+              <div style="display:flex;gap:8px;align-items:center">
+                <button class="btn primary" type="submit">Send invitation</button>
+                <button class="btn" type="button">Copy invite link</button>
+                <a class="btn ghost" href="index.html">Cancel</a>
+              </div>
+              <p class="hint">Invitations to addresses outside helmworks.io are rejected unless the domain is added to the allow list. Only Owners and Admins can invite Admins.</p>
+            </form>
+          </div>
+        </section>
+
+        <div>
+          <section class="panel" aria-labelledby="link-h">
+            <div class="panel-head"><h2 id="link-h">Workspace invite link</h2></div>
+            <div class="panel-body">
+              <div class="field">
+                <label for="inv-link">Shareable link</label>
+                <input id="inv-link" type="text" readonly value="helm.workspace/join/ws_helm_9f21/k7d2">
+              </div>
+              <p class="hint" style="margin-top:8px">Anyone with the link and a helmworks.io address joins as a Viewer. The link was rotated 04 Mar 2025 by Amara Osei and expires 01 Apr 2025.</p>
+              <div style="display:flex;gap:8px;margin-top:10px">
+                <button class="btn" type="button">Copy link</button>
+                <button class="btn" type="button">Rotate link</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="seat-h">
+            <div class="panel-head"><h2 id="seat-h">Seats</h2></div>
+            <div class="panel-body">
+              <div class="kv">
+                <div><div class="k">Licensed</div><div class="v num">25</div></div>
+                <div><div class="k">In use</div><div class="v num">10</div></div>
+                <div><div class="k">Pending</div><div class="v num">2</div></div>
+                <div><div class="k">Renews</div><div class="v num">01 Apr 2025</div></div>
+              </div>
+              <p class="hint" style="margin-top:12px">Pending invitations hold a seat for 14 days. Expired invitations release the seat immediately.</p>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <section class="tablewrap" style="margin-top:16px" aria-labelledby="pending-h">
+        <div class="bulkbar">
+          <span class="sel num">3 invitations</span>
+          <span>2 pending, 1 expired</span>
+          <div class="group">
+            <button class="btn small" type="button" disabled>Resend selected</button>
+            <button class="btn small danger" type="button" disabled>Revoke selected</button>
+          </div>
+        </div>
+        <table class="plain-table" id="pending-h">
+          <caption class="sr">Pending and expired invitations</caption>
+          <thead>
+            <tr>
+              <th scope="col" style="width:34px"><input type="checkbox" id="sel-all-inv" aria-label="Select all invitations"></th>
+              <th scope="col">Invitee</th>
+              <th scope="col">Role</th>
+              <th scope="col">Invited by</th>
+              <th scope="col">Sent</th>
+              <th scope="col">Expires</th>
+              <th scope="col">Status</th>
+              <th scope="col" style="text-align:right">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><input type="checkbox" id="inv-1" aria-label="Select invitation for Daniel Okonkwo"></td>
+              <td class="who-cell"><b>Daniel Okonkwo</b><span>daniel.okonkwo@helmworks.io</span></td>
+              <td><span class="pill editor">Editor</span></td>
+              <td>Amara Osei</td>
+              <td class="num">06 Mar 2025</td>
+              <td class="num">20 Mar 2025</td>
+              <td><span class="status invited"><span class="dot" aria-hidden="true"></span>Pending</span></td>
+              <td>
+                <div class="rowacts">
+                  <button class="btn small" type="button">Resend</button>
+                  <button class="btn small danger" type="button">Revoke</button>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td><input type="checkbox" id="inv-2" aria-label="Select invitation for Jon Halvorsen"></td>
+              <td class="who-cell"><b>Jon Halvorsen</b><span>jon.halvorsen@helmworks.io</span></td>
+              <td><span class="pill viewer">Viewer</span></td>
+              <td>Priya Raman</td>
+              <td class="num">11 Mar 2025</td>
+              <td class="num">25 Mar 2025</td>
+              <td><span class="status invited"><span class="dot" aria-hidden="true"></span>Pending</span></td>
+              <td>
+                <div class="rowacts">
+                  <button class="btn small" type="button">Resend</button>
+                  <button class="btn small danger" type="button">Revoke</button>
+                </div>
+              </td>
+            </tr>
+            <tr class="expired">
+              <td><input type="checkbox" id="inv-3" aria-label="Select invitation for Nadia Petrov"></td>
+              <td class="who-cell"><b>Nadia Petrov</b><span>nadia.petrov@helmworks.io</span></td>
+              <td><span class="pill analyst">Analyst</span></td>
+              <td>Tomas Lindqvist</td>
+              <td class="num">18 Feb 2025</td>
+              <td class="num">04 Mar 2025</td>
+              <td><span class="badge-expired">Expired</span></td>
+              <td>
+                <div class="rowacts">
+                  <button class="btn small primary" type="button">Resend</button>
+                  <button class="btn small" type="button">Revoke</button>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="pager">
+          <span class="num">3 invitations, newest first</span>
+          <div class="pages">
+            <button class="pg" type="button" disabled aria-label="Previous page">‹</button>
+            <button class="pg" type="button" aria-current="true" aria-label="Page 1">1</button>
+            <button class="pg" type="button" disabled aria-label="Next page">›</button>
+          </div>
+        </div>
+      </section>
+
+      <p class="hint" style="margin-top:10px">Nadia Petrov's invitation expired on 04 Mar 2025 without being accepted. Resending creates a new 14 day window and takes a fresh seat.</p>
+
+      <p class="footnote">
+        <span>History kept for 90 days</span>
+        <a href="index.html">All users</a>
+        <a href="user.html">Priya Raman</a>
+        <a href="roles.html#matrix">What each role can do</a>
+      </p>
+    </main>
+  </div>
+</body>
+</html>

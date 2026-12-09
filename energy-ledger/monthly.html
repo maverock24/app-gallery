@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monthly ledger · Vaasa Energy Ledger</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the monthly ledger</a>
+  <div class="sheet">
+
+    <header class="masthead">
+      <div class="mast-brand">
+        <div class="kicker">Internal reporting · copy 3 of 8</div>
+        <h1>Vaasan Energia Oy</h1>
+        <div class="sub">Electricity · district heating · grid services · Business ID 1734567-8</div>
+      </div>
+      <dl class="mast-meta">
+        <dt>Period</dt><dd>01.01.2024 – 31.12.2024</dd>
+        <dt>Printed</dt><dd>04.10.2024 09:14 EEST</dd>
+        <dt>Prepared by</dt><dd>L. Mäkinen</dd>
+        <dt>Page</dt><dd>2 / 4</dd>
+      </dl>
+    </header>
+
+    <nav class="reports" aria-label="Ledger reports">
+      <a href="index.html">Period summary</a>
+      <a href="monthly.html" aria-current="page">Monthly ledger</a>
+      <a href="invoices.html">Invoices</a>
+      <a href="accounts.html">Accounts</a>
+      <span class="spacer"></span>
+      <span class="issue">FY 2024 · Jan–Sep posted</span>
+    </nav>
+
+    <div class="toolbar">
+      <div class="field">
+        <label for="period">Period</label>
+        <select id="period">
+          <option selected>FY 2024 · actual + forecast</option>
+          <option>Q3 2024 · Jul–Sep</option>
+          <option>Q2 2024 · Apr–Jun</option>
+          <option>Q1 2024 · Jan–Mar</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="view">View</label>
+        <select id="view">
+          <option selected>All twelve months</option>
+          <option>Actual months only</option>
+          <option>Forecast months only</option>
+        </select>
+      </div>
+      <div class="push"></div>
+      <button class="btn" type="button" disabled title="CSV export opens after the annual close on 15.01.2025">Export CSV</button>
+      <button class="print-btn" type="button" onclick="window.print()">Print report</button>
+    </div>
+
+    <main id="main">
+      <div class="report-title">
+        <h2>Monthly ledger</h2>
+        <span class="ref">REF VE-2024-FY · EBITDA by month · page 2/4</span>
+      </div>
+
+      <section class="panel" aria-labelledby="ledger-h">
+        <div class="panel-head">
+          <h3 id="ledger-h">Twelve months · EUR</h3>
+          <span class="meta">Jan–Sep posted · Oct–Dec forecast (fcst)</span>
+        </div>
+        <div class="panel-body flush">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Month</th>
+                <th scope="col" class="num">Revenue</th>
+                <th scope="col" class="num">Operating costs</th>
+                <th scope="col" class="num">EBITDA</th>
+                <th scope="col" class="num">Budget</th>
+                <th scope="col" class="num">Variance</th>
+                <th scope="col">Basis</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">January</th>
+                <td class="num">1,964,210.00</td>
+                <td class="num">1,286,410.00</td>
+                <td class="num">677,800.00</td>
+                <td class="num">640,000.00</td>
+                <td class="num variance-pos">37,800.00</td>
+                <td><span class="basis">actual</span></td>
+              </tr>
+              <tr>
+                <th scope="row">February</th>
+                <td class="num">1,842,930.00</td>
+                <td class="num">1,204,880.00</td>
+                <td class="num">638,050.00</td>
+                <td class="num">620,000.00</td>
+                <td class="num variance-pos">18,050.00</td>
+                <td><span class="basis">actual</span></td>
+              </tr>
+              <tr>
+                <th scope="row">March</th>
+                <td class="num">1,798,460.00</td>
+                <td class="num">1,192,340.00</td>
+                <td class="num">606,120.00</td>
+                <td class="num">610,000.00</td>
+                <td class="num variance-neg">3,880.00</td>
+                <td><span class="basis">actual</span></td>
+              </tr>
+              <tr>
+                <th scope="row">April</th>
+                <td class="num">1,712,880.00</td>
+                <td class="num">1,148,760.00</td>
+                <td class="num">564,120.00</td>
+                <td class="num">580,000.00</td>
+                <td class="num variance-neg">15,880.00</td>
+                <td><span class="basis">actual</span></td>
+              </tr>
+              <tr>
+                <th scope="row">May</th>
+                <td class="num">1,640,390.00</td>
+                <td class="num">1,126,520.00</td>
+                <td class="num">513,870.00</td>
+                <td class="num">520,000.00</td>
+                <td class="num variance-neg">6,130.00</td>
+                <td><span class="basis">actual</span></td>
+              </tr>
+              <tr>
+                <th scope="row">June</th>
+                <td class="num">1,588,740.00</td>
+                <td class="num">1,104,210.00</td>
+                <td class="num">484,530.00</td>
+                <td class="num">500,000.00</td>
+                <td class="num variance-neg">15,470.00</td>
+                <td><span class="basis">actual</span></td>
+              </tr>
+              <tr>
+                <th scope="row">July</th>
+                <td class="num">2,186,940.00</td>
+                <td class="num">1,512,340.00</td>
+                <td class="num">674,600.00</td>
+                <td class="num">640,000.00</td>
+                <td class="num variance-pos">34,600.00</td>
+                <td><span class="basis">actual</span></td>
+              </tr>
+              <tr>
+                <th scope="row">August</th>
+                <td class="num">2,241,380.00</td>
+                <td class="num">1,548,760.00</td>
+                <td class="num">692,620.00</td>
+                <td class="num">660,000.00</td>
+                <td class="num variance-pos">32,620.00</td>
+                <td><span class="basis">actual</span></td>
+              </tr>
+              <tr>
+                <th scope="row">September</th>
+                <td class="num">2,377,270.00</td>
+                <td class="num">1,637,600.00</td>
+                <td class="num">739,670.00</td>
+                <td class="num">700,000.00</td>
+                <td class="num variance-pos">39,670.00</td>
+                <td><span class="basis">actual</span></td>
+              </tr>
+              <tr class="strong">
+                <th scope="row">Q3 2024 subtotal</th>
+                <td class="num">6,805,590.00</td>
+                <td class="num">4,698,700.00</td>
+                <td class="num">2,106,890.00</td>
+                <td class="num">2,000,000.00</td>
+                <td class="num variance-pos">106,890.00</td>
+                <td><span class="basis">period</span></td>
+              </tr>
+              <tr>
+                <th scope="row">October</th>
+                <td class="num">2,412,660.00</td>
+                <td class="num">1,674,220.00</td>
+                <td class="num">738,440.00</td>
+                <td class="num">710,000.00</td>
+                <td class="num variance-pos">28,440.00</td>
+                <td><span class="stamp draft">fcst</span></td>
+              </tr>
+              <tr>
+                <th scope="row">November</th>
+                <td class="num">2,548,930.00</td>
+                <td class="num">1,712,880.00</td>
+                <td class="num">836,050.00</td>
+                <td class="num">740,000.00</td>
+                <td class="num variance-pos">96,050.00</td>
+                <td><span class="stamp draft">fcst</span></td>
+              </tr>
+              <tr>
+                <th scope="row">December</th>
+                <td class="num">2,690,470.00</td>
+                <td class="num">1,758,340.00</td>
+                <td class="num">932,130.00</td>
+                <td class="num">760,000.00</td>
+                <td class="num variance-pos">172,130.00</td>
+                <td><span class="stamp draft">fcst</span></td>
+              </tr>
+              <tr class="strong">
+                <th scope="row">FY 2024 total</th>
+                <td class="num">25,005,260.00</td>
+                <td class="num">16,907,260.00</td>
+                <td class="num">8,098,000.00</td>
+                <td class="num">7,680,000.00</td>
+                <td class="num variance-pos">418,000.00</td>
+                <td><span class="basis">9 + 3 fcst</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="inv-totals">
+          <div class="pair"><span class="k">Actual, Jan–Sep</span><span class="v">5,591,380.00</span></div>
+          <div class="pair"><span class="k">Forecast, Oct–Dec</span><span class="v">2,506,620.00</span></div>
+          <div class="pair"><span class="k">FY 2024 EBITDA</span><span class="v">8,098,000.00</span></div>
+        </div>
+      </section>
+
+      <div class="grid grid-2">
+        <section class="panel" aria-labelledby="chart-h">
+          <div class="panel-head">
+            <h3 id="chart-h">EBITDA · actual against budget</h3>
+            <span class="meta">columns 01–12 · EUR thousands</span>
+          </div>
+          <div class="panel-body">
+            <div class="colchart" role="img" aria-label="Column chart of monthly EBITDA against budget: actual is below budget from March to June, then above budget from July to December. December is the strongest month at 932,130 against a 760,000 budget.">
+              <div class="cm"><div class="cbars"><span class="cb" style="height:72.7%"></span><span class="cb budget" style="height:68.7%"></span></div><span class="cl">01</span></div>
+              <div class="cm"><div class="cbars"><span class="cb" style="height:68.5%"></span><span class="cb budget" style="height:66.5%"></span></div><span class="cl">02</span></div>
+              <div class="cm"><div class="cbars"><span class="cb" style="height:65.0%"></span><span class="cb budget" style="height:65.4%"></span></div><span class="cl">03</span></div>
+              <div class="cm"><div class="cbars"><span class="cb" style="height:60.5%"></span><span class="cb budget" style="height:62.2%"></span></div><span class="cl">04</span></div>
+              <div class="cm"><div class="cbars"><span class="cb" style="height:55.1%"></span><span class="cb budget" style="height:55.8%"></span></div><span class="cl">05</span></div>
+              <div class="cm"><div class="cbars"><span class="cb" style="height:52.0%"></span><span class="cb budget" style="height:53.6%"></span></div><span class="cl">06</span></div>
+              <div class="cm"><div class="cbars"><span class="cb" style="height:72.4%"></span><span class="cb budget" style="height:68.7%"></span></div><span class="cl">07</span></div>
+              <div class="cm"><div class="cbars"><span class="cb" style="height:74.3%"></span><span class="cb budget" style="height:70.8%"></span></div><span class="cl">08</span></div>
+              <div class="cm"><div class="cbars"><span class="cb" style="height:79.3%"></span><span class="cb budget" style="height:75.1%"></span></div><span class="cl">09</span></div>
+              <div class="cm"><div class="cbars"><span class="cb" style="height:79.2%"></span><span class="cb budget" style="height:76.2%"></span></div><span class="cl">10</span></div>
+              <div class="cm"><div class="cbars"><span class="cb" style="height:89.7%"></span><span class="cb budget" style="height:79.4%"></span></div><span class="cl">11</span></div>
+              <div class="cm"><div class="cbars"><span class="cb" style="height:100%"></span><span class="cb budget" style="height:81.5%"></span></div><span class="cl">12</span></div>
+            </div>
+            <div class="plot-cap" style="border-top:1px dotted var(--rule);margin-top:6px;padding-top:4px">
+              <span><b>■</b> Actual / forecast</span>
+              <span><b>□</b> Budget</span>
+              <span>Scale 0 – 950,000</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="variance-h">
+          <div class="panel-head">
+            <h3 id="variance-h">Variance summary</h3>
+            <span class="meta">EBITDA less budget</span>
+          </div>
+          <div class="panel-body">
+            <dl>
+              <div class="ctl-row"><dt>Months above budget</dt><dd>8 of 12</dd></div>
+              <div class="ctl-row"><dt>Months below budget</dt><dd>4 of 12</dd></div>
+              <div class="ctl-row"><dt>Best month</dt><dd>December +172,130.00</dd></div>
+              <div class="ctl-row"><dt>Worst month</dt><dd class="debit">April −15,880.00</dd></div>
+              <div class="ctl-row"><dt>Q4 share of variance</dt><dd>71.0%</dd></div>
+              <div class="ctl-row"><dt>FY variance</dt><dd class="credit">+418,000.00</dd></div>
+            </dl>
+            <div class="msg warn">
+              <span class="mark">!</span>
+              <span><strong>Forecast risk.</strong> 71% of the favourable variance sits in Q4. If Q4 lands on budget, the FY variance falls to 121,380.00.</span>
+            </div>
+            <button class="btn quiet" type="button">Open forecast assumptions</button>
+          </div>
+        </section>
+      </div>
+
+      <section class="panel" aria-labelledby="adj-h">
+        <div class="panel-head">
+          <h3 id="adj-h">Adjusting entries</h3>
+          <span class="meta">period 2024-FY</span>
+        </div>
+        <div class="panel-body flush">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Journal</th>
+                <th scope="col">Date</th>
+                <th scope="col">Account</th>
+                <th scope="col">Description</th>
+                <th scope="col" class="num">Amount</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="code">JE-2024-0186</td>
+                <td>30.09.2024</td>
+                <td class="code">4050</td>
+                <td>Arrangement fee, 2029 term loan</td>
+                <td class="num">18,960.00</td>
+                <td><span class="stamp paid">Posted</span></td>
+              </tr>
+              <tr>
+                <td class="code">JE-2024-0184</td>
+                <td>30.09.2024</td>
+                <td class="code">4030</td>
+                <td>Accrual, VEO turbine service</td>
+                <td class="num">41,260.00</td>
+                <td><span class="stamp paid">Posted</span></td>
+              </tr>
+              <tr>
+                <td class="code">JE-2024-0181</td>
+                <td>28.09.2024</td>
+                <td class="code">4010</td>
+                <td>Fingrid capacity true-up, August</td>
+                <td class="num">−6,480.00</td>
+                <td><span class="stamp paid">Posted</span></td>
+              </tr>
+              <tr>
+                <td class="code">JE-2024-0189</td>
+                <td>01.10.2024</td>
+                <td class="code">4000</td>
+                <td>EPV volume variance, September</td>
+                <td class="num">34,180.00</td>
+                <td><span class="stamp held">Held</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <ul class="notes" aria-label="Notes to the monthly ledger">
+        <li><span class="n">1</span><span>January–September are posted actuals. October–December repeat the September forecast and are unchanged from the board pack of 12.09.2024.</span></li>
+        <li><span class="n">2</span><span>Variance is EBITDA less budget. Positive is favourable and shown in green; negative is unfavourable and shown in red.</span></li>
+        <li><span class="n">3</span><span>The Q3 subtotal of <b>2,106,890.00</b> is the figure carried to the period summary, page 1 of 4.</span></li>
+        <li><span class="n">4</span><span>Journal JE-2024-0189 is held at 01.10.2024 pending the EPV volume reconfirmation and is not included in any column.</span></li>
+      </ul>
+
+      <div class="colophon">
+        <span>Vaasan Energia Oy · Kirkkopuistikko 12, 65100 Vaasa · +358 6 325 4100</span>
+        <span class="page">2024-FY / MONTHLY LEDGER / PAGE 2 OF 4</span>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

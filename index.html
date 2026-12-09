@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>App gallery — 24 example applications</title>
+<style>
+  :root {
+    --paper: #f6f5f2;
+    --ink: #17181a;
+    --muted: #6f7277;
+    --rule: #dedcd6;
+    --card: #fffefb;
+  }
+  * { box-sizing: border-box; }
+  html { color-scheme: light; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 14px/1.55 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 56px 28px 96px; }
+
+  header.top { border-bottom: 1px solid var(--rule); padding-bottom: 28px; margin-bottom: 40px; }
+  header.top h1 { margin: 0 0 10px; font-size: 34px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.15; }
+  header.top p { margin: 0; max-width: 64ch; color: var(--muted); }
+  header.top code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.92em; background: #ecebe6; padding: 1px 5px; border-radius: 3px;
+  }
+
+  .layout { display: grid; grid-template-columns: 210px 1fr; gap: 48px; align-items: start; }
+  @media (max-width: 900px) { .layout { grid-template-columns: 1fr; gap: 28px; } }
+
+  nav.toc { position: sticky; top: 24px; display: flex; flex-direction: column; font-size: 13px; }
+  nav.toc .toc-g {
+    margin: 14px 0 3px; padding: 0 8px;
+    font-size: 10.5px; letter-spacing: 0.09em; text-transform: uppercase; color: #9a9da2;
+  }
+  nav.toc .toc-g:first-child { margin-top: 0; }
+  nav.toc a {
+    text-decoration: none; color: var(--muted); padding: 3px 8px;
+    border-left: 2px solid transparent;
+  }
+  nav.toc a:hover { color: var(--ink); border-left-color: var(--rule); }
+  nav.toc .toc-num {
+    font-family: ui-monospace, monospace; font-size: 11px; color: #a8abb0; margin-right: 3px;
+  }
+  @media (max-width: 900px) { nav.toc { position: static; flex-flow: row wrap; } nav.toc .toc-g { width: 100%; } }
+
+  .group { display: block; margin-bottom: 44px; }
+  .gh {
+    display: flex; align-items: baseline; gap: 10px;
+    margin: 0 0 14px; font-size: 15px; font-weight: 600; letter-spacing: -0.01em;
+    padding-bottom: 8px; border-bottom: 1px solid var(--rule);
+  }
+  .gh-count { font-weight: 400; font-size: 12px; color: var(--muted); font-family: ui-monospace, monospace; }
+
+  .apps, section.group { display: flex; flex-direction: column; gap: 16px; }
+
+  .app { background: var(--card); border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; padding-bottom: 16px; }
+  .thumb { display: block; border-bottom: 1px solid var(--rule); background: #ecebe6; }
+  .thumb img { display: block; width: 100%; height: 236px; object-fit: cover; object-position: top left; }
+  .app-body { padding: 16px 20px 0; }
+  .app-head { display: flex; gap: 14px; align-items: baseline; }
+  .num { font-family: ui-monospace, monospace; font-size: 12px; color: var(--muted); padding-top: 2px; }
+  .app-title { flex: 1; min-width: 0; }
+  .app-title h3 { margin: 0; font-size: 18px; font-weight: 600; letter-spacing: -0.01em; }
+  .app-title h3 a { text-decoration: none; }
+  .app-title h3 a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .meta { margin: 4px 0 0; font-size: 12.5px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px; }
+  .meta .dot { opacity: 0.5; }
+  .open {
+    font-size: 13px; text-decoration: none; border: 1px solid var(--ink);
+    border-radius: 999px; padding: 5px 13px; white-space: nowrap;
+  }
+  .open:hover { background: var(--ink); color: var(--card); }
+
+  .screens { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--rule); }
+  .chip { font-size: 12.5px; text-decoration: none; color: #34363a; background: #f1f0ec; border-radius: 4px; padding: 4px 9px; }
+  .chip:hover { background: #e4e3dd; }
+
+  footer.end { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 13px; }
+  footer.end code { font-family: ui-monospace, monospace; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>App gallery</h1>
+    <p>24 example applications across 8 product groups. Each one is a different
+    visual language and a different navigation model, built as plain HTML, CSS and vanilla JS with static
+    data. Screens link to each other, so the click flow is walkable. Nothing loads from the network.</p>
+    <p style="margin-top:10px">Gate: <code>node verify.js</code> · Manifest: <code>apps.json</code> · Spec: <code>SPEC.md</code> · Contact sheets: <a href="shots/wave-one.png">first ten</a>, <a href="shots/wave-two.png">second fourteen</a></p>
+  </header>
+
+  <div class="layout">
+    <nav class="toc" aria-label="Applications">
+        <p class="toc-g">Dashboards</p>
+          <a href="#ops-console"><span class="toc-num">01</span> Sentinel Ops</a>
+          <a href="#market-desk"><span class="toc-num">02</span> Market Desk</a>
+          <a href="#energy-ledger"><span class="toc-num">03</span> Vaasa Energy Ledger</a>
+        <p class="toc-g">Admin panels</p>
+          <a href="#admin-users"><span class="toc-num">04</span> Helm Admin</a>
+          <a href="#moderation"><span class="toc-num">05</span> Hype Moderation</a>
+          <a href="#flags-console"><span class="toc-num">06</span> Switchboard</a>
+        <p class="toc-g">Email clients</p>
+          <a href="#mail-focus"><span class="toc-num">07</span> Broadsheet Mail</a>
+          <a href="#mail-postal"><span class="toc-num">08</span> Airmail</a>
+          <a href="#mail-dense"><span class="toc-num">09</span> Korrespond</a>
+        <p class="toc-g">Commerce</p>
+          <a href="#checkout"><span class="toc-num">10</span> Nordhem Studio</a>
+          <a href="#pos"><span class="toc-num">11</span> Till</a>
+          <a href="#booking"><span class="toc-num">12</span> Terva Clinic</a>
+        <p class="toc-g">Communication and support</p>
+          <a href="#chat"><span class="toc-num">13</span> Loom Chat</a>
+          <a href="#support-desk"><span class="toc-num">14</span> Pomelo Support</a>
+        <p class="toc-g">Workspace</p>
+          <a href="#kanban"><span class="toc-num">15</span> Blockboard</a>
+          <a href="#calendar"><span class="toc-num">16</span> Afterglow Schedule</a>
+          <a href="#files"><span class="toc-num">17</span> Cellar Files</a>
+          <a href="#wiki"><span class="toc-num">18</span> Wireframe Docs</a>
+        <p class="toc-g">Records, forms and settings</p>
+          <a href="#crm"><span class="toc-num">19</span> Meridian CRM</a>
+          <a href="#data-explorer"><span class="toc-num">20</span> Tessera Explorer</a>
+          <a href="#form-wizard"><span class="toc-num">21</span> Grant Application</a>
+          <a href="#auth-settings"><span class="toc-num">22</span> Halo Account</a>
+        <p class="toc-g">Media</p>
+          <a href="#media-gallery"><span class="toc-num">23</span> Kesa Archive</a>
+          <a href="#streaming"><span class="toc-num">24</span> Nocturne</a>
+    </nav>
+
+    <main>
+
+      <section class="group" aria-labelledby="g-Dashboards">
+        <h2 class="gh" id="g-Dashboards">Dashboards <span class="gh-count">3 apps · 13 screens</span></h2>
+        <article class="app" id="ops-console">
+          <a class="thumb" href="ops-console/index.html" aria-label="Open Sentinel Ops">
+            <img src="shots/ops-console.png" alt="Sentinel Ops: Dense dark console" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">01</span>
+              <div class="app-title">
+                <h3><a href="ops-console/index.html">Sentinel Ops</a></h3>
+                <p class="meta"><span>Monitoring dashboard</span><span class="dot">·</span><span>Dense dark console</span></p>
+              </div>
+              <a class="open" href="ops-console/index.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Sentinel Ops">
+              <a class="chip" href="ops-console/index.html">Fleet overview</a>
+              <a class="chip" href="ops-console/service.html">Service detail</a>
+              <a class="chip" href="ops-console/incident.html">Incident timeline</a>
+              <a class="chip" href="ops-console/alerts.html">Alert rules</a>
+            </nav>
+          </div>
+        </article>
+        <article class="app" id="market-desk">
+          <a class="thumb" href="market-desk/index.html" aria-label="Open Market Desk">
+            <img src="shots/market-desk.png" alt="Market Desk: Trading terminal, slate and amber" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">02</span>
+              <div class="app-title">
+                <h3><a href="market-desk/index.html">Market Desk</a></h3>
+                <p class="meta"><span>Markets dashboard</span><span class="dot">·</span><span>Trading terminal, slate and amber</span></p>
+              </div>
+              <a class="open" href="market-desk/index.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Market Desk">
+              <a class="chip" href="market-desk/index.html">Market overview</a>
+              <a class="chip" href="market-desk/instrument.html">Instrument</a>
+              <a class="chip" href="market-desk/watchlist.html">Watchlist</a>
+              <a class="chip" href="market-desk/orders.html">Orders</a>
+              <a class="chip" href="market-desk/positions.html">Positions</a>
+            </nav>
+          </div>
+        </article>
+        <article class="app" id="energy-ledger">
+          <a class="thumb" href="energy-ledger/index.html" aria-label="Open Vaasa Energy Ledger">
+            <img src="shots/energy-ledger.png" alt="Vaasa Energy Ledger: Green-bar printout ledger" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">03</span>
+              <div class="app-title">
+                <h3><a href="energy-ledger/index.html">Vaasa Energy Ledger</a></h3>
+                <p class="meta"><span>Finance dashboard</span><span class="dot">·</span><span>Green-bar printout ledger</span></p>
+              </div>
+              <a class="open" href="energy-ledger/index.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Vaasa Energy Ledger">
+              <a class="chip" href="energy-ledger/index.html">Period summary</a>
+              <a class="chip" href="energy-ledger/monthly.html">Monthly ledger</a>
+              <a class="chip" href="energy-ledger/invoices.html">Invoices</a>
+              <a class="chip" href="energy-ledger/accounts.html">Accounts</a>
+            </nav>
+          </div>
+        </article>
+      </section>
+
+      <section class="group" aria-labelledby="g-Admin-panels">
+        <h2 class="gh" id="g-Admin-panels">Admin panels <span class="gh-count">3 apps · 12 screens</span></h2>
+        <article class="app" id="admin-users">
+          <a class="thumb" href="admin-users/index.html" aria-label="Open Helm Admin">
+            <img src="shots/admin-users.png" alt="Helm Admin: Clinical white, single blue" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">04</span>
+              <div class="app-title">
+                <h3><a href="admin-users/index.html">Helm Admin</a></h3>
+                <p class="meta"><span>Users and roles admin</span><span class="dot">·</span><span>Clinical white, single blue</span></p>
+              </div>
+              <a class="open" href="admin-users/index.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Helm Admin">
+              <a class="chip" href="admin-users/index.html">Users</a>
+              <a class="chip" href="admin-users/user.html">User detail</a>
+              <a class="chip" href="admin-users/roles.html">Roles and permissions</a>
+              <a class="chip" href="admin-users/invites.html">Invites</a>
+            </nav>
+          </div>
+        </article>
+        <article class="app" id="moderation">
+          <a class="thumb" href="moderation/index.html" aria-label="Open Hype Moderation">
+            <img src="shots/moderation.png" alt="Hype Moderation: Cyberpunk HUD, clipped corners" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">05</span>
+              <div class="app-title">
+                <h3><a href="moderation/index.html">Hype Moderation</a></h3>
+                <p class="meta"><span>Content moderation queue</span><span class="dot">·</span><span>Cyberpunk HUD, clipped corners</span></p>
+              </div>
+              <a class="open" href="moderation/index.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Hype Moderation">
+              <a class="chip" href="moderation/index.html">Queue</a>
+              <a class="chip" href="moderation/item.html">Review item</a>
+              <a class="chip" href="moderation/reports.html">Reports</a>
+              <a class="chip" href="moderation/policies.html">Policies</a>
+            </nav>
+          </div>
+        </article>
+        <article class="app" id="flags-console">
+          <a class="thumb" href="flags-console/index.html" aria-label="Open Switchboard">
+            <img src="shots/flags-console.png" alt="Switchboard: Blueprint technical drawing" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">06</span>
+              <div class="app-title">
+                <h3><a href="flags-console/index.html">Switchboard</a></h3>
+                <p class="meta"><span>Feature flags and audit</span><span class="dot">·</span><span>Blueprint technical drawing</span></p>
+              </div>
+              <a class="open" href="flags-console/index.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Switchboard">
+              <a class="chip" href="flags-console/index.html">Flags</a>
+              <a class="chip" href="flags-console/flag.html">Flag detail</a>
+              <a class="chip" href="flags-console/audit.html">Audit log</a>
+              <a class="chip" href="flags-console/environments.html">Environments</a>
+            </nav>
+          </div>
+        </article>
+      </section>
+
+      <section class="group" aria-labelledby="g-Email-clients">
+        <h2 class="gh" id="g-Email-clients">Email clients <span class="gh-count">3 apps · 12 screens</span></h2>
+        <article class="app" id="mail-focus">
+          <a class="thumb" href="mail-focus/index.html" aria-label="Open Broadsheet Mail">
+            <img src="shots/mail-focus.png" alt="Broadsheet Mail: Newspaper, serif headlines" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">07</span>
+              <div class="app-title">
+                <h3><a href="mail-focus/index.html">Broadsheet Mail</a></h3>
+                <p class="meta"><span>Email client</span><span class="dot">·</span><span>Newspaper, serif headlines</span></p>
+              </div>
+              <a class="open" href="mail-focus/index.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Broadsheet Mail">
+              <a class="chip" href="mail-focus/index.html">Inbox</a>
+              <a class="chip" href="mail-focus/message.html">Message</a>
+              <a class="chip" href="mail-focus/compose.html">Compose</a>
+              <a class="chip" href="mail-focus/folders.html">Folders and rules</a>
+            </nav>
+          </div>
+        </article>
+        <article class="app" id="mail-postal">
+          <a class="thumb" href="mail-postal/index.html" aria-label="Open Airmail">
+            <img src="shots/mail-postal.png" alt="Airmail: Postal, stamps and airmail stripes" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">08</span>
+              <div class="app-title">
+                <h3><a href="mail-postal/index.html">Airmail</a></h3>
+                <p class="meta"><span>Email client</span><span class="dot">·</span><span>Postal, stamps and airmail stripes</span></p>
+              </div>
+              <a class="open" href="mail-postal/index.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Airmail">
+              <a class="chip" href="mail-postal/index.html">Inbox</a>
+              <a class="chip" href="mail-postal/message.html">Letter</a>
+              <a class="chip" href="mail-postal/compose.html">Compose</a>
+              <a class="chip" href="mail-postal/rules.html">Rules</a>
+            </nav>
+          </div>
+        </article>
+        <article class="app" id="mail-dense">
+          <a class="thumb" href="mail-dense/index.html" aria-label="Open Korrespond">
+            <img src="shots/mail-dense.png" alt="Korrespond: Dense enterprise gray, red accent" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">09</span>
+              <div class="app-title">
+                <h3><a href="mail-dense/index.html">Korrespond</a></h3>
+                <p class="meta"><span>Email client</span><span class="dot">·</span><span>Dense enterprise gray, red accent</span></p>
+              </div>
+              <a class="open" href="mail-dense/index.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Korrespond">
+              <a class="chip" href="mail-dense/index.html">Inbox</a>
+              <a class="chip" href="mail-dense/message.html">Message</a>
+              <a class="chip" href="mail-dense/compose.html">Compose</a>
+              <a class="chip" href="mail-dense/search.html">Search</a>
+            </nav>
+          </div>
+        </article>
+      </section>
+
+      <section class="group" aria-labelledby="g-Commerce">
+        <h2 class="gh" id="g-Commerce">Commerce <span class="gh-count">3 apps · 12 screens</span></h2>
+        <article class="app" id="checkout">
+          <a class="thumb" href="checkout/index.html" aria-label="Open Nordhem Studio">
+            <img src="shots/checkout.png" alt="Nordhem Studio: Editorial retail, serif display" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">10</span>
+              <div class="app-title">
+                <h3><a href="checkout/index.html">Nordhem Studio</a></h3>
+                <p class="meta"><span>E-commerce checkout</span><span class="dot">·</span><span>Editorial retail, serif display</span></p>
+              </div>
+              <a class="open" href="checkout/index.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Nordhem Studio">
+              <a class="chip" href="checkout/index.html">Product</a>
+              <a class="chip" href="checkout/cart.html">Cart</a>
+              <a class="chip" href="checkout/shipping.html">Shipping</a>
+              <a class="chip" href="checkout/payment.html">Payment</a>
+              <a class="chip" href="checkout/done.html">Order confirmed</a>
+            </nav>
+          </div>
+        </article>
+        <article class="app" id="pos">
+          <a class="thumb" href="pos/index.html" aria-label="Open Till">
+            <img src="shots/pos.png" alt="Till: High-contrast accessible, yellow and black" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">11</span>
+              <div class="app-title">
+                <h3><a href="pos/index.html">Till</a></h3>
+                <p class="meta"><span>Point of sale</span><span class="dot">·</span><span>High-contrast accessible, yellow and black</span></p>
+              </div>
+              <a class="open" href="pos/index.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Till">
+              <a class="chip" href="pos/index.html">Till</a>
+              <a class="chip" href="pos/catalog.html">Catalog</a>
+              <a class="chip" href="pos/receipt.html">Receipt</a>
+            </nav>
+          </div>
+        </article>
+        <article class="app" id="booking">
+          <a class="thumb" href="booking/index.html" aria-label="Open Terva Clinic">
+            <img src="shots/booking.png" alt="Terva Clinic: Soft Nordic, airy" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">12</span>
+              <div class="app-title">
+                <h3><a href="booking/index.html">Terva Clinic</a></h3>
+                <p class="meta"><span>Booking and scheduling</span><span class="dot">·</span><span>Soft Nordic, airy</span></p>
+              </div>
+              <a class="open" href="booking/index.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Terva Clinic">
+              <a class="chip" href="booking/index.html">Choose service</a>
+              <a class="chip" href="booking/slots.html">Choose time</a>
+              <a class="chip" href="booking/confirm.html">Confirm booking</a>
+              <a class="chip" href="booking/bookings.html">My bookings</a>
+            </nav>
+          </div>
+        </article>
+      </section>
+
+      <section class="group" aria-labelledby="g-Communication-and-support">
+        <h2 class="gh" id="g-Communication-and-support">Communication and support <span class="gh-count">2 apps · 8 screens</span></h2>
+        <article class="app" id="chat">
+          <a class="thumb" href="chat/index.html" aria-label="Open Loom Chat">
+            <img src="shots/chat.png" alt="Loom Chat: Playful pastel, rounded bubbles" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">13</span>
+              <div class="app-title">
+                <h3><a href="chat/index.html">Loom Chat</a></h3>
+                <p class="meta"><span>Chat and messaging</span><span class="dot">·</span><span>Playful pastel, rounded bubbles</span></p>
+              </div>
+              <a class="open" href="chat/index.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Loom Chat">
+              <a class="chip" href="chat/index.html">Workspace</a>
+              <a class="chip" href="chat/thread.html">Thread with members</a>
+              <a class="chip" href="chat/search.html">Search results</a>
+              <a class="chip" href="chat/rooms.html">Browse rooms</a>
+            </nav>
+          </div>
+        </article>
+        <article class="app" id="support-desk">
+          <a class="thumb" href="support-desk/index.html" aria-label="Open Pomelo Support">
+            <img src="shots/support-desk.png" alt="Pomelo Support: Neo-Memphis geometry" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">14</span>
+              <div class="app-title">
+                <h3><a href="support-desk/index.html">Pomelo Support</a></h3>
+                <p class="meta"><span>Helpdesk tickets</span><span class="dot">·</span><span>Neo-Memphis geometry</span></p>
+              </div>
+              <a class="open" href="support-desk/index.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Pomelo Support">
+              <a class="chip" href="support-desk/index.html">Queue</a>
+              <a class="chip" href="support-desk/ticket.html">Ticket</a>
+              <a class="chip" href="support-desk/customers.html">Customers</a>
+              <a class="chip" href="support-desk/macros.html">Macros</a>
+            </nav>
+          </div>
+        </article>
+      </section>
+
+      <section class="group" aria-labelledby="g-Workspace">
+        <h2 class="gh" id="g-Workspace">Workspace <span class="gh-count">4 apps · 16 screens</span></h2>
+        <article class="app" id="kanban">
+          <a class="thumb" href="kanban/index.html" aria-label="Open Blockboard">
+            <img src="shots/kanban.png" alt="Blockboard: Neo-brutalist, hard shadows" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">15</span>
+              <div class="app-title">
+                <h3><a href="kanban/index.html">Blockboard</a></h3>
+                <p class="meta"><span>Kanban board</span><span class="dot">·</span><span>Neo-brutalist, hard shadows</span></p>
+              </div>
+              <a class="open" href="kanban/index.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Blockboard">
+              <a class="chip" href="kanban/index.html">Board</a>
+              <a class="chip" href="kanban/card.html">Card detail</a>
+              <a class="chip" href="kanban/filters.html">Filters and swimlanes</a>
+              <a class="chip" href="kanban/backlog.html">Backlog</a>
+            </nav>
+          </div>
+        </article>
+        <article class="app" id="calendar">
+          <a class="thumb" href="calendar/index.html" aria-label="Open Afterglow Schedule">
+            <img src="shots/calendar.png" alt="Afterglow Schedule: Synthwave neon grid" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">16</span>
+              <div class="app-title">
+                <h3><a href="calendar/index.html">Afterglow Schedule</a></h3>
+                <p class="meta"><span>Team calendar</span><span class="dot">·</span><span>Synthwave neon grid</span></p>
+              </div>
+              <a class="open" href="calendar/index.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Afterglow Schedule">
+              <a class="chip" href="calendar/index.html">Month</a>
+              <a class="chip" href="calendar/day.html">Day</a>
+              <a class="chip" href="calendar/event.html">Event</a>
+              <a class="chip" href="calendar/agenda.html">Agenda</a>
+            </nav>
+          </div>
+        </article>
+        <article class="app" id="files">
+          <a class="thumb" href="files/index.html" aria-label="Open Cellar Files">
+            <img src="shots/files.png" alt="Cellar Files: Tactile neumorphic felt" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">17</span>
+              <div class="app-title">
+                <h3><a href="files/index.html">Cellar Files</a></h3>
+                <p class="meta"><span>File manager</span><span class="dot">·</span><span>Tactile neumorphic felt</span></p>
+              </div>
+              <a class="open" href="files/index.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Cellar Files">
+              <a class="chip" href="files/index.html">Browse</a>
+              <a class="chip" href="files/file.html">File detail</a>
+              <a class="chip" href="files/sharing.html">Sharing</a>
+              <a class="chip" href="files/upload.html">Upload</a>
+            </nav>
+          </div>
+        </article>
+        <article class="app" id="wiki">
+          <a class="thumb" href="wiki/index.html" aria-label="Open Wireframe Docs">
+            <img src="shots/wiki.png" alt="Wireframe Docs: Mono-line wireframe" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">18</span>
+              <div class="app-title">
+                <h3><a href="wiki/index.html">Wireframe Docs</a></h3>
+                <p class="meta"><span>Wiki and documentation</span><span class="dot">·</span><span>Mono-line wireframe</span></p>
+              </div>
+              <a class="open" href="wiki/index.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Wireframe Docs">
+              <a class="chip" href="wiki/index.html">Home</a>
+              <a class="chip" href="wiki/article.html">Article</a>
+              <a class="chip" href="wiki/search.html">Search</a>
+              <a class="chip" href="wiki/edit.html">Edit page</a>
+            </nav>
+          </div>
+        </article>
+      </section>
+
+      <section class="group" aria-labelledby="g-Records-forms-and-settings">
+        <h2 class="gh" id="g-Records-forms-and-settings">Records, forms and settings <span class="gh-count">4 apps · 19 screens</span></h2>
+        <article class="app" id="crm">
+          <a class="thumb" href="crm/index.html" aria-label="Open Meridian CRM">
+            <img src="shots/crm.png" alt="Meridian CRM: Swiss modernist, hairline grid" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">19</span>
+              <div class="app-title">
+                <h3><a href="crm/index.html">Meridian CRM</a></h3>
+                <p class="meta"><span>CRM and table CRUD</span><span class="dot">·</span><span>Swiss modernist, hairline grid</span></p>
+              </div>
+              <a class="open" href="crm/index.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Meridian CRM">
+              <a class="chip" href="crm/index.html">Accounts</a>
+              <a class="chip" href="crm/account.html">Account record</a>
+              <a class="chip" href="crm/edit.html">Edit account</a>
+              <a class="chip" href="crm/reports.html">Pipeline report</a>
+            </nav>
+          </div>
+        </article>
+        <article class="app" id="data-explorer">
+          <a class="thumb" href="data-explorer/index.html" aria-label="Open Tessera Explorer">
+            <img src="shots/data-explorer.png" alt="Tessera Explorer: Material elevation and chips" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">20</span>
+              <div class="app-title">
+                <h3><a href="data-explorer/index.html">Tessera Explorer</a></h3>
+                <p class="meta"><span>Data explorer</span><span class="dot">·</span><span>Material elevation and chips</span></p>
+              </div>
+              <a class="open" href="data-explorer/index.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Tessera Explorer">
+              <a class="chip" href="data-explorer/index.html">Datasets</a>
+              <a class="chip" href="data-explorer/explore.html">Table with filters</a>
+              <a class="chip" href="data-explorer/column.html">Column detail</a>
+              <a class="chip" href="data-explorer/query.html">Query builder</a>
+            </nav>
+          </div>
+        </article>
+        <article class="app" id="form-wizard">
+          <a class="thumb" href="form-wizard/index.html" aria-label="Open Grant Application">
+            <img src="shots/form-wizard.png" alt="Grant Application: Utilitarian terminal, phosphor" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">21</span>
+              <div class="app-title">
+                <h3><a href="form-wizard/index.html">Grant Application</a></h3>
+                <p class="meta"><span>Form wizard</span><span class="dot">·</span><span>Utilitarian terminal, phosphor</span></p>
+              </div>
+              <a class="open" href="form-wizard/index.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Grant Application">
+              <a class="chip" href="form-wizard/index.html">Step 1: applicant</a>
+              <a class="chip" href="form-wizard/step2.html">Step 2: project</a>
+              <a class="chip" href="form-wizard/step3.html">Step 3: budget</a>
+              <a class="chip" href="form-wizard/review.html">Step 4: review</a>
+              <a class="chip" href="form-wizard/done.html">Submitted</a>
+            </nav>
+          </div>
+        </article>
+        <article class="app" id="auth-settings">
+          <a class="thumb" href="auth-settings/signin.html" aria-label="Open Halo Account">
+            <img src="shots/auth-settings.png" alt="Halo Account: Glassmorphic dark neon" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">22</span>
+              <div class="app-title">
+                <h3><a href="auth-settings/signin.html">Halo Account</a></h3>
+                <p class="meta"><span>Auth and settings</span><span class="dot">·</span><span>Glassmorphic dark neon</span></p>
+              </div>
+              <a class="open" href="auth-settings/signin.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Halo Account">
+              <a class="chip" href="auth-settings/signin.html">Sign in</a>
+              <a class="chip" href="auth-settings/verify.html">Two-factor</a>
+              <a class="chip" href="auth-settings/profile.html">Settings: profile</a>
+              <a class="chip" href="auth-settings/security.html">Settings: security</a>
+              <a class="chip" href="auth-settings/notifications.html">Settings: notifications</a>
+              <a class="chip" href="auth-settings/billing.html">Settings: billing</a>
+            </nav>
+          </div>
+        </article>
+      </section>
+
+      <section class="group" aria-labelledby="g-Media">
+        <h2 class="gh" id="g-Media">Media <span class="gh-count">2 apps · 8 screens</span></h2>
+        <article class="app" id="media-gallery">
+          <a class="thumb" href="media-gallery/index.html" aria-label="Open Kesa Archive">
+            <img src="shots/media-gallery.png" alt="Kesa Archive: Warm organic, masonry" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">23</span>
+              <div class="app-title">
+                <h3><a href="media-gallery/index.html">Kesa Archive</a></h3>
+                <p class="meta"><span>Media gallery</span><span class="dot">·</span><span>Warm organic, masonry</span></p>
+              </div>
+              <a class="open" href="media-gallery/index.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Kesa Archive">
+              <a class="chip" href="media-gallery/index.html">Library</a>
+              <a class="chip" href="media-gallery/asset.html">Asset view</a>
+              <a class="chip" href="media-gallery/album.html">Album</a>
+              <a class="chip" href="media-gallery/upload.html">Upload</a>
+            </nav>
+          </div>
+        </article>
+        <article class="app" id="streaming">
+          <a class="thumb" href="streaming/home.html" aria-label="Open Nocturne">
+            <img src="shots/streaming.png" alt="Nocturne: Cinema dark, warm brown and gold" width="560" height="370" loading="lazy">
+          </a>
+          <div class="app-body">
+            <div class="app-head">
+              <span class="num">24</span>
+              <div class="app-title">
+                <h3><a href="streaming/home.html">Nocturne</a></h3>
+                <p class="meta"><span>Streaming catalog</span><span class="dot">·</span><span>Cinema dark, warm brown and gold</span></p>
+              </div>
+              <a class="open" href="streaming/home.html">Open<span aria-hidden="true"> →</span></a>
+            </div>
+            <nav class="screens" aria-label="Screens of Nocturne">
+              <a class="chip" href="streaming/home.html">Home</a>
+              <a class="chip" href="streaming/title.html">Title</a>
+              <a class="chip" href="streaming/search.html">Search</a>
+              <a class="chip" href="streaming/watchlist.html">Watchlist</a>
+            </nav>
+          </div>
+        </article>
+      </section>
+
+    </main>
+  </div>
+
+  <footer class="end">
+    24 apps · 100 screens. Serve over http so relative paths behave: <code>./serve.sh</code>
+  </footer>
+</div>
+</body>
+</html>

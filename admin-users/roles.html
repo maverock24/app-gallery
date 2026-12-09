@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roles and permissions · Helm Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brandmark" aria-hidden="true">H</span>Helm <span class="brand-sub">Admin</span></a>
+    <nav class="crumb" aria-label="Breadcrumb">
+      <a href="index.html">Helm Workspace</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <strong aria-current="page">Roles and permissions</strong>
+    </nav>
+    <form class="gsearch" role="search" action="index.html" method="get">
+      <label class="sr" for="global-q">Search people, roles and invitations</label>
+      <input id="global-q" type="search" name="q" placeholder="Search people, roles, invitations" autocomplete="off">
+      <kbd aria-hidden="true">/</kbd>
+    </form>
+    <span class="who"><span class="avatar" aria-hidden="true">AO</span>Amara Osei</span>
+  </header>
+
+  <div class="shell">
+    <aside class="tree" aria-label="Admin sections">
+      <div class="tree-group">
+        <div class="tree-label">People</div>
+        <a href="index.html">All users <span class="count">10</span></a>
+        <a href="user.html" class="sub">Priya Raman</a>
+        <a href="invites.html">Invitations <span class="count">2</span></a>
+      </div>
+      <div class="tree-group">
+        <div class="tree-label">Access</div>
+        <a href="roles.html" aria-current="page">Roles and permissions <span class="count">5</span></a>
+        <a href="roles.html#matrix">Permission matrix</a>
+      </div>
+      <div class="tree-group">
+        <div class="tree-label">Workspace</div>
+        <span class="tree-item"><span class="dot" aria-hidden="true"></span>SSO enforcement <span class="count">On</span></span>
+        <span class="tree-item"><span class="dot" aria-hidden="true"></span>Audit log <span class="count">30d</span></span>
+        <span class="tree-item"><span class="dot" aria-hidden="true"></span>API keys <span class="count">4</span></span>
+      </div>
+      <p class="tree-note">Signed in as <b>Amara Osei</b>, Owner. Seat usage <b>10 of 25</b>. Billing renews 1 Apr 2025.</p>
+    </aside>
+
+    <main class="main" id="main">
+      <div class="page-head">
+        <div>
+          <h1>Roles and permissions</h1>
+          <p class="lede">12 permissions · 5 roles · 1 Owner, 1 Admin, 3 Editors, 2 Analysts, 3 Viewers</p>
+        </div>
+        <div class="right">
+          <button class="btn" type="button">Export CSV</button>
+          <a class="btn" href="invites.html">Invite with a role</a>
+        </div>
+      </div>
+
+      <div class="note error" role="alert">
+        <span class="tag">Validation</span>
+        <p><b>Admin</b> cannot lose <code>roles.manage</code>. Removing it leaves one administrator who holds it, and the workspace requires two. Assign it to another Admin first, or <a href="index.html">review the 10 users</a>.</p>
+      </div>
+
+      <div class="note">
+        <span class="tag">Owner locked</span>
+        <p>The Owner column is read only. Owner always holds every permission and cannot be edited here, because a workspace without a full-access role is unrecoverable. Move ownership through Entra ID group <b>helm-owners</b>.</p>
+      </div>
+
+      <section class="tablewrap" id="matrix" style="overflow:visible">
+        <table class="matrix">
+          <caption class="sr">Permissions granted to each workspace role. Checked boxes grant the permission.</caption>
+          <thead>
+            <tr>
+              <th scope="col" style="text-align:left;padding-left:14px">Permission</th>
+              <th scope="col" class="role locked">Owner<span class="locknote">locked</span></th>
+              <th scope="col" class="role">Admin</th>
+              <th scope="col" class="role">Editor</th>
+              <th scope="col" class="role">Analyst</th>
+              <th scope="col" class="role">Viewer</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="grouphead"><th scope="colgroup" colspan="6">Content</th></tr>
+            <tr>
+              <th scope="row"><code>content.publish</code><small>Publish and unpublish pages and assets</small></th>
+              <td class="locked"><input type="checkbox" checked disabled aria-label="Owner: content.publish, locked"></td>
+              <td><input type="checkbox" checked aria-label="Admin: content.publish"></td>
+              <td><input type="checkbox" checked aria-label="Editor: content.publish"></td>
+              <td><input type="checkbox" aria-label="Analyst: content.publish"></td>
+              <td><input type="checkbox" aria-label="Viewer: content.publish"></td>
+            </tr>
+            <tr>
+              <th scope="row"><code>content.archive</code><small>Archive and restore content</small></th>
+              <td class="locked"><input type="checkbox" checked disabled aria-label="Owner: content.archive, locked"></td>
+              <td><input type="checkbox" checked aria-label="Admin: content.archive"></td>
+              <td><input type="checkbox" checked aria-label="Editor: content.archive"></td>
+              <td><input type="checkbox" aria-label="Analyst: content.archive"></td>
+              <td><input type="checkbox" aria-label="Viewer: content.archive"></td>
+            </tr>
+            <tr>
+              <th scope="row"><code>content.schedule</code><small>Queue content for a future release</small></th>
+              <td class="locked"><input type="checkbox" checked disabled aria-label="Owner: content.schedule, locked"></td>
+              <td><input type="checkbox" checked aria-label="Admin: content.schedule"></td>
+              <td><input type="checkbox" checked aria-label="Editor: content.schedule"></td>
+              <td><input type="checkbox" aria-label="Analyst: content.schedule"></td>
+              <td><input type="checkbox" aria-label="Viewer: content.schedule"></td>
+            </tr>
+
+            <tr class="grouphead"><th scope="colgroup" colspan="6">People</th></tr>
+            <tr>
+              <th scope="row"><code>users.read</code><small>See the user directory</small></th>
+              <td class="locked"><input type="checkbox" checked disabled aria-label="Owner: users.read, locked"></td>
+              <td><input type="checkbox" checked aria-label="Admin: users.read"></td>
+              <td><input type="checkbox" checked aria-label="Editor: users.read"></td>
+              <td><input type="checkbox" checked aria-label="Analyst: users.read"></td>
+              <td><input type="checkbox" checked aria-label="Viewer: users.read"></td>
+            </tr>
+            <tr>
+              <th scope="row"><code>users.invite</code><small>Send and resend invitations</small></th>
+              <td class="locked"><input type="checkbox" checked disabled aria-label="Owner: users.invite, locked"></td>
+              <td><input type="checkbox" checked aria-label="Admin: users.invite"></td>
+              <td><input type="checkbox" checked aria-label="Editor: users.invite"></td>
+              <td><input type="checkbox" aria-label="Analyst: users.invite"></td>
+              <td><input type="checkbox" aria-label="Viewer: users.invite"></td>
+            </tr>
+            <tr>
+              <th scope="row"><code>users.suspend</code><small>Suspend and reinstate accounts</small></th>
+              <td class="locked"><input type="checkbox" checked disabled aria-label="Owner: users.suspend, locked"></td>
+              <td><input type="checkbox" checked aria-label="Admin: users.suspend"></td>
+              <td><input type="checkbox" aria-label="Editor: users.suspend"></td>
+              <td><input type="checkbox" aria-label="Analyst: users.suspend"></td>
+              <td><input type="checkbox" aria-label="Viewer: users.suspend"></td>
+            </tr>
+            <tr>
+              <th scope="row"><code>roles.manage</code><small>Edit this permission matrix</small></th>
+              <td class="locked"><input type="checkbox" checked disabled aria-label="Owner: roles.manage, locked"></td>
+              <td><input type="checkbox" class="invalid" aria-invalid="true" aria-describedby="roles-err" aria-label="Admin: roles.manage">
+                <span class="errline" id="roles-err">Required</span></td>
+              <td><input type="checkbox" aria-label="Editor: roles.manage"></td>
+              <td><input type="checkbox" aria-label="Analyst: roles.manage"></td>
+              <td><input type="checkbox" aria-label="Viewer: roles.manage"></td>
+            </tr>
+
+            <tr class="grouphead"><th scope="colgroup" colspan="6">Workspace</th></tr>
+            <tr>
+              <th scope="row"><code>audit.read</code><small>Read the workspace audit log</small></th>
+              <td class="locked"><input type="checkbox" checked disabled aria-label="Owner: audit.read, locked"></td>
+              <td><input type="checkbox" checked aria-label="Admin: audit.read"></td>
+              <td><input type="checkbox" aria-label="Editor: audit.read"></td>
+              <td><input type="checkbox" checked aria-label="Analyst: audit.read"></td>
+              <td><input type="checkbox" aria-label="Viewer: audit.read"></td>
+            </tr>
+            <tr>
+              <th scope="row"><code>api.keys</code><small>Create and rotate API keys</small></th>
+              <td class="locked"><input type="checkbox" checked disabled aria-label="Owner: api.keys, locked"></td>
+              <td><input type="checkbox" checked aria-label="Admin: api.keys"></td>
+              <td><input type="checkbox" aria-label="Editor: api.keys"></td>
+              <td><input type="checkbox" aria-label="Analyst: api.keys"></td>
+              <td><input type="checkbox" aria-label="Viewer: api.keys"></td>
+            </tr>
+            <tr>
+              <th scope="row"><code>sso.configure</code><small>Change identity provider settings</small></th>
+              <td class="locked"><input type="checkbox" checked disabled aria-label="Owner: sso.configure, locked"></td>
+              <td><input type="checkbox" aria-label="Admin: sso.configure"></td>
+              <td><input type="checkbox" aria-label="Editor: sso.configure"></td>
+              <td><input type="checkbox" aria-label="Analyst: sso.configure"></td>
+              <td><input type="checkbox" aria-label="Viewer: sso.configure"></td>
+            </tr>
+            <tr>
+              <th scope="row"><code>exports.create</code><small>Export table data to CSV</small></th>
+              <td class="locked"><input type="checkbox" checked disabled aria-label="Owner: exports.create, locked"></td>
+              <td><input type="checkbox" checked aria-label="Admin: exports.create"></td>
+              <td><input type="checkbox" checked aria-label="Editor: exports.create"></td>
+              <td><input type="checkbox" checked aria-label="Analyst: exports.create"></td>
+              <td><input type="checkbox" aria-label="Viewer: exports.create"></td>
+            </tr>
+            <tr>
+              <th scope="row"><code>workspace.delete</code><small>Delete the workspace and all content</small></th>
+              <td class="locked"><input type="checkbox" checked disabled aria-label="Owner: workspace.delete, locked"></td>
+              <td><input type="checkbox" aria-label="Admin: workspace.delete"></td>
+              <td><input type="checkbox" aria-label="Editor: workspace.delete"></td>
+              <td><input type="checkbox" aria-label="Analyst: workspace.delete"></td>
+              <td><input type="checkbox" aria-label="Viewer: workspace.delete"></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="savebar">
+          <span class="state"><b>1 change</b> pending · last saved 12 Mar 2025, 09:14 by Amara Osei</span>
+          <div class="right">
+            <button class="btn" type="button">Discard</button>
+            <button class="btn primary" type="button" disabled aria-describedby="save-reason">Save changes</button>
+          </div>
+        </div>
+      </section>
+      <p class="hint" id="save-reason" style="margin-top:8px">Save is disabled until the validation error above is resolved. Discard reverts the pending change.</p>
+
+      <p class="footnote">
+        <span>Matrix version 18</span>
+        <span>Roles snapshot 12 Mar 2025, 09:14</span>
+        <a href="user.html">Review Priya Raman</a>
+        <a href="invites.html">Pending invitations</a>
+        <a href="index.html">All users</a>
+      </p>
+    </main>
+  </div>
+</body>
+</html>

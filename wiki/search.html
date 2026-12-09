@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search · Wireframe Docs</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="wordmark" href="index.html"><span aria-hidden="true">WD</span>Wireframe Docs</a>
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="index.html">Wireframe Docs</a>
+    <span class="gt" aria-hidden="true">&gt;</span>
+    <span>Search</span>
+  </nav>
+  <nav class="views" aria-label="Screens">
+    <a href="index.html">Home</a>
+    <a href="article.html">Release process</a>
+    <a href="search.html" aria-current="page">Search</a>
+    <a href="edit.html">Edit page</a>
+  </nav>
+</header>
+
+<div class="layout">
+
+  <nav class="tree" aria-label="Page tree">
+    <div class="group">
+      <h2>Product</h2>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="article.html">Release process</a></li>
+        <li><a href="article.html">Architecture overview</a></li>
+        <li><a href="article.html" class="unfinished">Import pipeline</a></li>
+        <li><a href="article.html">API reference</a></li>
+      </ul>
+    </div>
+    <div class="group">
+      <h2>Handbook</h2>
+      <ul>
+        <li><a href="article.html">Writing style</a></li>
+        <li><a href="article.html">Onboarding</a></li>
+        <li><a href="article.html">Meeting notes</a></li>
+        <li><a href="article.html">Expense policy</a></li>
+      </ul>
+    </div>
+    <p class="note">4 pages are still drafts.</p>
+  </nav>
+
+  <main class="main">
+
+    <h1>Search</h1>
+    <p class="meta"><span>9 pages indexed</span><span>Index rebuilt 11 Sep 2026, 22:00</span></p>
+
+    <form class="searchbar" role="search" action="search.html" method="get">
+      <label class="sr-only" for="search-q">Search all pages</label>
+      <input id="search-q" name="q" type="search" value="release">
+      <button class="btn" type="submit">Search</button>
+      <button class="btn btn-quiet" type="button">Clear</button>
+    </form>
+
+    <div class="filters">
+      <div class="field">
+        <label class="field-label" for="space">Space</label>
+        <select id="space">
+          <option selected>All spaces</option>
+          <option>Product</option>
+          <option>Handbook</option>
+          <option>Drafts</option>
+        </select>
+      </div>
+      <div class="field">
+        <label class="field-label" for="editor">Editor</label>
+        <select id="editor">
+          <option selected>Anyone</option>
+          <option>Ines Duarte</option>
+          <option>Dev Raman</option>
+          <option>Kofi Mensah</option>
+          <option>Nika Aslanova</option>
+          <option>Rae Whitfield</option>
+        </select>
+      </div>
+      <div class="field">
+        <label class="field-label" for="after">Updated after</label>
+        <input id="after" name="after" type="date" value="2026-08-01">
+      </div>
+      <div class="field">
+        <label class="field-label" for="order">Order</label>
+        <select id="order">
+          <option selected>Relevance</option>
+          <option>Newest first</option>
+          <option>Title A to Z</option>
+        </select>
+      </div>
+    </div>
+
+    <p class="count-line">4 results for &ldquo;release&rdquo; across 9 pages. Terms highlighted.</p>
+
+    <div class="result">
+      <h2><a href="article.html">Release <mark>process</mark></a></h2>
+      <p class="path">Product &gt; Release process</p>
+      <p>Every change that reaches production goes through the same six steps. The <mark>release</mark> window is 09:00 to 16:00 Helsinki time, Monday to Thursday, and Friday <mark>releases</mark> need a named owner until 19:00.</p>
+      <p class="meta" style="margin:8px 0 0"><span>Ines Duarte</span><span>11 Sep 2026</span></p>
+    </div>
+
+    <div class="result">
+      <h2><a href="article.html">Architecture overview</a></h2>
+      <p class="path">Product &gt; Architecture overview</p>
+      <p>The deploy pipeline is the only service allowed to write to the primary database during a <mark>release</mark>. The queue workers pause for the length of the migration, which is why the queue check comes before step 4 of the <mark>release</mark> process.</p>
+      <p class="meta" style="margin:8px 0 0"><span>Dev Raman</span><span>8 Sep 2026</span></p>
+    </div>
+
+    <div class="result">
+      <h2><a href="article.html">Import pipeline</a></h2>
+      <p class="path">Product &gt; Import pipeline</p>
+      <p>Halberd ships two archives a week. Each <mark>release</mark> of the importer has to be checked against both formats before the customer sees it, so this page is linked from the <mark>release</mark> checklist.</p>
+      <p class="meta" style="margin:8px 0 0"><span>Kofi Mensah</span><span>9 Sep 2026</span><span>Draft</span></p>
+    </div>
+
+    <div class="result">
+      <h2><a href="article.html">Writing style</a></h2>
+      <p class="path">Handbook &gt; Writing style</p>
+      <p><mark>Release</mark> notes are written in the past tense and name the customer who reported the problem. No version number appears in the first sentence.</p>
+      <p class="meta" style="margin:8px 0 0"><span>Nika Aslanova</span><span>4 Sep 2026</span></p>
+    </div>
+
+    <div class="empty-state" style="margin-top:26px">
+      <h2>No results for &ldquo;cellar label sizes&rdquo;</h2>
+      <p>That phrase does not appear on any of the 9 pages. Nothing is hidden from this search: drafts are included.</p>
+      <ul>
+        <li>Try fewer words: <a href="article.html">label</a>, <a href="article.html">sizes</a>.</li>
+        <li>Check the space filter. Product and Handbook are both included by default.</li>
+        <li>If the page should exist, <a href="edit.html">start it</a> and tell Ines Duarte.</li>
+      </ul>
+      <div class="actions" style="margin-bottom:0">
+        <button class="btn btn-quiet" type="button">Search the archive</button>
+        <button class="btn btn-quiet" type="button">Ask in the docs channel</button>
+      </div>
+    </div>
+
+    <div class="actions" style="margin-top:24px">
+      <button class="btn btn-quiet" type="button" disabled title="You are on the only page of results">Previous</button>
+      <span class="mono" style="color:#666">Page 1 of 1</span>
+      <button class="btn btn-quiet" type="button" disabled title="You are on the only page of results">Next</button>
+    </div>
+
+  </main>
+
+</div>
+
+<footer class="footer">
+  <span>Wireframe Docs · search index</span>
+  <a href="index.html">Back to home</a>
+  <a href="article.html">Release process</a>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edit page · Release process · Wireframe Docs</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="wordmark" href="index.html"><span aria-hidden="true">WD</span>Wireframe Docs</a>
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="index.html">Wireframe Docs</a>
+    <span class="gt" aria-hidden="true">&gt;</span>
+    <span>Product</span>
+    <span class="gt" aria-hidden="true">&gt;</span>
+    <a href="article.html">Release process</a>
+    <span class="gt" aria-hidden="true">&gt;</span>
+    <span>Edit</span>
+  </nav>
+  <nav class="views" aria-label="Screens">
+    <a href="index.html">Home</a>
+    <a href="article.html">Release process</a>
+    <a href="search.html">Search</a>
+    <a href="edit.html" aria-current="page">Edit page</a>
+  </nav>
+</header>
+
+<div class="layout">
+
+  <nav class="tree" aria-label="Page tree">
+    <div class="group">
+      <h2>Product</h2>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="article.html">Release process</a></li>
+        <li><a href="article.html">Architecture overview</a></li>
+        <li><a href="article.html" class="unfinished">Import pipeline</a></li>
+        <li><a href="article.html">API reference</a></li>
+      </ul>
+    </div>
+    <div class="group">
+      <h2>Handbook</h2>
+      <ul>
+        <li><a href="article.html">Writing style</a></li>
+        <li><a href="article.html">Onboarding</a></li>
+        <li><a href="article.html">Meeting notes</a></li>
+        <li><a href="article.html">Expense policy</a></li>
+      </ul>
+    </div>
+    <p class="note">4 pages are still drafts.</p>
+  </nav>
+
+  <main class="main">
+
+    <h1>Edit page</h1>
+    <p class="meta">
+      <span>Release process</span>
+      <span>Product</span>
+      <span>Draft saved 2 minutes ago</span>
+    </p>
+
+    <div class="conflict" role="alert">
+      <h2>Ines Duarte saved this page 4 minutes ago</h2>
+      <p>You both edited the section <code>rollback</code>. Your draft has 68 words more than hers. Nothing has been overwritten: pick one of the three options below, or copy your text somewhere else first.</p>
+      <div class="actions" style="margin:0">
+        <button class="btn" type="button">Compare versions</button>
+        <button class="btn btn-quiet" type="button">Keep my draft</button>
+        <button class="btn btn-quiet" type="button">Discard my draft</button>
+      </div>
+    </div>
+
+    <div class="field">
+      <label class="field-label" for="page-title">Title</label>
+      <input class="title-input" id="page-title" name="title" type="text" value="Release process">
+    </div>
+
+    <div class="field" style="max-width:460px">
+      <label class="field-label" for="page-space">Space</label>
+      <select id="page-space" name="space" aria-invalid="true" aria-describedby="space-error">
+        <option selected>Product</option>
+        <option>Handbook</option>
+        <option>Drafts</option>
+      </select>
+      <p class="error-note" id="space-error">
+        <span class="mark" aria-hidden="true">!</span>
+        Publishing into Product needs an owner for the page. You are an editor here, so save as a draft or move the page to Handbook.
+      </p>
+    </div>
+
+    <div class="field">
+      <label class="field-label" for="page-body">Body</label>
+      <div class="editor-toolbar" role="toolbar" aria-label="Formatting">
+        <button type="button" aria-label="Bold">B</button>
+        <button type="button" aria-label="Italic">I</button>
+        <button type="button" aria-label="Insert link">Link</button>
+        <button type="button" aria-label="Insert code">Code</button>
+        <button type="button" aria-label="Insert table">Table</button>
+        <button type="button" aria-label="Insert heading">H2</button>
+        <button type="button" aria-label="Mark as unfinished">Draft mark</button>
+      </div>
+      <textarea class="editor-body" id="page-body" name="body" rows="18">Every change that reaches production goes through the same six steps.
+
+## Before you start
+
+You need push access to the release branch and a green build on the commit you picked. The deploy window is 09:00 to 16:00 Helsinki time, Monday to Thursday.
+
+## Cut a release candidate
+
+Tag the merge commit, never the branch tip. The tag format is v4.8.0-rc1.
+
+## Run the checks
+
+The checks run on build-2, not on your laptop, because two of them need the production read replica.
+
+## Rollback drill
+
+DRAFT. Only the first two steps are written down. The snapshot restore and the queue drain have not been tested since the primary moved in June.</textarea>
+      <p class="draft-note">Markdown. Two spaces at the end of a line break the line; a single hash makes a heading.</p>
+    </div>
+
+    <div class="actions">
+      <button class="btn" type="button" id="preview-toggle" aria-expanded="false">Preview</button>
+      <button class="btn" type="button">Save draft</button>
+      <button class="btn" type="button" disabled title="Publishing needs an owner for the Product space">Publish</button>
+      <a class="btn btn-quiet" href="article.html">Cancel</a>
+      <span class="mono" style="color:#666; margin-left:8px">Unsaved changes in 2 sections</span>
+    </div>
+
+    <div class="preview-panel" id="preview-panel" hidden>
+      <p class="field-label">Preview</p>
+      <div id="preview-body"></div>
+    </div>
+
+  </main>
+
+</div>
+
+<footer class="footer">
+  <span>Wireframe Docs · editing Release process</span>
+  <span>Draft v12</span>
+  <a href="index.html">Back to home</a>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>

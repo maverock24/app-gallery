@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two-factor verification · Halo Account</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="orb orb-a" aria-hidden="true"></div>
+<div class="orb orb-c" aria-hidden="true"></div>
+<div class="orb orb-d" aria-hidden="true"></div>
+
+<main class="auth">
+  <div class="brandline">
+    <span class="mark" role="img" aria-label="Halo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="2.2"/>
+        <circle cx="12" cy="12" r="2.4" fill="currentColor"/>
+      </svg>
+    </span>
+    <span class="brandname">Halo<span>Account</span></span>
+  </div>
+
+  <section class="auth-card" aria-labelledby="verify-title">
+    <p class="mono" style="margin:0 0 10px; font-size:10px; letter-spacing:.18em; color:#8e97bd;">STEP 2 OF 2 · NORTHLIGHT STUDIO</p>
+    <h1 id="verify-title">Enter your two-factor code</h1>
+    <p class="lede">Open the authenticator app for <strong>emil.karhu@northlight.studio</strong> and enter the six digits shown. The code rotates every 30 seconds.</p>
+
+    <form action="profile.html" method="get" novalidate>
+      <fieldset style="border:0; padding:0; margin:0 0 4px;">
+        <legend class="sr-only">Six digit verification code</legend>
+        <div class="digits">
+          <input id="d1" name="d1" inputmode="numeric" autocomplete="one-time-code" maxlength="1" aria-label="Digit 1" aria-invalid="true" aria-describedby="code-error" autofocus>
+          <input id="d2" name="d2" inputmode="numeric" maxlength="1" aria-label="Digit 2" aria-invalid="true" aria-describedby="code-error">
+          <input id="d3" name="d3" inputmode="numeric" maxlength="1" aria-label="Digit 3" aria-invalid="true" aria-describedby="code-error">
+          <input id="d4" name="d4" inputmode="numeric" maxlength="1" aria-label="Digit 4" aria-invalid="true" aria-describedby="code-error">
+          <input id="d5" name="d5" inputmode="numeric" maxlength="1" aria-label="Digit 5" aria-invalid="true" aria-describedby="code-error">
+          <input id="d6" name="d6" inputmode="numeric" maxlength="1" aria-label="Digit 6" aria-invalid="true" aria-describedby="code-error">
+        </div>
+        <p class="err" id="code-error">
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M8 4.4v4.4M8 11.4v.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          That code expired. A fresh one is on its way, or use your recovery code below.
+        </p>
+      </fieldset>
+
+      <div class="row-split" style="margin:16px 0 18px;">
+        <label class="check"><input type="checkbox" name="trust" checked> Trust this browser for 30 days</label>
+        <button class="btn btn-quiet btn-sm" type="button" id="resend" disabled>Resend code in 0:30</button>
+      </div>
+
+      <button class="btn btn-primary btn-block" type="submit">Verify and continue</button>
+
+      <div class="recovery" id="recovery" hidden>
+        <div class="field">
+          <label for="recovery-code">Recovery code</label>
+          <input id="recovery-code" name="recovery-code" class="mono" placeholder="halo-4f2c-9b17" aria-describedby="recovery-hint">
+          <p class="hint" id="recovery-hint">One of the ten single-use codes you saved when two-factor was enabled. Dashes are optional.</p>
+        </div>
+        <button class="btn btn-ghost btn-block" type="submit">Use recovery code</button>
+      </div>
+
+      <button class="btn btn-quiet btn-block" type="button" id="recovery-toggle" aria-expanded="false" aria-controls="recovery" style="margin-top:6px;">
+        Use a recovery code instead
+      </button>
+    </form>
+
+    <p class="auth-foot">
+      <a href="signin.html">Back to sign in</a> · Trouble signing in? Ask an admin of Northlight Studio to reset your second factor.
+    </p>
+  </section>
+
+  <nav class="screen-nav" aria-label="Account screens">
+    <a href="signin.html">Sign in</a>
+    <a href="verify.html" aria-current="page">Two-factor</a>
+    <a href="profile.html">Profile</a>
+    <a href="security.html">Security</a>
+    <a href="notifications.html">Notifications</a>
+    <a href="billing.html">Billing</a>
+  </nav>
+
+  <p class="mono" style="margin:22px 0 0; font-size:10px; color:#6a739a; letter-spacing:.14em;">
+    AUTHENTICATOR · TOTP-SHA1 · ISSUED 19 MAR 2025 09:41 EET
+  </p>
+</main>
+<script src="app.js" defer></script>
+</body>
+</html>

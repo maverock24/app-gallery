@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browse · Cellar Files</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <aside class="sidebar">
+    <a class="brand" href="index.html">
+      <span class="mark" aria-hidden="true"></span>
+      <span>Cellar Files<small>Cellar Studio, 6 members</small></span>
+    </a>
+
+    <nav class="tree" aria-label="Folders">
+      <h2>Folders</h2>
+      <ul>
+        <li><a href="index.html"><span class="caret" aria-hidden="true">&#9660;</span><span class="mini-folder" aria-hidden="true"></span>Cellar Studio</a></li>
+        <li class="sub"><a href="index.html?folder=autumn-campaign" aria-current="page"><span class="pad" aria-hidden="true"></span><span class="mini-folder" aria-hidden="true"></span>Autumn campaign<span class="count">13</span></a></li>
+        <li class="sub"><a href="index.html?folder=harvest-2026"><span class="pad" aria-hidden="true"></span><span class="mini-folder" aria-hidden="true"></span>Harvest 2026<span class="count">14</span></a></li>
+        <li class="sub"><a href="index.html?folder=labels"><span class="pad" aria-hidden="true"></span><span class="mini-folder" aria-hidden="true"></span>Labels<span class="count">8</span></a></li>
+        <li class="sub"><a href="index.html?folder=barrel-room"><span class="pad" aria-hidden="true"></span><span class="mini-folder" aria-hidden="true"></span>Barrel room<span class="count">22</span></a></li>
+        <li><a href="index.html?folder=contracts-2026"><span class="caret" aria-hidden="true">&#9654;</span><span class="mini-folder" aria-hidden="true"></span>Contracts 2026<span class="count">6</span></a></li>
+        <li><a href="index.html?folder=photography"><span class="caret" aria-hidden="true">&#9654;</span><span class="mini-folder" aria-hidden="true"></span>Photography<span class="count">31</span></a></li>
+        <li><a href="index.html?folder=brand-kit"><span class="caret" aria-hidden="true">&#9654;</span><span class="mini-folder" aria-hidden="true"></span>Brand kit<span class="count">9</span></a></li>
+        <li><a href="index.html?folder=archive"><span class="caret" aria-hidden="true">&#9654;</span><span class="mini-folder" aria-hidden="true"></span>Archive<span class="count">104</span></a></li>
+        <li><a href="index.html?folder=trash"><span class="pad" aria-hidden="true"></span><span class="mini-folder" aria-hidden="true"></span>Trash<span class="count">0</span></a></li>
+      </ul>
+    </nav>
+
+    <nav class="tree" aria-label="Screens">
+      <h2>Screens</h2>
+      <ul>
+        <li><a href="index.html" aria-current="page"><span class="pad" aria-hidden="true"></span>Browse</a></li>
+        <li><a href="file.html"><span class="pad" aria-hidden="true"></span>File detail</a></li>
+        <li><a href="sharing.html"><span class="pad" aria-hidden="true"></span>Sharing</a></li>
+        <li><a href="upload.html"><span class="pad" aria-hidden="true"></span>Upload</a></li>
+      </ul>
+    </nav>
+
+    <div class="storage">
+      <h2>Storage</h2>
+      <div class="meter" role="img" aria-label="42.8 of 50 gigabytes used, 86 percent">
+        <span style="width:86%"></span>
+      </div>
+      <p>42.8 GB of 50 GB used. 7.2 GB left on the Cellar plan.</p>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="index.html">Cellar Studio</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <span class="here">Autumn campaign</span>
+    </nav>
+
+    <div class="toolbar">
+      <button class="btn btn-solid" type="button">New folder</button>
+      <a class="btn" href="upload.html">Upload files</a>
+      <label class="sr-only" for="sort">Sort files by</label>
+      <select id="sort" style="width:auto;padding:8px 28px 8px 10px;border:0;border-radius:8px;background:#f4efe8;box-shadow:inset 0 1px 2px rgba(0,0,0,.14);font:13px ui-sans-serif;color:#33302c">
+        <option>Last modified</option>
+        <option>Name</option>
+        <option>Size</option>
+        <option>Owner</option>
+      </select>
+      <div class="spacer"></div>
+      <div class="seg" role="group" aria-label="View mode">
+        <button type="button" data-view="grid" aria-pressed="true">Grid</button>
+        <button type="button" data-view="list" aria-pressed="false">List</button>
+      </div>
+      <a class="btn" href="sharing.html">Share</a>
+    </div>
+
+    <div class="selection">
+      <strong>2 selected</strong>
+      <span class="muted">2.5 MB</span>
+      <span class="dot" aria-hidden="true"></span>
+      <button class="btn btn-sm" type="button">Move</button>
+      <button class="btn btn-sm" type="button">Download</button>
+      <button class="btn btn-sm" type="button" disabled title="Compression is not included on the Cellar plan">Compress</button>
+      <span class="spacer"></span>
+      <button class="btn btn-sm btn-ghost" type="button">Clear</button>
+    </div>
+
+    <div class="layout-2">
+      <section class="pane" aria-labelledby="pane-heading">
+        <div class="pane-head">
+          <h1 id="pane-heading">Autumn campaign</h1>
+          <span class="sum">4 folders, 9 files · 77.8 MB</span>
+        </div>
+
+        <div class="grid">
+
+          <a class="tile" href="index.html?folder=harvest-2026">
+            <span class="folder-icon" aria-hidden="true"></span>
+            <span class="name">Harvest 2026</span>
+            <span class="meta">14 items · 11 Sep</span>
+            <span class="who"><span class="ava" aria-hidden="true">ID</span>Ines Duarte</span>
+          </a>
+
+          <a class="tile" href="index.html?folder=labels">
+            <span class="folder-icon" aria-hidden="true"></span>
+            <span class="name">Labels</span>
+            <span class="meta">8 items · 11 Sep</span>
+            <span class="who"><span class="ava" aria-hidden="true">NA</span>Nika Aslanova</span>
+          </a>
+
+          <a class="tile" href="index.html?folder=press-kit">
+            <span class="folder-icon" aria-hidden="true"></span>
+            <span class="name">Press kit</span>
+            <span class="meta">5 items · 10 Sep</span>
+            <span class="who"><span class="ava" aria-hidden="true">RW</span>Rae Whitfield</span>
+          </a>
+
+          <a class="tile" href="index.html?folder=barrel-room">
+            <span class="folder-icon" aria-hidden="true"></span>
+            <span class="name">Barrel room</span>
+            <span class="meta">22 items · 8 Sep</span>
+            <span class="who"><span class="ava" aria-hidden="true">TF</span>Tomás Ferreira</span>
+          </a>
+
+          <a class="tile is-selected" href="file.html">
+            <span class="tick" aria-hidden="true">&#10003;</span>
+            <span class="file-icon pdf" aria-hidden="true"></span>
+            <span class="name">Harvest-brief-v4.pdf</span>
+            <span class="meta">2.4 MB · 12 Sep 2026</span>
+            <span class="who"><span class="ava" aria-hidden="true">ID</span>Ines Duarte</span>
+          </a>
+
+          <a class="tile" href="file.html">
+            <span class="file-icon ai" aria-hidden="true"></span>
+            <span class="name">Cellar-label-final.ai</span>
+            <span class="meta">18.7 MB · 11 Sep 2026</span>
+            <span class="who"><span class="ava" aria-hidden="true">NA</span>Nika Aslanova</span>
+          </a>
+
+          <a class="tile is-selected" href="file.html">
+            <span class="tick" aria-hidden="true">&#10003;</span>
+            <span class="file-icon doc" aria-hidden="true"></span>
+            <span class="name">Tasting-notes.docx</span>
+            <span class="meta">96 KB · 9 Sep 2026</span>
+            <span class="who"><span class="ava" aria-hidden="true">KM</span>Kofi Mensah</span>
+          </a>
+
+          <a class="tile" href="file.html">
+            <span class="file-icon jpg" aria-hidden="true"></span>
+            <span class="name">Barrel-room-04.jpg</span>
+            <span class="meta">6.1 MB · 8 Sep 2026</span>
+            <span class="who"><span class="ava" aria-hidden="true">TF</span>Tomás Ferreira</span>
+          </a>
+
+          <a class="tile" href="file.html">
+            <span class="file-icon xls" aria-hidden="true"></span>
+            <span class="name">Price-list-Q4.xlsx</span>
+            <span class="meta">412 KB · 5 Sep 2026</span>
+            <span class="who"><span class="ava" aria-hidden="true">RW</span>Rae Whitfield</span>
+          </a>
+
+          <a class="tile" href="file.html">
+            <span class="file-icon svg" aria-hidden="true"></span>
+            <span class="name">Cellar-map.svg</span>
+            <span class="meta">38 KB · 3 Sep 2026</span>
+            <span class="who"><span class="ava" aria-hidden="true">TF</span>Tomás Ferreira</span>
+          </a>
+
+          <a class="tile" href="file.html">
+            <span class="file-icon jpg" aria-hidden="true"></span>
+            <span class="name">Barrel-room-01.jpg</span>
+            <span class="meta">5.8 MB · 2 Sep 2026</span>
+            <span class="who"><span class="ava" aria-hidden="true">TF</span>Tomás Ferreira</span>
+          </a>
+
+          <a class="tile" href="file.html">
+            <span class="file-icon zip" aria-hidden="true"></span>
+            <span class="name">Press-kit.zip</span>
+            <span class="meta">44.2 MB · 1 Sep 2026</span>
+            <span class="who"><span class="ava" aria-hidden="true">ID</span>Ines Duarte</span>
+          </a>
+
+          <a class="tile" href="file.html">
+            <span class="file-icon txt" aria-hidden="true"></span>
+            <span class="name">Export-notes.txt</span>
+            <span class="meta">12 KB · 30 Aug 2026</span>
+            <span class="who"><span class="ava" aria-hidden="true">KM</span>Kofi Mensah</span>
+          </a>
+
+        </div>
+
+        <div class="list-view">
+          <table class="files">
+            <caption class="sr-only">Autumn campaign contents</caption>
+            <thead>
+              <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Owner</th>
+                <th scope="col">Size</th>
+                <th scope="col">Modified</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><a href="index.html?folder=harvest-2026">Harvest 2026</a></td><td>Ines Duarte</td><td>14 items</td><td>11 Sep 2026</td></tr>
+              <tr><td><a href="index.html?folder=labels">Labels</a></td><td>Nika Aslanova</td><td>8 items</td><td>11 Sep 2026</td></tr>
+              <tr><td><a href="index.html?folder=press-kit">Press kit</a></td><td>Rae Whitfield</td><td>5 items</td><td>10 Sep 2026</td></tr>
+              <tr><td><a href="index.html?folder=barrel-room">Barrel room</a></td><td>Tomás Ferreira</td><td>22 items</td><td>8 Sep 2026</td></tr>
+              <tr><td><a href="file.html">Harvest-brief-v4.pdf</a></td><td>Ines Duarte</td><td>2.4 MB</td><td>12 Sep 2026</td></tr>
+              <tr><td><a href="file.html">Cellar-label-final.ai</a></td><td>Nika Aslanova</td><td>18.7 MB</td><td>11 Sep 2026</td></tr>
+              <tr><td><a href="file.html">Tasting-notes.docx</a></td><td>Kofi Mensah</td><td>96 KB</td><td>9 Sep 2026</td></tr>
+              <tr><td><a href="file.html">Barrel-room-04.jpg</a></td><td>Tomás Ferreira</td><td>6.1 MB</td><td>8 Sep 2026</td></tr>
+              <tr><td><a href="file.html">Price-list-Q4.xlsx</a></td><td>Rae Whitfield</td><td>412 KB</td><td>5 Sep 2026</td></tr>
+              <tr><td><a href="file.html">Cellar-map.svg</a></td><td>Tomás Ferreira</td><td>38 KB</td><td>3 Sep 2026</td></tr>
+              <tr><td><a href="file.html">Barrel-room-01.jpg</a></td><td>Tomás Ferreira</td><td>5.8 MB</td><td>2 Sep 2026</td></tr>
+              <tr><td><a href="file.html">Press-kit.zip</a></td><td>Ines Duarte</td><td>44.2 MB</td><td>1 Sep 2026</td></tr>
+              <tr><td><a href="file.html">Export-notes.txt</a></td><td>Kofi Mensah</td><td>12 KB</td><td>30 Aug 2026</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div>
+        <section class="card" aria-labelledby="recent-heading">
+          <h2 id="recent-heading">Recently opened</h2>
+          <div class="row"><span class="file-icon pdf" aria-hidden="true" style="width:16px;height:19px;margin:0"></span><a href="file.html">Harvest-brief-v4.pdf</a><span class="tail">2h ago</span></div>
+          <div class="row"><span class="file-icon ai" aria-hidden="true" style="width:16px;height:19px;margin:0"></span><a href="file.html">Cellar-label-final.ai</a><span class="tail">yesterday</span></div>
+          <div class="row"><span class="file-icon xls" aria-hidden="true" style="width:16px;height:19px;margin:0"></span><a href="file.html">Price-list-Q4.xlsx</a><span class="tail">4 Sep</span></div>
+        </section>
+
+        <section class="card" aria-labelledby="deleted-heading">
+          <h2 id="deleted-heading">Recently deleted</h2>
+          <div class="empty">
+            <strong>Nothing here</strong>
+            Deleted files stay for 30 days. Nothing has been removed from Autumn campaign since 4 September.
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="members-heading">
+          <h2 id="members-heading">Who can open this folder</h2>
+          <div class="row"><span class="ava" aria-hidden="true">ID</span>Ines Duarte<span class="tail">Owner</span></div>
+          <div class="row"><span class="ava" aria-hidden="true">NA</span>Nika Aslanova<span class="tail">Editor</span></div>
+          <div class="row"><span class="ava" aria-hidden="true">KM</span>Kofi Mensah<span class="tail">Viewer</span></div>
+          <div class="row"><a href="sharing.html">Manage access</a></div>
+        </section>
+      </div>
+    </div>
+
+  </main>
+
+</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>

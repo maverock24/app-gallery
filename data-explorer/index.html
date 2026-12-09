@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tessera Explorer — Datasets</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="appbar">
+  <span class="mark" role="img" aria-label="Tessera">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" aria-hidden="true">
+      <path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/>
+    </svg>
+  </span>
+  <h1>Tessera Explorer <span class="sub">warehouse · eu-west-1 · signed in as Priya Raman</span></h1>
+  <span class="grow"></span>
+  <button class="icon-btn" type="button" aria-label="Search all datasets">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+  </button>
+  <button class="icon-btn" type="button" aria-label="Keyboard shortcuts">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .9-1 1.6v.4"/><path d="M12 17h.01"/></svg>
+  </button>
+  <button class="avatar" type="button" aria-label="Account menu for Priya Raman">PR</button>
+</header>
+
+<div class="body">
+  <nav class="drawer" aria-label="Explorer sections">
+    <h2>Explore</h2>
+    <a class="navitem" href="index.html" aria-current="page">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg>
+      <span>Datasets</span>
+    </a>
+    <a class="navitem" href="explore.html">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M4 10h16M9 10v9"/></svg>
+      <span>Explore table</span>
+    </a>
+    <a class="navitem" href="column.html">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 20V10M12 20V4M18 20v-7"/></svg>
+      <span>Column profile</span>
+    </a>
+    <a class="navitem" href="query.html">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 8l-3 4 3 4M17 8l3 4-3 4M14 5l-4 14"/></svg>
+      <span>Query builder</span>
+    </a>
+
+    <div class="divider"></div>
+    <h2>Catalogue</h2>
+    <div class="rail-stats">
+      <div><span>datasets</span><b>6</b></div>
+      <div><span>total rows</span><b>28,756,394</b></div>
+      <div><span>warehouse size</span><b>10.8 GB</b></div>
+      <div><span>stale</span><b>1</b></div>
+    </div>
+    <div class="divider"></div>
+    <p class="note">Refresh runs on a 15 minute timer. Stale datasets keep serving reads but their freshness SLA has lapsed.</p>
+  </nav>
+
+  <main>
+    <div class="pagehead">
+      <div>
+        <h2>Datasets</h2>
+        <p>Six tables across warehouse, mart and staging. Row counts are from the last completed catalog sync at 09:44.</p>
+      </div>
+      <div class="chiprow">
+        <button class="btn" type="button">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/></svg>
+          Refresh catalogue
+        </button>
+        <button class="btn text" type="button" aria-label="Open catalogue settings">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M18.4 5.6l-1.8 1.8M7.4 16.6l-1.8 1.8"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <div class="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5f5f66" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        <label for="ds-search" class="field-label" style="position:absolute;left:-9999px">Search datasets</label>
+        <input id="ds-search" type="search" placeholder="Search by name, owner or tag">
+        <span class="mono" style="color:#8e8d95">6 of 6</span>
+      </div>
+      <div class="chiprow" role="group" aria-label="Filter datasets">
+        <button class="chip" type="button" aria-pressed="true">All</button>
+        <button class="chip" type="button" aria-pressed="false">Favourites</button>
+        <button class="chip" type="button" aria-pressed="false">Stale</button>
+        <button class="chip" type="button" aria-pressed="false">Landing</button>
+        <button class="chip" type="button" aria-pressed="false">PII tagged</button>
+      </div>
+      <span class="grow"></span>
+      <details class="menu">
+        <summary>Sort: freshness
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="panel">
+          <h4>Sort datasets</h4>
+          <label class="opt"><input type="radio" name="sort" checked> Freshness<span class="n">default</span></label>
+          <label class="opt"><input type="radio" name="sort"> Row count</label>
+          <label class="opt"><input type="radio" name="sort"> Name</label>
+          <label class="opt"><input type="radio" name="sort"> Owner</label>
+        </div>
+      </details>
+    </div>
+
+    <div class="grid-cards">
+      <article class="card hoverable">
+        <p class="kicker">warehouse</p>
+        <h3>card_transactions_v3</h3>
+        <div class="chiprow" style="margin-top:8px">
+          <span class="chip-sm ok">healthy</span>
+          <span class="chip-sm neutral">partitioned · posted_at</span>
+        </div>
+        <div class="meta">
+          <span>rows <span class="v">4,812,640</span></span>
+          <span>columns <span class="v">9</span></span>
+          <span><span class="v">1.9 GB</span></span>
+        </div>
+        <div class="meta">
+          <span>owner <span class="v">Priya Raman</span></span>
+          <span>updated <span class="v">12 min ago</span></span>
+        </div>
+        <div class="card-foot">
+          <a class="btn filled btn-sm" href="explore.html">Explore</a>
+          <a class="btn text btn-sm" href="column.html">Profile</a>
+          <span class="grow"></span>
+          <button class="icon-square" type="button" aria-label="Add card_transactions_v3 to favourites" aria-pressed="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 4l2.4 5.1 5.6.7-4.1 3.9 1.1 5.5L12 16.4 7 19.2l1.1-5.5L4 9.8l5.6-.7z"/></svg>
+          </button>
+        </div>
+      </article>
+
+      <article class="card hoverable">
+        <p class="kicker">warehouse</p>
+        <h3>customer_profiles</h3>
+        <div class="chiprow" style="margin-top:8px">
+          <span class="chip-sm ok">healthy</span>
+          <span class="chip-sm info">PII tagged</span>
+        </div>
+        <div class="meta">
+          <span>rows <span class="v">928,411</span></span>
+          <span>columns <span class="v">14</span></span>
+          <span><span class="v">412 MB</span></span>
+        </div>
+        <div class="meta">
+          <span>owner <span class="v">Tomás Oliveira</span></span>
+          <span>updated <span class="v">1 hour ago</span></span>
+        </div>
+        <div class="card-foot">
+          <a class="btn filled btn-sm" href="explore.html">Explore</a>
+          <a class="btn text btn-sm" href="column.html">Profile</a>
+          <span class="grow"></span>
+          <button class="icon-square" type="button" aria-label="Add customer_profiles to favourites" aria-pressed="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 4l2.4 5.1 5.6.7-4.1 3.9 1.1 5.5L12 16.4 7 19.2l1.1-5.5L4 9.8l5.6-.7z"/></svg>
+          </button>
+        </div>
+      </article>
+
+      <article class="card hoverable">
+        <p class="kicker">staging</p>
+        <h3>web_events_raw</h3>
+        <div class="chiprow" style="margin-top:8px">
+          <span class="chip-sm warn"><span class="dot" style="width:6px;height:6px;border-radius:50%;background:#f9a825;display:inline-block"></span> syncing</span>
+          <span class="chip-sm warn">schema drift</span>
+        </div>
+        <div class="meta">
+          <span>rows <span class="v">22,904,118</span></span>
+          <span>columns <span class="v">21</span></span>
+          <span><span class="v">8.4 GB</span></span>
+        </div>
+        <div class="meta">
+          <span>owner <span class="v">Jonas Weiss</span></span>
+          <span>updated <span class="v">4 min ago</span></span>
+        </div>
+        <div class="card-foot">
+          <a class="btn filled btn-sm" href="explore.html">Explore</a>
+          <a class="btn text btn-sm" href="column.html">Profile</a>
+          <span class="grow"></span>
+          <button class="icon-square" type="button" aria-label="Add web_events_raw to favourites" aria-pressed="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 4l2.4 5.1 5.6.7-4.1 3.9 1.1 5.5L12 16.4 7 19.2l1.1-5.5L4 9.8l5.6-.7z"/></svg>
+          </button>
+        </div>
+      </article>
+
+      <article class="card hoverable">
+        <p class="kicker">mart</p>
+        <h3>monthly_revenue</h3>
+        <div class="chiprow" style="margin-top:8px">
+          <span class="chip-sm ok">healthy</span>
+          <span class="chip-sm neutral">materialised view</span>
+        </div>
+        <div class="meta">
+          <span>rows <span class="v">61,776</span></span>
+          <span>columns <span class="v">6</span></span>
+          <span><span class="v">24 MB</span></span>
+        </div>
+        <div class="meta">
+          <span>owner <span class="v">Aino Virtanen</span></span>
+          <span>updated <span class="v">2 days ago</span></span>
+        </div>
+        <div class="card-foot">
+          <a class="btn filled btn-sm" href="explore.html">Explore</a>
+          <a class="btn text btn-sm" href="column.html">Profile</a>
+          <span class="grow"></span>
+          <button class="icon-square" type="button" aria-label="Add monthly_revenue to favourites" aria-pressed="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 4l2.4 5.1 5.6.7-4.1 3.9 1.1 5.5L12 16.4 7 19.2l1.1-5.5L4 9.8l5.6-.7z"/></svg>
+          </button>
+        </div>
+      </article>
+
+      <article class="card hoverable stale-wash">
+        <p class="kicker">warehouse</p>
+        <h3>product_catalog</h3>
+        <div class="chiprow" style="margin-top:8px">
+          <span class="chip-sm warn">stale · 3 days</span>
+          <span class="chip-sm neutral">SLA 24 h</span>
+        </div>
+        <div class="meta">
+          <span>rows <span class="v">48,209</span></span>
+          <span>columns <span class="v">11</span></span>
+          <span><span class="v">96 MB</span></span>
+        </div>
+        <div class="meta">
+          <span>owner <span class="v">Aino Virtanen</span></span>
+          <span>updated <span class="v">3 days ago</span></span>
+        </div>
+        <div class="card-foot">
+          <a class="btn filled btn-sm" href="explore.html">Explore</a>
+          <a class="btn text btn-sm" href="column.html">Profile</a>
+          <span class="grow"></span>
+          <button class="icon-square" type="button" aria-label="Add product_catalog to favourites" aria-pressed="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 4l2.4 5.1 5.6.7-4.1 3.9 1.1 5.5L12 16.4 7 19.2l1.1-5.5L4 9.8l5.6-.7z"/></svg>
+          </button>
+        </div>
+      </article>
+
+      <article class="card hoverable">
+        <p class="kicker">warehouse</p>
+        <h3>store_locations</h3>
+        <div class="chiprow" style="margin-top:8px">
+          <span class="chip-sm ok">healthy</span>
+          <span class="chip-sm neutral">reference</span>
+        </div>
+        <div class="meta">
+          <span>rows <span class="v">1,240</span></span>
+          <span>columns <span class="v">7</span></span>
+          <span><span class="v">2 MB</span></span>
+        </div>
+        <div class="meta">
+          <span>owner <span class="v">Priya Raman</span></span>
+          <span>updated <span class="v">6 hours ago</span></span>
+        </div>
+        <div class="card-foot">
+          <a class="btn filled btn-sm" href="explore.html">Explore</a>
+          <a class="btn text btn-sm" href="column.html">Profile</a>
+          <span class="grow"></span>
+          <button class="icon-square" type="button" aria-label="Add store_locations to favourites" aria-pressed="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 4l2.4 5.1 5.6.7-4.1 3.9 1.1 5.5L12 16.4 7 19.2l1.1-5.5L4 9.8l5.6-.7z"/></svg>
+          </button>
+        </div>
+      </article>
+    </div>
+
+    <div class="two-up" style="margin-top:20px">
+      <section class="card">
+        <div class="chiprow" style="justify-content:space-between">
+          <h3 style="font-size:16px">Saved queries</h3>
+          <button class="btn text btn-sm" type="button" disabled>Manage</button>
+        </div>
+        <div class="emptycard" style="box-shadow:none;padding:20px 8px 8px">
+          <div class="glyph">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 8l-3 4 3 4M17 8l3 4-3 4"/></svg>
+          </div>
+          <h3>No saved queries yet</h3>
+          <p>Pin a query from the builder and it appears here with its last run time and row count.</p>
+          <a class="btn tonal" href="query.html">Open query builder</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h3 style="font-size:16px;margin-bottom:10px">Catalogue health</h3>
+        <ul class="bars" style="margin-top:0">
+          <li><span class="mono">warehouse</span><span class="track"><span style="width:96%"></span></span><span class="val">4 fresh</span></li>
+          <li><span class="mono">mart</span><span class="track"><span style="width:62%"></span></span><span class="val">1 of 1</span></li>
+          <li><span class="mono">staging</span><span class="track"><span style="width:38%"></span></span><span class="val">1 drift</span></li>
+          <li><span class="mono">stale SLA</span><span class="track"><span style="width:17%"></span></span><span class="val">1 table</span></li>
+        </ul>
+        <div class="banner warn" style="margin:14px 0 0">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17h.01"/></svg>
+          <div>
+            <h4>product_catalog has not refreshed in 3 days</h4>
+            <p>Last successful dbt run failed on the price_history join. The table still serves reads.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <p style="margin:20px 0 0;font-size:12px;color:#5f5f66">Row counts refresh every 15 minutes · freshness SLA 24 h for warehouse, 6 h for staging · catalogue build 2025-04-14 09:44:12 UTC</p>
+  </main>
+</div>
+
+<button class="fab" type="button" aria-label="Create a new dataset">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+</button>
+<span class="fab-label" aria-hidden="true">New dataset</span>
+
+<footer class="statusstrip">
+  <span><span class="dot"></span>catalogue synced 09:44:12</span>
+  <span>rows scanned <span class="v">28,756,394</span></span>
+  <span>elapsed <span class="v">0.04 s</span></span>
+  <span class="grow"></span>
+  <span>open queries <span class="v">0</span></span>
+  <span>warehouse <span class="v">eu-west-1</span></span>
+</footer>
+</body>
+</html>

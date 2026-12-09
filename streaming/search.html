@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search · Nocturne</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+
+  <header class="topbar">
+    <a class="brand" href="home.html"><em aria-hidden="true">◆</em> Nocturne</a>
+
+    <nav class="topnav" aria-label="Main">
+      <a href="home.html">Home</a>
+      <a href="title.html">Featured</a>
+      <a href="search.html" aria-current="page">Search</a>
+      <a href="watchlist.html">Watchlist</a>
+    </nav>
+
+    <div class="topbar-right">
+      <form class="nav-search" role="search" action="search.html" method="get">
+        <label class="sr-only" for="nav-q">Search the catalogue</label>
+        <input id="nav-q" name="q" type="search" placeholder="Titles, people, genres">
+        <button type="submit">Go</button>
+      </form>
+      <button class="profile" type="button" aria-label="Your profile, Mira Solberg">M</button>
+    </div>
+  </header>
+
+  <main class="with-bar">
+
+    <section class="search-hero" aria-labelledby="search-title">
+      <p class="eyebrow">1,284 titles · 46 collections</p>
+      <h1 id="search-title">Search</h1>
+
+      <form class="searchform" action="search.html" method="get" role="search">
+        <div class="field grow">
+          <label for="s-q">Title, person or genre</label>
+          <input id="s-q" name="q" type="search" value="harbour" placeholder="Try a title, a director or a cast name">
+        </div>
+        <div class="field">
+          <label for="s-type">Type</label>
+          <select id="s-type" name="type">
+            <option value="">Everything</option>
+            <option value="film">Films</option>
+            <option value="series">Series</option>
+            <option value="doc">Documentaries</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="s-genre">Genre</label>
+          <select id="s-genre" name="genre">
+            <option value="">All genres</option>
+            <option>Drama</option>
+            <option>Thriller</option>
+            <option>Documentary</option>
+            <option>Romance</option>
+            <option>Crime</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="s-decade">Decade</label>
+          <select id="s-decade" name="decade">
+            <option value="">Any decade</option>
+            <option>2020s</option>
+            <option>2010s</option>
+            <option>2000s</option>
+            <option>1990s</option>
+          </select>
+        </div>
+        <button class="btn gold" type="submit">Search</button>
+        <a class="btn quiet" href="search.html">Reset</a>
+      </form>
+
+      <p class="muted" style="margin:12px 0 0;font-size:11.5px;">Person search covers directors and cast. Studio names are not indexed yet.</p>
+    </section>
+
+    <section class="search-results" aria-labelledby="results-title">
+      <div class="result-tools">
+        <h2 id="results-title" class="sr-only">Results</h2>
+        <span class="count">4 results for “harbour”</span>
+        <div class="chip-row" role="group" aria-label="Filter by type">
+          <button class="chip" type="button" aria-pressed="true">All</button>
+          <button class="chip" type="button" aria-pressed="false">Films</button>
+          <button class="chip" type="button" aria-pressed="false">Series</button>
+          <button class="chip" type="button" aria-pressed="false">Documentaries</button>
+        </div>
+        <div class="push field" style="min-width:160px;">
+          <label for="s-sort">Sort</label>
+          <select id="s-sort" name="sort">
+            <option>Relevance</option>
+            <option>Newest first</option>
+            <option>Highest rated</option>
+            <option>Shortest first</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="result">
+        <span class="result-thumb p2" role="img" aria-label="Poster for Harbour Lights, a lit window on a stone pier"></span>
+        <div class="result-body">
+          <h3><a href="title.html">Harbour Lights</a></h3>
+          <div class="facts">
+            <span>Series</span><span class="dot" aria-hidden="true"></span>
+            <span>2019–2024</span><span class="dot" aria-hidden="true"></span>
+            <span>3 seasons</span><span class="dot" aria-hidden="true"></span>
+            <span>16+</span>
+            <span class="match">96% match</span>
+          </div>
+          <p class="why">Because you watched The Salt Road · 2 of 3 seasons started</p>
+        </div>
+        <div class="result-actions">
+          <button class="btn sm" type="button">+ Watchlist</button>
+          <a class="btn sm gold" href="title.html">Open</a>
+        </div>
+      </div>
+
+      <div class="result">
+        <span class="result-thumb p6" role="img" aria-label="Still from The Harbourmaster: two figures on a quay under a lamp"></span>
+        <div class="result-body">
+          <h3><a href="title.html">The Harbourmaster</a></h3>
+          <div class="facts">
+            <span>Episode</span><span class="dot" aria-hidden="true"></span>
+            <span>Harbour Lights S2 E2</span><span class="dot" aria-hidden="true"></span>
+            <span>51m</span><span class="dot" aria-hidden="true"></span>
+            <span>16+</span>
+            <span class="match">94% match</span>
+          </div>
+          <p class="why">From a series already in your watchlist</p>
+        </div>
+        <div class="result-actions">
+          <button class="btn sm" type="button">Play</button>
+          <a class="btn sm" href="title.html">Series</a>
+        </div>
+      </div>
+
+      <div class="result">
+        <span class="result-thumb p13" role="img" aria-label="Poster for Harbour Town: rooftops above a grey-green bay"></span>
+        <div class="result-body">
+          <h3><a href="title.html">Harbour Town</a></h3>
+          <div class="facts">
+            <span>Film</span><span class="dot" aria-hidden="true"></span>
+            <span>2018</span><span class="dot" aria-hidden="true"></span>
+            <span>1h 43m</span><span class="dot" aria-hidden="true"></span>
+            <span>12+</span>
+            <span class="match">88% match</span>
+          </div>
+          <p class="why">Directed by Marta Lindqvist, who created Harbour Lights</p>
+        </div>
+        <div class="result-actions">
+          <button class="btn sm" type="button">+ Watchlist</button>
+          <a class="btn sm gold" href="title.html">Open</a>
+        </div>
+      </div>
+
+      <div class="result">
+        <span class="result-thumb p12" role="img" aria-label="Still from Harbour of Salt: a dry salt pan at low sun"></span>
+        <div class="result-body">
+          <h3><a href="title.html">Harbour of Salt</a></h3>
+          <div class="facts">
+            <span>Documentary</span><span class="dot" aria-hidden="true"></span>
+            <span>2015</span><span class="dot" aria-hidden="true"></span>
+            <span>58m</span><span class="dot" aria-hidden="true"></span>
+            <span>All ages</span>
+            <span class="match">81% match</span>
+          </div>
+          <p class="why">Because you watched Faded Orchestra</p>
+        </div>
+        <div class="result-actions">
+          <button class="btn sm" type="button">+ Watchlist</button>
+          <a class="btn sm gold" href="title.html">Open</a>
+        </div>
+      </div>
+
+      <div class="recent">
+        <h2>Recent searches</h2>
+        <div class="nothing">
+          <span class="mark" aria-hidden="true">∅</span>
+          <h3>Nothing found for “volcanic winter”</h3>
+          <p>No films, series or documentaries match that phrase. Check the spelling, search for a director instead, or ask for a genre below.</p>
+          <div class="suggestions">
+            <button class="chip" type="button">Try “salt”</button>
+            <button class="chip" type="button">Try “Marta Lindqvist”</button>
+            <button class="chip" type="button">Browse documentaries</button>
+          </div>
+          <p><button class="btn sm quiet" type="button">Clear recent searches</button></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <span>Nocturne · a fictional catalogue</span>
+    <a href="home.html">Home</a>
+    <a href="title.html">Featured</a>
+    <a href="search.html">Search</a>
+    <a href="watchlist.html">Watchlist</a>
+    <span>Design reference, no accounts, no streaming</span>
+  </footer>
+
+</div>
+
+</body>
+</html>

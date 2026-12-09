@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edit account · Northwind Industrial · Meridian CRM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="wordmark" href="index.html"><span class="mark" aria-hidden="true"></span>Meridian <small>CRM</small></a>
+    <form class="search" role="search" action="index.html" method="get">
+      <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="7" cy="7" r="4.5"></circle><path d="M10.5 10.5 14 14"></path></svg>
+      <label class="sr-only" for="global-q">Search accounts, contacts and deals</label>
+      <input id="global-q" type="search" name="q" placeholder="Search accounts, contacts, deals" autocomplete="off">
+    </form>
+    <span class="spacer"></span>
+    <nav class="util" aria-label="Utilities">
+      <a href="reports.html">Q1 close · 6 days</a>
+      <a href="reports.html#win-rate">Win-rate report</a>
+    </nav>
+    <button class="btn primary" type="button">New account</button>
+    <span class="avatar" title="Signed in as Dana Whitfield">DW</span>
+  </header>
+  <nav class="tabstrip" aria-label="Sections">
+    <a href="index.html" aria-current="page">Accounts</a>
+    <a href="reports.html">Pipeline</a>
+    <div class="tab-meta">
+      <span>FY25 · Q1</span>
+      <span>148 accounts · 62 deals</span>
+    </div>
+  </nav>
+  <main id="main">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Accounts</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <a href="account.html">Northwind Industrial</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <span>Edit</span>
+      </nav>
+
+      <div class="page-head">
+        <h1>Edit account</h1>
+        <div class="meta">
+          <span>ACC-1042</span>
+          <span>Owner <b>Dana Whitfield</b></span>
+          <span>Stage <b>Negotiation</b></span>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <a class="btn quiet" href="account.html">Back to record</a>
+        <span class="meta">Editing 12 of 34 fields · 1 warning</span>
+        <span class="spacer"></span>
+        <span class="meta">Last edited 11 Mar 2025 by Dana Whitfield</span>
+      </div>
+
+      <form action="account.html" method="post" novalidate>
+        <div class="form-intro">
+          <p>Changes are saved to the audit log with your name and the current timestamp.</p>
+          <span class="meta">Required fields marked with an asterisk</span>
+        </div>
+
+        <div class="formgrid">
+          <div class="field">
+            <label class="lbl" for="name">Account name *</label>
+            <input id="name" name="name" type="text" value="Northwind Industrial">
+            <p class="hint">Shown in lists and on invoices.</p>
+          </div>
+          <div class="field">
+            <label class="lbl" for="legal">Legal entity</label>
+            <input id="legal" name="legal" type="text" value="Northwind Industrial AB">
+          </div>
+          <div class="field">
+            <label class="lbl" for="owner2">Owner</label>
+            <select id="owner2" name="owner">
+              <option selected>Dana Whitfield</option>
+              <option>Priya Anand</option>
+              <option>Marcus Roe</option>
+              <option>Jonas Berg</option>
+              <option>Sofia Marchetti</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="lbl" for="stage2">Stage</label>
+            <select id="stage2" name="stage">
+              <option>Discovery</option>
+              <option>Qualified</option>
+              <option>Proposal</option>
+              <option selected>Negotiation</option>
+              <option>Closed won</option>
+              <option>Closed lost</option>
+            </select>
+          </div>
+          <div class="field invalid">
+            <label class="lbl" for="acv">Annual contract value *</label>
+            <input id="acv" name="acv" type="text" value="184,000 EUR" aria-invalid="true" aria-describedby="acv-err acv-hint" inputmode="decimal">
+            <p class="err" id="acv-err">
+              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.5"></circle><path d="M8 4.6v4.2M8 11.1v.4"></path></svg>
+              <span>Enter digits only, between 10,000 and 1,000,000. Currency is set by the workspace, not the field.</span>
+            </p>
+            <p class="hint" id="acv-hint">Stored value: 184000 EUR. Changing this re-weights the forecast.</p>
+          </div>
+          <div class="field">
+            <label class="lbl" for="close">Expected close date</label>
+            <input id="close" name="close" type="date" value="2025-03-28">
+          </div>
+          <div class="field">
+            <label class="lbl" for="segment2">Segment</label>
+            <select id="segment2" name="segment">
+              <option selected>Enterprise</option>
+              <option>Mid-market</option>
+              <option>Public sector</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="lbl" for="source">Source</label>
+            <select id="source" name="source">
+              <option>Partner referral</option>
+              <option>Inbound</option>
+              <option>Outbound</option>
+              <option>Event</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="lbl" for="employees">Employees</label>
+            <input id="employees" name="employees" type="text" value="2,400">
+          </div>
+          <div class="field">
+            <label class="lbl" for="hq">Headquarters</label>
+            <input id="hq" name="hq" type="text" value="Gothenburg, SE">
+          </div>
+          <div class="field wide">
+            <label class="lbl" for="summary">Internal summary</label>
+            <textarea id="summary" name="summary" rows="3">Three-year renewal in legal review. Payment terms and the telemetry module are the only open items; both have owners inside the account.</textarea>
+          </div>
+        </div>
+
+        <div class="formfoot">
+          <button class="btn primary" type="submit">Save changes</button>
+          <a class="btn quiet" href="account.html">Cancel</a>
+          <button class="btn" type="button" disabled title="Only the account owner or a workspace admin can delete a record">Delete account</button>
+          <span class="spacer"></span>
+          <span class="status"><span class="dot" aria-hidden="true"></span>Unsaved changes · draft saved 14:18</span>
+        </div>
+
+        <p class="footnote">Saving writes 4 changed fields: annual contract value, expected close date, internal summary, owner. The record will be re-scored against the Q1 forecast.</p>
+      </form>
+    </div>
+  </main>
+</body>
+</html>

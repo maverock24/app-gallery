@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home · Wireframe Docs</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="wordmark" href="index.html"><span aria-hidden="true">WD</span>Wireframe Docs</a>
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="index.html">Wireframe Docs</a>
+    <span class="gt" aria-hidden="true">&gt;</span>
+    <span>Home</span>
+  </nav>
+  <nav class="views" aria-label="Screens">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="article.html">Release process</a>
+    <a href="search.html">Search</a>
+    <a href="edit.html">Edit page</a>
+  </nav>
+</header>
+
+<div class="layout">
+
+  <nav class="tree" aria-label="Page tree">
+    <div class="group">
+      <h2>Product</h2>
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="article.html">Release process</a></li>
+        <li><a href="article.html">Architecture overview</a></li>
+        <li><a href="article.html" class="unfinished">Import pipeline</a></li>
+        <li><a href="article.html">API reference</a></li>
+      </ul>
+    </div>
+    <div class="group">
+      <h2>Handbook</h2>
+      <ul>
+        <li><a href="article.html">Writing style</a></li>
+        <li><a href="article.html">Onboarding</a></li>
+        <li><a href="article.html">Meeting notes</a></li>
+        <li><a href="article.html">Expense policy</a></li>
+      </ul>
+    </div>
+    <p class="note">4 pages are still drafts.</p>
+  </nav>
+
+  <main class="main">
+
+    <h1>Wireframe Docs</h1>
+    <p class="meta">
+      <span>Cellar Studio</span>
+      <span>9 pages</span>
+      <span>Last edited 11 Sep 2026</span>
+      <span>Read by 6 people this week</span>
+    </p>
+
+    <p class="lede">How we ship software, who decides what, and what happens when a release goes wrong. Written for the six people who work on Cellar, plus the three contractors who join us each autumn.</p>
+
+    <form class="searchbar" role="search" action="search.html" method="get">
+      <label class="sr-only" for="q">Search all pages</label>
+      <input id="q" name="q" type="search" placeholder="Search pages, for example release">
+      <button class="btn btn-quiet" type="submit">Search</button>
+    </form>
+
+    <section class="section" aria-labelledby="start-heading">
+      <h2 id="start-heading">Start here</h2>
+      <ul>
+        <li><a href="article.html">Release process</a> — the six steps between a merged change and a shipped version, and who signs each one off.</li>
+        <li><a href="article.html">Architecture overview</a> — the four services, what they own, and the one database rule nobody breaks.</li>
+        <li><a href="article.html">Onboarding</a> — first week, the accounts you need, and the two people to ask.</li>
+        <li><a href="article.html">Writing style</a> — sentence case in the interface, plain English in the release notes, no exclamation marks anywhere.</li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="recent-heading">
+      <h2 id="recent-heading">Recent edits</h2>
+      <table>
+        <caption>Edits in the last three weeks, newest first</caption>
+        <thead>
+          <tr>
+            <th scope="col">Page</th>
+            <th scope="col">Editor</th>
+            <th scope="col">Changed</th>
+            <th scope="col">Note</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a href="article.html">Release process</a></td>
+            <td>Ines Duarte</td>
+            <td class="num">11 Sep 2026</td>
+            <td>Added the rollback drill section, still unfinished</td>
+          </tr>
+          <tr>
+            <td><a href="article.html">Import pipeline</a></td>
+            <td>Kofi Mensah</td>
+            <td class="num">9 Sep 2026</td>
+            <td>Documented the two archive formats</td>
+          </tr>
+          <tr>
+            <td><a href="article.html">Architecture overview</a></td>
+            <td>Dev Raman</td>
+            <td class="num">8 Sep 2026</td>
+            <td>Rewrote the queue section after the 4.6 outage</td>
+          </tr>
+          <tr>
+            <td><a href="article.html">Writing style</a></td>
+            <td>Nika Aslanova</td>
+            <td class="num">4 Sep 2026</td>
+            <td>Added rules for error messages</td>
+          </tr>
+          <tr>
+            <td><a href="article.html">API reference</a></td>
+            <td>Dev Raman</td>
+            <td class="num">2 Sep 2026</td>
+            <td>Rate limits corrected to 600 requests a minute</td>
+          </tr>
+          <tr>
+            <td><a href="article.html">Onboarding</a></td>
+            <td>Rae Whitfield</td>
+            <td class="num">28 Aug 2026</td>
+            <td>New starter checklist for the autumn contractors</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section" aria-labelledby="placeholder-heading">
+      <h2 id="placeholder-heading">What goes on this home page</h2>
+      <div class="placeholder">
+        <span class="tag">Placeholder · not written yet</span>
+        <p style="margin-bottom:10px">This block will hold a short video walkthrough of the docs space plus a one-line map of the three areas. The text below is a wireframe of the shape it will take.</p>
+        <div class="bar w80" aria-hidden="true"></div>
+        <div class="bar w80" aria-hidden="true"></div>
+        <div class="bar w60" aria-hidden="true"></div>
+        <div class="bar w40" aria-hidden="true"></div>
+      </div>
+      <div class="dashed">
+        <span class="tag">Open question</span>
+        <h3>Who owns this page?</h3>
+        <p>The home page has no named owner, so nobody has edited it since August. Decide at the next docs review on 22 Sep 2026, then replace this box with the owner's name and a review date.</p>
+      </div>
+      <div class="actions">
+        <a class="btn" href="edit.html">Edit this page</a>
+        <a class="btn btn-quiet" href="search.html">Search the docs</a>
+        <button class="btn btn-quiet" type="button" disabled title="PDF export is not built yet">Export as PDF</button>
+      </div>
+    </section>
+
+  </main>
+
+</div>
+
+<footer class="footer">
+  <span>Wireframe Docs · 9 pages · 4 drafts</span>
+  <span>Last full export 30 Aug 2026</span>
+  <a href="article.html">Release process</a>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>

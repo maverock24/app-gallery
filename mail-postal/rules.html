@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rules · Airmail</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the sorting rules</a>
+
+  <header class="masthead">
+    <div class="airmail" aria-hidden="true"></div>
+    <div class="bar">
+      <a class="brand" href="index.html">
+        <span class="stamp-logo" aria-hidden="true">
+          <svg viewBox="0 0 40 48" width="34" height="40" fill="none" stroke="#c2352b" stroke-width="2">
+            <path d="M6 34h28l-6-10H12z"/>
+            <path d="M6 34v6h28v-6"/>
+            <path d="M20 24V8"/>
+            <path d="M20 12l10 6M20 12L10 18"/>
+          </svg>
+        </span>
+        <span>
+          <span class="brand-name">Airmail</span>
+          <span class="brand-tag">correspondence, hand-sorted</span>
+        </span>
+      </a>
+
+      <nav class="chips" aria-label="Airmail sections">
+        <a class="chip" href="index.html">Inbox <b>6</b></a>
+        <a class="chip" href="message.html">Letter</a>
+        <a class="chip" href="compose.html">Compose</a>
+        <a class="chip" href="rules.html" aria-current="page">Rules <b>4</b></a>
+      </nav>
+
+      <form class="postsearch" role="search" action="index.html" method="get">
+        <label class="sr-only" for="q">Search letters, senders and postmarks</label>
+        <input id="q" type="search" name="q" placeholder="Search the post bag" autocomplete="off">
+        <button type="submit">Sort</button>
+      </form>
+    </div>
+
+    <div class="dateline">
+      <span>Sorting rules · Tuesday 12 November</span>
+      <span aria-hidden="true">·</span>
+      <span>3 active · 1 resting</span>
+      <span aria-hidden="true">·</span>
+      <span class="route">Last applied 09:14 · freight cubby</span>
+      <span class="spacer"></span>
+      <span class="postage">Postage account €41.20</span>
+    </div>
+  </header>
+
+  <main id="main" class="sheet rules-grid">
+    <section aria-labelledby="rules-title">
+      <div class="page-head">
+        <h1 id="rules-title">Rules</h1>
+        <span class="count">4 rules · sorted by last applied</span>
+        <span class="spacer"></span>
+        <div class="tools">
+          <button class="btn" type="button">Import from card index</button>
+          <a class="btn primary" href="#new-rule">New rule</a>
+        </div>
+      </div>
+
+      <ul class="rule-list">
+        <li class="rule">
+          <div class="rule-head">
+            <h2>Freight goes in the shipping cubby</h2>
+            <span class="spacer"></span>
+            <span class="run">Applied 09:14 · 41 times</span>
+            <label class="switch"><input type="checkbox" checked> On</label>
+          </div>
+          <div class="triplet">
+            <span class="k">When</span>
+            <span class="v">a letter arrives from <code>merikartta.fi</code></span>
+            <span class="k">If</span>
+            <span class="v">the subject contains <code>manifest</code> or <code>bill of lading</code></span>
+            <span class="k">Then</span>
+            <span class="v">file under <b>Freight &amp; shipping</b> and leave it on the yard-office hook</span>
+          </div>
+        </li>
+
+        <li class="rule">
+          <div class="rule-head">
+            <h2>First class for the harbour</h2>
+            <span class="spacer"></span>
+            <span class="run">Applied 11 Nov · 17 times</span>
+            <label class="switch"><input type="checkbox" checked> On</label>
+          </div>
+          <div class="triplet">
+            <span class="k">When</span>
+            <span class="v">you send a letter to a Helsinki address</span>
+            <span class="k">If</span>
+            <span class="v">the letter weighs under 50 g</span>
+            <span class="k">Then</span>
+            <span class="v">choose the <b>1st class</b> stamp and request a postmark receipt</span>
+          </div>
+        </li>
+
+        <li class="rule">
+          <div class="rule-head">
+            <h2>Unsigned customs forms go back</h2>
+            <span class="spacer"></span>
+            <span class="run">Applied 08 Nov · 3 times</span>
+            <label class="switch"><input type="checkbox" checked> On</label>
+          </div>
+          <div class="triplet">
+            <span class="k">When</span>
+            <span class="v">a letter arrives from <code>aduanas.es</code></span>
+            <span class="k">If</span>
+            <span class="v">the enclosure set is incomplete or the form is unsigned</span>
+            <span class="k">Then</span>
+            <span class="v">stamp <b>RETURNED</b> in red and put it back in the out tray the same day</span>
+          </div>
+        </li>
+
+        <li class="rule off">
+          <div class="rule-head">
+            <h2>Friday post bag summary</h2>
+            <span class="spacer"></span>
+            <span class="run">Rested since 4 Oct</span>
+            <label class="switch"><input type="checkbox" disabled> Off</label>
+          </div>
+          <div class="triplet">
+            <span class="k">When</span>
+            <span class="v">it is Friday at 16:00</span>
+            <span class="k">If</span>
+            <span class="v">at least one letter is still unopened</span>
+            <span class="k">Then</span>
+            <span class="v">print a one-page summary for the yard office</span>
+          </div>
+          <p class="hint" style="margin-top:12px;">This rule is switched off because the printer in the yard office is out of paper. Turn it back on once the paper order arrives.</p>
+          <div class="form-actions">
+            <button class="btn" type="button" disabled title="Resting rules cannot be run">Run now</button>
+            <button class="btn" type="button">Edit rule</button>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <aside aria-labelledby="new-rule-title">
+      <div class="card airmail-top new-rule" id="new-rule">
+        <h2 id="new-rule-title" style="font-size:11px;">New rule</h2>
+        <form action="rules.html" method="get">
+          <div class="field-grid">
+            <label for="rule-name">Name</label>
+            <input id="rule-name" name="rule-name" type="text" value="Friday post bag summary"
+                   aria-invalid="true" aria-describedby="name-error">
+
+            <label for="when">When</label>
+            <select id="when" name="when">
+              <option>a letter arrives</option>
+              <option selected>it is Friday at 16:00</option>
+              <option>a letter is sent</option>
+              <option>the post bag is emptied</option>
+            </select>
+
+            <label for="if">If</label>
+            <select id="if" name="if">
+              <option>the sender is on the yard list</option>
+              <option selected>a letter is still unopened</option>
+              <option>the weight is over 50 g</option>
+              <option>the subject contains a word</option>
+            </select>
+
+            <label for="then">Then</label>
+            <select id="then" name="then">
+              <option>file under freight</option>
+              <option>print a summary</option>
+              <option>stamp RETURNED</option>
+              <option>forward to the yard office</option>
+            </select>
+
+            <span class="form-note">Rules run in the order listed. A resting rule keeps its place but is skipped until it is switched back on.</span>
+          </div>
+
+          <div class="err" id="name-error" role="alert" style="margin-left:0;">
+            <b>Error</b>
+            <span>“Friday post bag summary” is already the name of a resting rule. Give this one a different name, such as “Friday bag check”.</span>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn primary" type="submit">Save rule</button>
+            <a class="btn" href="index.html">Cancel</a>
+          </div>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2>Sorting notes</h2>
+        <p style="font-size:13px;color:#4d453a;">Rules only touch the tray. Nothing is thrown away: a filed letter keeps its postmark and its enclosures, and can be pulled out again by hand.</p>
+        <p style="font-size:13px;color:#4d453a;margin-top:10px;">Three rules have fired 61 times since September. The freight rule has not missed a letter yet.</p>
+      </div>
+
+      <div class="card">
+        <h2>Yard list</h2>
+        <ul style="font:12px/1.9 var(--mono);color:#4d453a;">
+          <li>merikartta.fi · freight</li>
+          <li>atelier-roux.fr · prints</li>
+          <li>fryseed.co.uk · seed orders</li>
+          <li>aduanas.es · customs</li>
+        </ul>
+        <a class="btn" href="compose.html" style="width:100%;justify-content:center;margin-top:12px;">Write to a sender</a>
+      </div>
+    </aside>
+  </main>
+
+  <p class="foot-note">Airmail · sorting rules · hand-checked every Friday by the yard office</p>
+</body>
+</html>

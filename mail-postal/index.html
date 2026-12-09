@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inbox · Airmail</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the post</a>
+
+  <header class="masthead">
+    <div class="airmail" aria-hidden="true"></div>
+    <div class="bar">
+      <a class="brand" href="index.html">
+        <span class="stamp-logo" aria-hidden="true">
+          <svg viewBox="0 0 40 48" width="34" height="40" fill="none" stroke="#c2352b" stroke-width="2">
+            <path d="M6 34h28l-6-10H12z"/>
+            <path d="M6 34v6h28v-6"/>
+            <path d="M20 24V8"/>
+            <path d="M20 12l10 6M20 12L10 18"/>
+          </svg>
+        </span>
+        <span>
+          <span class="brand-name">Airmail</span>
+          <span class="brand-tag">correspondence, hand-sorted</span>
+        </span>
+      </a>
+
+      <nav class="chips" aria-label="Airmail sections">
+        <a class="chip" href="index.html" aria-current="page">Inbox <b>6</b></a>
+        <a class="chip" href="message.html">Letter</a>
+        <a class="chip" href="compose.html">Compose</a>
+        <a class="chip" href="rules.html">Rules <b>4</b></a>
+      </nav>
+
+      <form class="postsearch" role="search" action="index.html" method="get">
+        <label class="sr-only" for="q">Search letters, senders and postmarks</label>
+        <input id="q" type="search" name="q" placeholder="Search the post bag" autocomplete="off">
+        <button type="submit">Sort</button>
+      </form>
+    </div>
+
+    <div class="dateline">
+      <span>Postmarked · Tuesday 12 November</span>
+      <span aria-hidden="true">·</span>
+      <span>Helsinki 00100 · sorted 05:30</span>
+      <span aria-hidden="true">·</span>
+      <span class="route">6 letters · 2 unopened</span>
+      <span class="spacer"></span>
+      <span class="postage">Postage account €41.20</span>
+    </div>
+  </header>
+
+  <main id="main" class="sheet stack-grid">
+    <section aria-labelledby="stack-title">
+      <div class="page-head">
+        <h1 id="stack-title">Inbox</h1>
+        <span class="count">6 letters · 96 g in the bag</span>
+        <span class="spacer"></span>
+        <div class="tools">
+          <label class="sr-only" for="sort">Sort letters</label>
+          <select id="sort" class="btn" style="min-height:34px;padding:0 10px;font:700 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--ink);border-radius:4px;background:var(--paper);color:var(--ink);">
+            <option>Newest postmark</option>
+            <option>Heaviest first</option>
+            <option>Sender A–Z</option>
+          </select>
+          <button class="btn" type="button">Mark all opened</button>
+          <a class="btn primary" href="compose.html">Write a letter</a>
+        </div>
+      </div>
+
+      <ul class="stack">
+        <li class="letter unread">
+          <span class="fold" aria-hidden="true"></span>
+          <span class="postmark" aria-hidden="true"><span>Helsinki<br>12 XI<br>00100</span></span>
+          <div class="env-main">
+            <p class="from">Margit Aalto <span class="addr">m.aalto@merikartta.fi</span></p>
+            <p class="subject"><a href="message.html">Sea freight manifest, 14 November</a></p>
+            <p class="preview">The Sunnan sails Thursday with six pallets of birch plywood and two crates of copper fittings. I need the unloading bay confirmed before…</p>
+          </div>
+          <div class="stamp-cell">
+            <span class="stamp" aria-hidden="true">
+              <svg viewBox="0 0 60 60" fill="none" stroke="#2b5fa8" stroke-width="2">
+                <path d="M8 42h44l-8-14H16z"/>
+                <path d="M8 42v8h44v-8"/>
+                <path d="M30 28V10"/>
+                <path d="M22 18h16"/>
+              </svg>
+              <span class="denom">1st · 2.50</span>
+            </span>
+          </div>
+          <p class="meta"><span class="date">12 Nov</span><span class="grams">12 g · 1st class</span></p>
+          <span class="oval">Unopened</span>
+        </li>
+
+        <li class="letter unread">
+          <span class="fold" aria-hidden="true"></span>
+          <span class="postmark" aria-hidden="true"><span>St-Malo<br>11 XI<br>35400</span></span>
+          <div class="env-main">
+            <p class="from">Julien Roux <span class="addr">j.roux@atelier-roux.fr</span></p>
+            <p class="subject"><a href="message.html">Photographs from the Saint-Malo crossing</a></p>
+            <p class="preview">Twelve prints, still slightly damp from the fixer. The one of the harbour wall at dawn is the best thing I have made this year…</p>
+          </div>
+          <div class="stamp-cell">
+            <span class="stamp" aria-hidden="true">
+              <svg viewBox="0 0 60 60" fill="none" stroke="#c2352b" stroke-width="2">
+                <path d="M22 46h16l-3-30H25z"/>
+                <path d="M22 22h16M27 16h6"/>
+                <path d="M12 46h36M30 46V34"/>
+              </svg>
+              <span class="denom">2nd · 1.80</span>
+            </span>
+          </div>
+          <p class="meta"><span class="date">11 Nov</span><span class="grams">22 g · 2nd class</span></p>
+          <span class="oval">Unopened</span>
+        </li>
+
+        <li class="letter">
+          <span class="fold" aria-hidden="true"></span>
+          <span class="postmark" aria-hidden="true"><span>Norwich<br>11 XI<br>NR3</span></span>
+          <div class="env-main">
+            <p class="from">Ottoline Fry <span class="addr">o.fry@fryseed.co.uk</span></p>
+            <p class="subject"><a href="message.html">Corrected plate for the seed catalogue</a></p>
+            <p class="preview">Page 14 had the wrong germination rate for the scarlet runner. The corrected plate is enclosed, together with the printer's note…</p>
+          </div>
+          <div class="stamp-cell">
+            <span class="stamp" aria-hidden="true">
+              <svg viewBox="0 0 60 60" fill="none" stroke="#2b5fa8" stroke-width="2">
+                <path d="M30 44V26"/>
+                <path d="M30 30c-8 0-12-4-12-10 8 0 12 4 12 10z"/>
+                <path d="M30 26c8 0 12-4 12-10-8 0-12 4-12 10z"/>
+                <path d="M20 46h20"/>
+              </svg>
+              <span class="denom">1st · 2.50</span>
+            </span>
+          </div>
+          <p class="meta"><span class="date">11 Nov</span><span class="grams">9 g · 1st class</span></p>
+        </li>
+
+        <li class="letter">
+          <span class="fold" aria-hidden="true"></span>
+          <span class="postmark" aria-hidden="true"><span>Den Haag<br>10 XI<br>2511</span></span>
+          <div class="env-main">
+            <p class="from">Hendrik Vos <span class="addr">h.vos@duinpost.nl</span></p>
+            <p class="subject"><a href="message.html">Postcard: Scheveningen, wind force 7</a></p>
+            <p class="preview">The pier is closed and the gulls have given up. I am reading the tide tables in the café and thinking of your boat…</p>
+          </div>
+          <div class="stamp-cell">
+            <span class="stamp" aria-hidden="true">
+              <svg viewBox="0 0 60 60" fill="none" stroke="#c2352b" stroke-width="2">
+                <circle cx="30" cy="28" r="9"/>
+                <path d="M30 14v-4M30 46v-4M16 28h-4M44 28h4M20 18l-3-3M40 38l3 3M40 18l3-3M20 38l-3 3"/>
+                <path d="M6 50h48"/>
+              </svg>
+              <span class="denom">Europe · 3.20</span>
+            </span>
+          </div>
+          <p class="meta"><span class="date">10 Nov</span><span class="grams">4 g · postcard</span></p>
+        </li>
+
+        <li class="letter">
+          <span class="fold" aria-hidden="true"></span>
+          <span class="postmark" aria-hidden="true"><span>Kolkata<br>09 XI<br>700016</span></span>
+          <div class="env-main">
+            <p class="from">Priya Raman <span class="addr">p.raman@ghatorchids.in</span></p>
+            <p class="subject"><a href="message.html">Invoice 4471 and orchid bulb list</a></p>
+            <p class="preview">Three enclosures this time: the invoice, the phytosanitary certificate and the bulb list for the spring order. The dendrobium…</p>
+          </div>
+          <div class="stamp-cell">
+            <span class="stamp" aria-hidden="true">
+              <svg viewBox="0 0 60 60" fill="none" stroke="#2b5fa8" stroke-width="2">
+                <path d="M30 46V24"/>
+                <path d="M30 24c-4-6-10-6-12-2 2 6 8 8 12 6z"/>
+                <path d="M30 24c4-6 10-6 12-2-2 6-8 8-12 6z"/>
+                <path d="M24 46h12"/>
+              </svg>
+              <span class="denom">Air · 4.60</span>
+            </span>
+          </div>
+          <p class="meta"><span class="date">9 Nov</span><span class="grams">34 g · 3 encl.</span></p>
+        </li>
+
+        <li class="letter">
+          <span class="fold" aria-hidden="true"></span>
+          <span class="postmark" aria-hidden="true"><span>Madrid<br>08 XI<br>28012</span></span>
+          <div class="env-main">
+            <p class="from">Tomás Ibarra <span class="addr">t.ibarra@aduanas.es</span></p>
+            <p class="subject"><a href="message.html">Customs form 22B returned unsigned</a></p>
+            <p class="preview">The form came back this morning without a signature on page two, so the parcel is held in bond until you return it…</p>
+          </div>
+          <div class="stamp-cell">
+            <span class="stamp" aria-hidden="true">
+              <svg viewBox="0 0 60 60" fill="none" stroke="#2b5fa8" stroke-width="2">
+                <rect x="14" y="18" width="32" height="26" rx="1"/>
+                <path d="M14 18l16 13 16-13"/>
+                <path d="M22 50h16"/>
+              </svg>
+              <span class="denom">Returned · 2.50</span>
+            </span>
+          </div>
+          <p class="meta"><span class="date">8 Nov</span><span class="grams">15 g · returned</span></p>
+          <span class="oval" style="border-color:#6d6250;color:#6d6250;">Returned</span>
+        </li>
+      </ul>
+
+      <p class="hint" style="margin-top:16px;">Showing 1–6 of 6 letters. Older letters are in the archive cupboard, postaged and tied.</p>
+    </section>
+
+    <aside aria-label="Post bag">
+      <div class="card airmail-top">
+        <h2>Post bag</h2>
+        <dl>
+          <div class="stat"><dt>Unopened</dt><dd>2 <small>letters</small></dd></div>
+          <div class="stat"><dt>Weight in bag</dt><dd>96 <small>g</small></dd></div>
+          <div class="stat"><dt>Postage spent</dt><dd>€17.10</dd></div>
+          <div class="stat"><dt>Next collection</dt><dd>16:45</dd></div>
+        </dl>
+        <p class="busy"><span class="spinner" aria-hidden="true"></span> Sorter checking the 11:30 collection</p>
+      </div>
+
+      <div class="card">
+        <h2>Drafts tray</h2>
+        <div class="empty">
+          <div class="glyph" aria-hidden="true">
+            <svg width="34" height="34" viewBox="0 0 40 40" fill="none" stroke="#8a7d68" stroke-width="2">
+              <rect x="5" y="9" width="30" height="22" rx="2"/>
+              <path d="M5 9l15 12 15-12"/>
+            </svg>
+          </div>
+          <h3>Nothing to frank</h3>
+          <p>No unfinished letters are waiting in the tray. Anything you start to <a href="compose.html">write</a> is held here until you seal it.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Collection times</h2>
+        <ul style="font:12px/2 var(--mono);color:#4d453a;">
+          <li style="display:flex;justify-content:space-between;border-bottom:1px dotted #e0d6c2;">Katajanokka <b>16:45</b></li>
+          <li style="display:flex;justify-content:space-between;border-bottom:1px dotted #e0d6c2;">Market Square <b>17:20</b></li>
+          <li style="display:flex;justify-content:space-between;">Sorting hall <b>18:00</b></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Postage account</h2>
+        <p style="font-size:13px;color:#4d453a;">Balance €41.20. Top up at the counter or by <a href="compose.html">written request</a>. First-class rate rises to €2.70 on 1 December.</p>
+      </div>
+    </aside>
+  </main>
+
+  <p class="foot-note">Airmail · correspondence client · Helsinki sorting office 00100 · all times local</p>
+</body>
+</html>

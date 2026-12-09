@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Receipt · Kortteli Bakery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the receipt</a>
+
+  <header class="topstrip">
+    <a class="brand" href="index.html">
+      <span class="tillno">TILL 3</span>
+      <span class="shop">Kortteli Bakery<span>Katajanokka · Helsinki</span></span>
+    </a>
+    <nav class="topnav" aria-label="Till screens">
+      <a class="navlink" href="index.html">Till</a>
+      <a class="navlink" href="catalog.html">Catalog</a>
+      <a class="navlink" href="receipt.html" aria-current="page">Receipt</a>
+    </nav>
+    <div class="shiftinfo">
+      <div class="block"><b>Shift aamu</b>07:00–15:00</div>
+      <div class="block"><b>Aino Virtanen</b>Operator 118</div>
+      <div class="clock">10:24</div>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <div class="pagehead">
+      <h1>Receipt</h1>
+      <span class="meta">Sale 0118 · paid 10:24 · 6 items</span>
+      <span class="spacer"></span>
+      <button class="btn" type="button">Reopen order</button>
+      <a class="btn dark" href="index.html">New sale</a>
+    </div>
+
+    <div class="receiptgrid">
+      <article class="receipt" aria-labelledby="receipt-title">
+        <h2 id="receipt-title" class="sr-only">Receipt for sale 0118</h2>
+        <div class="rhead">
+          <p class="shopname">Kortteli Bakery</p>
+          <p class="addr">Katajanokankatu 6, 00160 Helsinki · tel. 09 668 2140</p>
+          <p class="addr">VAT ID FI-33918472</p>
+        </div>
+
+        <div class="rmeta">
+          <span>Receipt 0118</span>
+          <span>Till 3 · Aino Virtanen</span>
+          <span>Tue 19 Nov 2024 10:24</span>
+        </div>
+
+        <table>
+          <caption class="sr-only">Items sold on receipt 0118</caption>
+          <thead>
+            <tr>
+              <th scope="col">Item</th>
+              <th scope="col" style="text-align:right;">Qty</th>
+              <th scope="col" style="text-align:right;">Each</th>
+              <th scope="col" class="r">Amount</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Sourdough loaf</td>
+              <td style="text-align:right;">2</td>
+              <td style="text-align:right;">€6.50</td>
+              <td class="r">€13.00</td>
+            </tr>
+            <tr>
+              <td>Cinnamon bun</td>
+              <td style="text-align:right;">3</td>
+              <td style="text-align:right;">€3.90</td>
+              <td class="r">€11.70</td>
+            </tr>
+            <tr>
+              <td>Flat white</td>
+              <td style="text-align:right;">1</td>
+              <td style="text-align:right;">€4.20</td>
+              <td class="r">€4.20</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="rtotals">
+          <div class="rtrow"><span>Subtotal</span><span>€28.90</span></div>
+          <div class="rtrow"><span>Tuesday baker's dozen discount</span><span class="minus">−€2.00</span></div>
+          <div class="rtrow grand"><span>Total</span><span>€26.90</span></div>
+          <div class="rtrow" style="margin-top:8px;"><span>VAT 14% included</span><span>€3.30</span></div>
+          <div class="rtrow"><span>Net</span><span>€23.60</span></div>
+          <div class="rtrow" style="border-top:2px dashed #000;margin-top:8px;padding-top:10px;"><span>Cash</span><span>€30.00</span></div>
+          <div class="rtrow"><span>Change</span><span>€3.10</span></div>
+          <div class="rtrow"><span>Loyalty stamps</span><span>4 of 10</span></div>
+        </div>
+
+        <p class="rfoot">Thank you · Kiitos!<br>Baked here this morning. Keep the receipt for a return within 24 hours.</p>
+      </article>
+
+      <div class="side">
+        <section class="panel" aria-labelledby="print-title">
+          <h2 id="print-title">Print and send</h2>
+          <div class="pad">
+            <p style="font-weight:700;">The receipt printed once at the till. Print a duplicate or send a copy to the customer.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;">
+              <button class="btn primary" type="button">Print receipt</button>
+              <button class="btn" type="button">Print duplicate</button>
+            </div>
+
+            <div class="field" style="margin-top:16px;">
+              <label for="email">Customer email</label>
+              <div class="emailrow">
+                <input id="email" name="email" type="email" placeholder="name@address.fi" aria-describedby="email-note">
+                <button class="btn dark" type="button">Email receipt</button>
+              </div>
+              <p id="email-note" style="font-size:18px;font-weight:700;margin-top:8px;">No address on file for this sale. Nothing is sent until you type one.</p>
+            </div>
+
+            <div class="empty" style="margin-top:14px;">
+              <div class="glyph" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5">
+                  <rect x="3" y="5" width="18" height="14" rx="1"/>
+                  <path d="M3 6l9 7 9-7"/>
+                </svg>
+              </div>
+              <h3>No email address saved</h3>
+              <p>Receipts can only be emailed to an address the customer gives at the counter. Loyalty card 4 of 10 has no address.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="void-title">
+          <h2 id="void-title">Void this sale</h2>
+          <div class="pad">
+            <p style="font-weight:700;">Voiding is locked 15 minutes after payment. This sale was paid at 10:24, so only the duty manager can reverse it now.</p>
+            <button class="btn" type="button" disabled style="margin-top:12px;width:100%;"
+                    title="Void window closed at 10:39. Ask the duty manager for a reversal.">Void sale</button>
+            <p style="font-size:18px;margin-top:10px;font-weight:700;">No reversal has been requested for this receipt.</p>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="shift-title">
+          <h2 id="shift-title">Shift aamu</h2>
+          <ul class="klist pad" style="padding-top:4px;padding-bottom:4px;">
+            <li><span>Sales this shift</span><b>€418.60</b></li>
+            <li><span>Receipts</span><b>37</b></li>
+            <li><span>Card</span><b>€301.40</b></li>
+            <li><span>Cash</span><b>€117.20</b></li>
+          </ul>
+          <p class="note">Card terminal 2 still offline. Terminal 1 is taking cards.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div class="actionbar">
+    <p class="summary">Sale 0118 paid<br><span class="big">€26.90</span></p>
+    <button class="btn primary" type="button">Print receipt</button>
+    <button class="btn" type="button">Email receipt</button>
+    <button class="btn" type="button" disabled title="Void window closed at 10:39">Void sale</button>
+    <span class="spacer"></span>
+    <a class="btn dark" href="catalog.html">Back to catalog</a>
+    <a class="btn dark" href="index.html">New sale</a>
+  </div>
+</body>
+</html>

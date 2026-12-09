@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Invoices · Vaasa Energy Ledger</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the invoice register</a>
+  <div class="sheet">
+
+    <header class="masthead">
+      <div class="mast-brand">
+        <div class="kicker">Internal reporting · copy 3 of 8</div>
+        <h1>Vaasan Energia Oy</h1>
+        <div class="sub">Electricity · district heating · grid services · Business ID 1734567-8</div>
+      </div>
+      <dl class="mast-meta">
+        <dt>Period</dt><dd>01.07.2024 – 30.09.2024</dd>
+        <dt>Printed</dt><dd>04.10.2024 09:14 EEST</dd>
+        <dt>Prepared by</dt><dd>L. Mäkinen</dd>
+        <dt>Page</dt><dd>3 / 4</dd>
+      </dl>
+    </header>
+
+    <nav class="reports" aria-label="Ledger reports">
+      <a href="index.html">Period summary</a>
+      <a href="monthly.html">Monthly ledger</a>
+      <a href="invoices.html" aria-current="page">Invoices</a>
+      <a href="accounts.html">Accounts</a>
+      <span class="spacer"></span>
+      <span class="issue">20 invoices · 1 held</span>
+    </nav>
+
+    <div class="toolbar">
+      <div class="field">
+        <label for="period">Period</label>
+        <select id="period">
+          <option selected>Q3 2024</option>
+          <option>Q2 2024</option>
+          <option>Q1 2024</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="from">From</label>
+        <input id="from" type="date" value="2024-07-01">
+        <span class="between">–</span>
+        <input id="to" type="date" value="2024-09-30" aria-label="Period end">
+      </div>
+      <button class="btn" type="button">Apply</button>
+      <div class="push"></div>
+      <span class="note">Register 4000–4030 · EUR</span>
+      <button class="print-btn" type="button" onclick="window.print()">Print register</button>
+    </div>
+
+    <main id="main">
+      <div class="report-title">
+        <h2>Invoice register</h2>
+        <span class="ref">REF VE-2024-Q3-AP · supplier invoices · page 3/4</span>
+      </div>
+
+      <section class="panel" aria-labelledby="inv-h">
+        <div class="panel-head">
+          <h3 id="inv-h">Supplier invoices · 01.07 – 30.09.2024</h3>
+          <span class="meta">20 rows · 19 posted · 1 held</span>
+        </div>
+
+        <form class="filter-row" onsubmit="return false">
+          <div class="field grow">
+            <label for="q">Search invoice or vendor</label>
+            <input id="q" type="search" placeholder="INV-2024-0412, Fingrid, Wärtsilä…" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="vendor">Vendor</label>
+            <select id="vendor">
+              <option selected>All vendors</option>
+              <option>Pohjolan Voima Oyj</option>
+              <option>EPV Energia Oy</option>
+              <option>Fingrid Oyj</option>
+              <option>Vaasan Sähköverkko Oy</option>
+              <option>Vaasa Personnel Services</option>
+              <option>Wärtsilä Finland Oy</option>
+              <option>ABB Finland Oy</option>
+              <option>VEO Oy</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="status">Status</label>
+            <select id="status">
+              <option selected>All statuses</option>
+              <option>Paid</option>
+              <option>Open</option>
+              <option>Overdue</option>
+              <option>Disputed</option>
+              <option>Held</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="acct">Account</label>
+            <select id="acct">
+              <option selected>All accounts</option>
+              <option>4000 Fuel &amp; purchased power</option>
+              <option>4010 Grid tariffs</option>
+              <option>4020 Personnel</option>
+              <option>4030 Maintenance</option>
+            </select>
+          </div>
+          <div class="actions">
+            <button class="btn primary" type="submit">Filter</button>
+            <button class="btn quiet" type="reset">Reset</button>
+          </div>
+        </form>
+
+        <div class="panel-body" style="padding-bottom:0">
+          <div class="msg error" role="alert">
+            <span class="mark">✗</span>
+            <span><strong>INV-2024-0419 is held and not posted.</strong> Three-way match failed: 246 MWh invoiced against 240 MWh received on the EPV September volume. It is excluded from the posted total and from account 4000 until the volume is reconfirmed.</span>
+          </div>
+        </div>
+
+        <div class="panel-body flush">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Invoice</th>
+                <th scope="col">Date</th>
+                <th scope="col">Due</th>
+                <th scope="col">Vendor</th>
+                <th scope="col">Account</th>
+                <th scope="col" class="num">Amount</th>
+                <th scope="col">Status</th>
+                <th scope="col"><span class="sr-only">Action</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="code">INV-2024-0419</td>
+                <td>30.09.2024</td>
+                <td>30.10.2024</td>
+                <td>EPV Energia Oy</td>
+                <td class="code">4000</td>
+                <td class="num">34,180.00</td>
+                <td><span class="stamp held">Held</span></td>
+                <td><button class="btn quiet" type="button">Review</button></td>
+              </tr>
+              <tr>
+                <td class="code">INV-2024-0413</td>
+                <td>30.09.2024</td>
+                <td>30.10.2024</td>
+                <td>Fingrid Oyj</td>
+                <td class="code">4010</td>
+                <td class="num">148,220.00</td>
+                <td><span class="stamp paid">Paid</span></td>
+                <td><button class="btn quiet" type="button">View</button></td>
+              </tr>
+              <tr>
+                <td class="code">INV-2024-0414</td>
+                <td>30.09.2024</td>
+                <td>30.10.2024</td>
+                <td>Vaasa Personnel Services</td>
+                <td class="code">4020</td>
+                <td class="num">254,180.00</td>
+                <td><span class="stamp open">Open</span></td>
+                <td><button class="btn quiet" type="button">View</button></td>
+              </tr>
+              <tr>
+                <td class="code">INV-2024-0411</td>
+                <td>28.09.2024</td>
+                <td>28.10.2024</td>
+                <td>Pohjolan Voima Oyj</td>
+                <td class="code">4000</td>
+                <td class="num">742,180.00</td>
+                <td><span class="stamp paid">Paid</span></td>
+                <td><button class="btn quiet" type="button">View</button></td>
+              </tr>
+              <tr>
+                <td class="code">INV-2024-0415</td>
+                <td>26.09.2024</td>
+                <td>26.10.2024</td>
+                <td>Wärtsilä Finland Oy</td>
+                <td class="code">4030</td>
+                <td class="num">96,480.00</td>
+                <td><span class="stamp paid">Paid</span></td>
+                <td><button class="btn quiet" type="button">View</button></td>
+              </tr>
+              <tr>
+                <td class="code">INV-2024-0410</td>
+                <td>24.09.2024</td>
+                <td>24.10.2024</td>
+                <td>Vaasan Sähköverkko Oy</td>
+                <td class="code">4010</td>
+                <td class="num">132,640.00</td>
+                <td><span class="stamp open">Open</span></td>
+                <td><button class="btn quiet" type="button">View</button></td>
+              </tr>
+              <tr>
+                <td class="code">INV-2024-0416</td>
+                <td>20.09.2024</td>
+                <td>20.10.2024</td>
+                <td>VEO Oy</td>
+                <td class="code">4030</td>
+                <td class="num">80,580.00</td>
+                <td><span class="stamp paid">Paid</span></td>
+                <td><button class="btn quiet" type="button">View</button></td>
+              </tr>
+              <tr>
+                <td class="code">INV-2024-0409</td>
+                <td>18.09.2024</td>
+                <td>18.10.2024</td>
+                <td>EPV Energia Oy</td>
+                <td class="code">4000</td>
+                <td class="num">309,300.00</td>
+                <td><span class="stamp open">Open</span></td>
+                <td><button class="btn quiet" type="button">View</button></td>
+              </tr>
+              <tr>
+                <td class="code">INV-2024-0408</td>
+                <td>12.09.2024</td>
+                <td>12.10.2024</td>
+                <td>Vaasa Personnel Services</td>
+                <td class="code">4020</td>
+                <td class="num">248,640.00</td>
+                <td><span class="stamp paid">Paid</span></td>
+                <td><button class="btn quiet" type="button">View</button></td>
+              </tr>
+              <tr>
+                <td class="code">INV-2024-0407</td>
+                <td>05.09.2024</td>
+                <td>05.10.2024</td>
+                <td>ABB Finland Oy</td>
+                <td class="code">4030</td>
+                <td class="num">118,900.00</td>
+                <td><span class="stamp disputed">Disputed</span></td>
+                <td><button class="btn quiet" type="button">Resolve</button></td>
+              </tr>
+              <tr>
+                <td class="code">INV-2024-0404</td>
+                <td>30.08.2024</td>
+                <td>29.09.2024</td>
+                <td>Pohjolan Voima Oyj</td>
+                <td class="code">4000</td>
+                <td class="num">681,450.00</td>
+                <td><span class="stamp paid">Paid</span></td>
+                <td><button class="btn quiet" type="button">View</button></td>
+              </tr>
+              <tr>
+                <td class="code">INV-2024-0406</td>
+                <td>29.08.2024</td>
+                <td>28.09.2024</td>
+                <td>Fingrid Oyj</td>
+                <td class="code">4010</td>
+                <td class="num">142,760.00</td>
+                <td><span class="stamp paid">Paid</span></td>
+                <td><button class="btn quiet" type="button">View</button></td>
+              </tr>
+              <tr>
+                <td class="code">INV-2024-0405</td>
+                <td>27.08.2024</td>
+                <td>26.09.2024</td>
+                <td>Wärtsilä Finland Oy</td>
+                <td class="code">4030</td>
+                <td class="num">58,920.00</td>
+                <td><span class="stamp overdue">Overdue</span></td>
+                <td><button class="btn quiet" type="button">Remind</button></td>
+              </tr>
+              <tr>
+                <td class="code">INV-2024-0403</td>
+                <td>15.08.2024</td>
+                <td>14.09.2024</td>
+                <td>Vaasan Sähköverkko Oy</td>
+                <td class="code">4010</td>
+                <td class="num">128,310.00</td>
+                <td><span class="stamp paid">Paid</span></td>
+                <td><button class="btn quiet" type="button">View</button></td>
+              </tr>
+              <tr>
+                <td class="code">INV-2024-0402</td>
+                <td>08.08.2024</td>
+                <td>07.09.2024</td>
+                <td>EPV Energia Oy</td>
+                <td class="code">4000</td>
+                <td class="num">296,310.00</td>
+                <td><span class="stamp paid">Paid</span></td>
+                <td><button class="btn quiet" type="button">View</button></td>
+              </tr>
+              <tr>
+                <td class="code">INV-2024-0401</td>
+                <td>01.08.2024</td>
+                <td>31.08.2024</td>
+                <td>Fingrid Oyj</td>
+                <td class="code">4010</td>
+                <td class="num">139,480.00</td>
+                <td><span class="stamp paid">Paid</span></td>
+                <td><button class="btn quiet" type="button">View</button></td>
+              </tr>
+              <tr>
+                <td class="code">INV-2024-0400</td>
+                <td>26.07.2024</td>
+                <td>25.08.2024</td>
+                <td>VEO Oy</td>
+                <td class="code">4030</td>
+                <td class="num">41,260.00</td>
+                <td><span class="stamp paid">Paid</span></td>
+                <td><button class="btn quiet" type="button">View</button></td>
+              </tr>
+              <tr>
+                <td class="code">INV-2024-0399</td>
+                <td>19.07.2024</td>
+                <td>18.08.2024</td>
+                <td>Pohjolan Voima Oyj</td>
+                <td class="code">4000</td>
+                <td class="num">712,640.00</td>
+                <td><span class="stamp paid">Paid</span></td>
+                <td><button class="btn quiet" type="button">View</button></td>
+              </tr>
+              <tr>
+                <td class="code">INV-2024-0397</td>
+                <td>11.07.2024</td>
+                <td>10.08.2024</td>
+                <td>Vaasan Sähköverkko Oy</td>
+                <td class="code">4010</td>
+                <td class="num">121,050.00</td>
+                <td><span class="stamp paid">Paid</span></td>
+                <td><button class="btn quiet" type="button">View</button></td>
+              </tr>
+              <tr>
+                <td class="code">INV-2024-0398</td>
+                <td>11.07.2024</td>
+                <td>10.08.2024</td>
+                <td>Vaasa Personnel Services</td>
+                <td class="code">4020</td>
+                <td class="num">245,400.00</td>
+                <td><span class="stamp paid">Paid</span></td>
+                <td><button class="btn quiet" type="button">View</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="inv-totals">
+          <div class="pair"><span class="k">Posted · 19 invoices</span><span class="v">4,698,700.00</span></div>
+          <div class="pair"><span class="k">Held · 1 invoice</span><span class="v debit">34,180.00</span></div>
+          <div class="pair"><span class="k">Register total · 20</span><span class="v">4,732,880.00</span></div>
+        </div>
+      </section>
+
+      <div class="grid grid-2">
+        <section class="panel" aria-labelledby="aging-h">
+          <div class="panel-head">
+            <h3 id="aging-h">Outstanding by age</h3>
+            <span class="meta">04.10.2024 · 908,120.00 open</span>
+          </div>
+          <div class="panel-body">
+            <div class="bars">
+              <div class="bar-line"><span class="lbl">Current</span><span class="track"><span class="fill" style="width:76.7%"></span></span><span class="val">696,120.00</span></div>
+              <div class="bar-line"><span class="lbl">1–30 days</span><span class="track"><span class="fill over" style="width:6.5%"></span></span><span class="val">58,920.00</span></div>
+              <div class="bar-line"><span class="lbl">31–60 days</span><span class="track"><span class="fill" style="width:0%"></span></span><span class="val">0.00</span></div>
+              <div class="bar-line"><span class="lbl">Disputed / held</span><span class="track"><span class="fill over" style="width:16.8%"></span></span><span class="val">153,080.00</span></div>
+            </div>
+            <div class="msg warn">
+              <span class="mark">!</span>
+              <span><strong>One invoice is past due:</strong> INV-2024-0405 (Wärtsilä, 58,920.00, due 26.09.2024). Payment terms are 30 days net; late interest accrues at 8.0% from the due date.</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="match-h">
+          <div class="panel-head">
+            <h3 id="match-h">Three-way match exceptions</h3>
+            <span class="meta">2 open</span>
+          </div>
+          <div class="panel-body">
+            <table class="ledger-lines">
+              <thead>
+                <tr>
+                  <th scope="col">Invoice</th>
+                  <th scope="col">Vendor</th>
+                  <th scope="col">Exception</th>
+                  <th scope="col" class="num">Amount</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>INV-2024-0419</td>
+                  <td class="desc">EPV Energia Oy</td>
+                  <td class="desc">Volume: 246 MWh invoiced, 240 MWh received</td>
+                  <td class="num">34,180.00</td>
+                </tr>
+                <tr>
+                  <td>INV-2024-0407</td>
+                  <td class="desc">ABB Finland Oy</td>
+                  <td class="desc">Rate: 12.0% above framework, 14.08.2024</td>
+                  <td class="num">118,900.00</td>
+                </tr>
+              </tbody>
+            </table>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:9px">
+              <button class="btn" type="button">Open exception queue</button>
+              <button class="btn" type="button" disabled title="Held invoice cannot be approved until the volume is reconfirmed">Approve INV-2024-0419</button>
+              <button class="btn quiet" type="button">Message accounts payable</button>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <ul class="notes" aria-label="Notes to the invoice register">
+        <li><span class="n">1</span><span>Amounts are net of VAT. The register covers supplier invoices only; customer invoicing is reported separately in the sales ledger.</span></li>
+        <li><span class="n">2</span><span>Posted invoices total <b>4,698,700.00</b> and reconcile to operating costs on page 1 and to the Q3 subtotal on page 2.</span></li>
+        <li><span class="n">3</span><span>INV-2024-0419 is held in the register but excluded from account 4000, the Q3 totals and the year-to-date figures.</span></li>
+      </ul>
+
+      <div class="colophon">
+        <span>Vaasan Energia Oy · Kirkkopuistikko 12, 65100 Vaasa · +358 6 325 4100</span>
+        <span class="page">2024-Q3 / INVOICE REGISTER / PAGE 3 OF 4</span>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

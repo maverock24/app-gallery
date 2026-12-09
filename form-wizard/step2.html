@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grant Application — Step 2: project</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="scanlines" aria-hidden="true"></div>
+
+<header class="masthead">
+  <div class="mast-left"><span class="prompt">#</span> grantos 2.4 <span class="sep">::</span> kulturfoerderung region nord <span class="sep">::</span> digital heritage 2025</div>
+  <div class="mast-right"><span>session</span> <b>0x4f2a</b> <span>appl</span> <b>0173</b> <span class="caret" aria-hidden="true"></span></div>
+</header>
+
+<div class="shell">
+  <nav class="steps" aria-label="Application steps">
+    <p class="steps-title"># steps</p>
+    <a class="step is-done" href="index.html"><span class="mk">[x]</span><span class="no">01</span><span class="nm">applicant</span></a>
+    <a class="step is-current" href="step2.html" aria-current="page"><span class="mk">[..]</span><span class="no">02</span><span class="nm">project</span></a>
+    <a class="step" href="step3.html"><span class="mk">[ ]</span><span class="no">03</span><span class="nm">budget</span></a>
+    <a class="step" href="review.html"><span class="mk">[ ]</span><span class="no">04</span><span class="nm">review</span></a>
+    <a class="step" href="done.html"><span class="mk">[ ]</span><span class="no">05</span><span class="nm">receipt</span></a>
+    <p class="steps-foot">
+      applicant<br>
+      <span class="k">Waldbach Kulturverein e.V.</span><br>
+      programme <span class="k">DH-2025</span>
+    </p>
+  </nav>
+
+  <main>
+    <div class="pagehead">
+      <h1>02 project <span class="sub">/ title + objectives + files</span></h1>
+      <span class="stepof">step 2 of 4</span>
+    </div>
+    <div class="ascii" aria-hidden="true">──────────────────────────────────────────────────────────────────────────────────────────────</div>
+    <p class="crumb">home / applications / 0173 / <a href="step2.html">project</a></p>
+
+    <form action="#" method="get" novalidate>
+      <fieldset>
+        <legend><span class="tag"># a.</span> the project</legend>
+        <div class="grid2">
+          <p class="field">
+            <label for="title">project title <span class="req">*</span></label>
+            <input type="text" id="title" name="title" value="Uferklang: riverbank field recordings 1974-1999">
+          </p>
+          <p class="field">
+            <label for="code">short code</label>
+            <input type="text" id="code" name="code" value="RBSA-25">
+            <span class="msg hint">printed on every annex and on the postal file</span>
+          </p>
+          <p class="field">
+            <label for="programme">programme line <span class="req">*</span></label>
+            <select id="programme" name="programme">
+              <option selected>Digital Heritage 2025 — axis B, digitisation</option>
+              <option>Digital Heritage 2025 — axis A, preservation</option>
+              <option>Digital Heritage 2025 — axis C, mediation</option>
+            </select>
+          </p>
+          <p class="field">
+            <label for="category">category <span class="req">*</span></label>
+            <select id="category" name="category">
+              <option>digitisation of analogue carriers</option>
+              <option selected>archive access and outreach</option>
+              <option>training and knowledge transfer</option>
+              <option>conservation of born-digital work</option>
+            </select>
+          </p>
+          <p class="field">
+            <label for="start">start date <span class="req">*</span></label>
+            <input type="date" id="start" name="start" value="2025-05-01">
+          </p>
+          <p class="field">
+            <label for="end">end date <span class="req">*</span></label>
+            <input type="date" id="end" name="end" value="2026-04-30">
+          </p>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="tag"># b.</span> summary</legend>
+        <p class="field">
+          <label for="summary">plain-language summary, 600 characters maximum <span class="req">*</span></label>
+          <textarea id="summary" name="summary" rows="7" aria-describedby="summary-count">Between 1974 and 1999 the Waldbach volunteer sound group taped 428 hours of riverbank work songs, mill noise and flood reports on quarter-inch tape. The reels are now in a cellar that floods. Uferklang moves them to a climate-controlled shelf, digitises them at 96 kHz / 24 bit, and publishes a rights-cleared listening edition with transcripts in Alemannic and German, so the recordings stay usable by schools and by the families who made them. Two paid archive assistants do the transfer; the Verein keeps the originals.</textarea>
+        </p>
+        <p class="summary-line">
+          <span class="msg hint" id="summary-count"><span class="amber">522</span> / 600 characters</span>
+          <span class="msg warn">! review panel reads the first 380 characters in the shortlist sheet</span>
+        </p>
+        <p class="field">
+          <label for="location">where the work happens</label>
+          <input type="text" id="location" name="location" value="Waldbach community archive, Muehlgasse 14, 79104 Freiburg">
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="tag"># c.</span> objectives <span class="tag">(3 rows, 100% weight)</span></legend>
+        <table>
+          <caption>weights must total 100 before review will accept the step.</caption>
+          <thead>
+            <tr><th scope="col">#</th><th scope="col">objective</th><th scope="col" class="num">weight %</th><th scope="col">remove</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="idx">01</td>
+              <td><input type="text" name="obj-1" value="Stabilise and rehouse 428 hours of quarter-inch tape" aria-label="Objective 1"></td>
+              <td class="num"><input type="number" class="amount" name="obj-1-w" value="40" min="0" max="100" aria-label="Objective 1 weight in percent"></td>
+              <td><button class="linkish" type="button">remove</button></td>
+            </tr>
+            <tr>
+              <td class="idx">02</td>
+              <td><input type="text" name="obj-2" value="Digitise to 96 kHz / 24 bit with checksummed copies" aria-label="Objective 2"></td>
+              <td class="num"><input type="number" class="amount" name="obj-2-w" value="35" min="0" max="100" aria-label="Objective 2 weight in percent"></td>
+              <td><button class="linkish" type="button">remove</button></td>
+            </tr>
+            <tr>
+              <td class="idx">03</td>
+              <td><input type="text" name="obj-3" value="Publish 60 listening items with Alemannic transcripts" aria-label="Objective 3"></td>
+              <td class="num"><input type="number" class="amount" name="obj-3-w" value="25" min="0" max="100" aria-label="Objective 3 weight in percent"></td>
+              <td><button class="linkish" type="button">remove</button></td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td></td>
+              <td><span class="dim">sum of weights</span></td>
+              <td class="num">100 %</td>
+              <td></td>
+            </tr>
+          </tfoot>
+        </table>
+        <div class="actions" style="margin-top:10px;border-top:0;padding-top:0">
+          <button class="btn" type="button"><span class="b">[ </span>+ add objective<span class="b"> ]</span></button>
+          <span class="dim">maximum 6 rows</span>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="tag"># d.</span> attachments <span class="tag">(2 files, 296 KB)</span></legend>
+        <table>
+          <thead>
+            <tr><th scope="col">file</th><th scope="col">size</th><th scope="col">uploaded</th><th scope="col">state</th><th scope="col">action</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>budget_annex_A.xlsx</td>
+              <td class="num">84 KB</td>
+              <td>2025-04-11 13:58</td>
+              <td><span class="dim">[x]</span> parsed, totals match step 03</td>
+              <td><button class="linkish" type="button">replace</button></td>
+            </tr>
+            <tr>
+              <td>register_extract_2019.pdf</td>
+              <td class="num">212 KB</td>
+              <td>2025-04-11 14:01</td>
+              <td><span class="busy"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span> scanning pages</span></td>
+              <td><button class="linkish" type="button">cancel</button></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="empty" style="margin-top:12px">
+          <span class="big">[ ] no further attachments queued</span>
+          accepted: pdf, xlsx, wav manifest, tiff contact sheet. 20 MB per file, 8 files per application.
+        </div>
+        <div class="grid2" style="margin-top:12px">
+          <p class="field">
+            <label for="upload">add a file</label>
+            <input type="file" id="upload" name="upload" multiple>
+          </p>
+          <p class="field">
+            <label for="licence">rights status of the material <span class="req">*</span></label>
+            <select id="licence" name="licence">
+              <option selected>Verein holds the rights, heirs notified</option>
+              <option>rights cleared for archive use only</option>
+              <option>rights pending, access embargoed until 2027</option>
+            </select>
+          </p>
+        </div>
+      </fieldset>
+
+      <div class="actions">
+        <a class="btn" href="index.html"><span class="b">[ </span>&#8592; back: 01 applicant<span class="b"> ]</span></a>
+        <button class="btn" type="submit"><span class="b">[ </span>save draft<span class="b"> ]</span></button>
+        <span class="spacer"></span>
+        <span class="dim">2 warnings do not block progress</span>
+        <a class="btn btn-primary" href="step3.html"><span class="b">[ </span>next: 03 budget<span class="b"> → ]</span></a>
+      </div>
+    </form>
+
+    <div class="notice warn" style="margin-top:16px">
+      <span class="hd">[warn] summary length</span>
+      <p>522 of 600 characters. the shortlist sheet truncates at 380, so the last sentence about the Verein keeping the originals will not be read by the panel. shorten, or leave it for the full review.</p>
+    </div>
+  </main>
+
+  <aside class="help">
+    <h2><span class="pfx">--</span>help project</h2>
+    <p>one application may name one project. split a programme of work only if each part stands alone as a public output.</p>
+    <p class="cmd"><span class="flag">--summary</span> 600 chars</p>
+    <p>no marketing language. say what the material is, what you will do to it, and who can use it afterwards.</p>
+    <p class="cmd"><span class="flag">--objectives</span> weights</p>
+    <p>weights drive the panel score. three rows at 40 / 35 / 25 is the usual shape for a 12-month digitisation.</p>
+
+    <h2><span class="pfx">--</span>eligibility reminder</h2>
+    <div class="kv"><span>applicant</span><b>non-profit</b></div>
+    <div class="kv"><span>register extract</span><b>valid</b></div>
+    <div class="kv"><span>2024 audit</span><b>closed</b></div>
+    <div class="kv"><span>turnover cap</span><b>412,880 / 900,000</b></div>
+
+    <h2><span class="pfx">--</span>uploads</h2>
+    <div class="empty">
+      <span class="big">[ ] no rejected files</span>
+      the scanner rejected nothing in this session.
+    </div>
+  </aside>
+</div>
+
+<footer class="statusbar">
+  <span class="lbl">status:</span> step 2/4
+  <span class="lbl">summary</span> 522/600 chars
+  <span class="lbl">objectives</span> 3, weights 100%
+  <span class="lbl">files</span> 2
+  <span class="lbl">warnings</span> <span class="warn">1</span>
+  <span class="spacer"></span>
+  <span class="lbl">saved</span> 14:05:40
+</footer>
+</body>
+</html>

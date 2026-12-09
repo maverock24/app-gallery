@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Macros · Pomelo Support</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="memphis" aria-hidden="true">
+  <span class="shape shape--ring"></span>
+  <span class="shape shape--ring-sm"></span>
+  <span class="shape shape--tri"></span>
+  <span class="shape shape--tri-coral"></span>
+  <span class="shape shape--squiggle"></span>
+</div>
+
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Pomelo Support</a>
+
+  <form class="topsearch" role="search" action="index.html" method="get">
+    <label class="sr-only" for="global-search">Search tickets, customers and macros</label>
+    <input id="global-search" name="q" type="search" placeholder="Search tickets, customers, macros" value="safari">
+    <span class="kbd">/</span>
+    <button class="go" type="submit">Search</button>
+  </form>
+
+  <div class="topbar-right">
+    <button class="btn primary" type="button">New ticket</button>
+    <button class="icon-btn" type="button" aria-label="Notifications, 4 unread">
+      <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8a5 5 0 0110 0v3l1.6 2.6H3.4L5 11V8z" fill="none" stroke="#1b1b1b" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.2 16a1.9 1.9 0 003.6 0" fill="none" stroke="#1b1b1b" stroke-width="1.8"/></svg>
+      <span class="dot" aria-hidden="true"></span>
+    </button>
+    <button class="agent-chip" type="button">
+      <span class="avatar" aria-hidden="true">RH</span>
+      <span>
+        <span class="who">Rowan Hale</span>
+        <span class="role">Support lead</span>
+      </span>
+    </button>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="rail" aria-label="Queues and records">
+    <span class="rail-label">Queues</span>
+    <nav class="rail-nav" aria-label="Queues">
+      <a class="q-link" href="index.html">
+        <span class="q-mark" aria-hidden="true"></span>
+        <span>All open</span>
+        <span class="q-num">10</span>
+      </a>
+      <a class="q-link" href="index.html?priority=urgent">
+        <span class="q-mark urgent" aria-hidden="true"></span>
+        <span>Urgent</span>
+        <span class="q-num">2</span>
+      </a>
+      <a class="q-link" href="index.html?assignee=none">
+        <span class="q-mark unassigned" aria-hidden="true"></span>
+        <span>Unassigned</span>
+        <span class="q-num">2</span>
+      </a>
+      <a class="q-link" href="index.html?status=pending">
+        <span class="q-mark pending" aria-hidden="true"></span>
+        <span>Pending</span>
+        <span class="q-num">2</span>
+      </a>
+      <a class="q-link" href="index.html?assignee=me">
+        <span class="q-mark mine" aria-hidden="true"></span>
+        <span>Assigned to me</span>
+        <span class="q-num">3</span>
+      </a>
+    </nav>
+
+    <span class="rail-label">Records</span>
+    <nav class="rail-nav" aria-label="Records">
+      <a class="q-link" href="customers.html">
+        <span class="q-mark" aria-hidden="true"></span>
+        <span>Customers</span>
+        <span class="q-num">248</span>
+      </a>
+      <a class="q-link" href="macros.html" aria-current="page">
+        <span class="q-mark" aria-hidden="true"></span>
+        <span>Macros</span>
+        <span class="q-num">18</span>
+      </a>
+      <a class="q-link" href="ticket.html">
+        <span class="q-mark urgent" aria-hidden="true"></span>
+        <span>Open #4821</span>
+      </a>
+    </nav>
+
+    <div class="rail-card">
+      <p class="rail-card-title">Macro use today</p>
+      <p class="rail-card-big">42</p>
+      <p class="rail-card-sub">34% of all replies · 4.1m saved each</p>
+      <div class="sla-bar" role="img" aria-label="Macros cover 34 percent of replies today"><span style="width:34%"></span></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="wrap">
+
+      <div class="page-head">
+        <div class="grow">
+          <p class="eyebrow">Macros · 18 saved · 3 categories</p>
+          <h1>Macros</h1>
+          <p class="lede">Reusable replies for the billing, troubleshooting and closing queues. Variables fill in from the ticket.</p>
+        </div>
+        <div class="page-actions">
+          <button class="btn primary" type="button">New macro</button>
+          <a class="btn" href="ticket.html">Use in a ticket</a>
+        </div>
+      </div>
+
+      <div class="macro-grid">
+        <section class="panel" aria-labelledby="macro-list-title">
+          <div class="panel-head">
+            <h2 id="macro-list-title">Saved macros</h2>
+            <span class="count">18</span>
+          </div>
+
+          <div class="field" style="margin-bottom:12px;">
+            <label for="macro-filter">Filter macros</label>
+            <input id="macro-filter" type="search" placeholder="Name or variable" value="checkout">
+          </div>
+
+          <p class="macro-cat">Billing</p>
+          <ul class="macro-list">
+            <li>
+              <button class="macro-link" type="button" aria-current="true">
+                <strong>Checkout: Safari workaround</strong>
+                <span>34 uses · billing, safari</span>
+              </button>
+            </li>
+            <li>
+              <button class="macro-link" type="button">
+                <strong>Send a retry link</strong>
+                <span>21 uses · billing</span>
+              </button>
+            </li>
+            <li>
+              <button class="macro-link" type="button">
+                <strong>Invoice copy request</strong>
+                <span>47 uses · invoices, tax</span>
+              </button>
+            </li>
+            <li>
+              <button class="macro-link" type="button">
+                <strong>Refund processed</strong>
+                <span>12 uses · refunds</span>
+              </button>
+            </li>
+          </ul>
+
+          <p class="macro-cat">Troubleshooting</p>
+          <ul class="macro-list">
+            <li>
+              <button class="macro-link" type="button">
+                <strong>Known issue: engineering confirmed</strong>
+                <span>28 uses · platform</span>
+              </button>
+            </li>
+            <li>
+              <button class="macro-link" type="button">
+                <strong>Ask for a build string</strong>
+                <span>19 uses · platform</span>
+              </button>
+            </li>
+            <li>
+              <button class="macro-link" type="button">
+                <strong>Clear browser cache steps</strong>
+                <span>63 uses · onboarding</span>
+              </button>
+            </li>
+          </ul>
+
+          <p class="macro-cat">Closing</p>
+          <ul class="macro-list">
+            <li>
+              <button class="macro-link" type="button">
+                <strong>Close: waiting on customer</strong>
+                <span>51 uses · all queues</span>
+              </button>
+            </li>
+            <li>
+              <button class="macro-link" type="button">
+                <strong>Close: resolved with summary</strong>
+                <span>88 uses · all queues</span>
+              </button>
+            </li>
+          </ul>
+        </section>
+
+        <div>
+          <section class="panel" aria-labelledby="preview-title">
+            <div class="panel-head">
+              <h2 id="preview-title">Preview</h2>
+              <span class="tag t-teal">Billing</span>
+              <span class="push"><button class="btn sm" type="button">Copy text</button></span>
+            </div>
+
+            <ul class="stat-row">
+              <li><b>34</b>uses this month</li>
+              <li><b>2h</b>since last use</li>
+              <li><b>9</b>replies this week</li>
+              <li><b>4.1m</b>saved per reply</li>
+            </ul>
+
+            <div class="preview-tools">
+              <div class="field">
+                <label for="macro-send-as">Send as</label>
+                <select id="macro-send-as">
+                  <option>Public reply</option>
+                  <option>Internal note</option>
+                </select>
+              </div>
+              <a class="btn sm primary push" href="ticket.html">Insert into #4821</a>
+            </div>
+
+            <div class="macro-body">
+              <p>Hi <span class="var">{{ticket.customer_first_name}}</span>,</p>
+              <p>Thanks for the report. We can confirm that checkout fails on Safari 17.2 only and that 17.3 completes the order normally.</p>
+              <p>Two details help us move this along:</p>
+              <ul class="bullets">
+                <li>the build string from the affected machine</li>
+                <li>whether the order used a saved card or a new one</li>
+              </ul>
+              <p>If an order is stuck, the retry link below completes it for most accounts. Ask the customer to remove and re-add a saved card if validation still fails.</p>
+              <p>We will come back as soon as QA signs off the patch, usually the same day.</p>
+              <p><span class="var">{{agent.first_name}}</span><br>Pomelo Support · ticket <span class="var">{{ticket.id}}</span></p>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="builder-title">
+            <div class="panel-head">
+              <h2 id="builder-title">Edit macro</h2>
+              <span class="tag">Built-in</span>
+              <span class="push muted" style="font-size:12px;">Last edited 12 Nov by Rowan Hale</span>
+            </div>
+
+            <div class="error-box" style="margin-bottom:14px;">
+              <span class="mark" aria-hidden="true">!</span>
+              <div>
+                <strong>Unknown variable in the body</strong>
+                <p><span class="var bad">{{ticket.first_nam}}</span> is not a field on a ticket. Did you mean <span class="var">{{ticket.customer_first_name}}</span>?</p>
+                <p style="margin-top:8px;"><button class="btn sm" type="button">Use the suggestion</button></p>
+              </div>
+            </div>
+
+            <form class="macro-form" action="macros.html" method="post">
+              <div class="row">
+                <div>
+                  <label for="m-name">Macro name</label>
+                  <input id="m-name" name="name" type="text" value="Checkout: Safari workaround" required>
+                </div>
+                <div>
+                  <label for="m-category">Category</label>
+                  <select id="m-category" name="category">
+                    <option selected>Billing</option>
+                    <option>Troubleshooting</option>
+                    <option>Closing</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="row">
+                <div>
+                  <label for="m-queue">Applies to queue</label>
+                  <select id="m-queue" name="queue">
+                    <option selected>Billing support</option>
+                    <option>Platform</option>
+                    <option>Onboarding</option>
+                    <option>All queues</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="m-variable">Insert variable</label>
+                  <select id="m-variable" name="variable">
+                    <option>{{ticket.customer_first_name}}</option>
+                    <option>{{ticket.customer_company}}</option>
+                    <option>{{ticket.id}}</option>
+                    <option>{{agent.first_name}}</option>
+                    <option>{{ticket.sla_due}}</option>
+                    <option>{{ticket.order_ids}}</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="m-body">Body</label>
+                <textarea id="m-body" name="body" rows="9">Hi {{ticket.customer_first_name}},
+
+Thanks for the report. We can confirm that checkout fails on Safari 17.2 only and that 17.3 completes the order normally.
+
+We will come back as soon as QA signs off the patch, usually the same day.
+
+{{agent.first_name}}
+Pomelo Support · ticket {{ticket.id}} · {{ticket.first_nam}}</textarea>
+              </div>
+
+              <div class="actions">
+                <button class="btn primary" type="submit">Save macro</button>
+                <button class="btn" type="button">Preview changes</button>
+                <button class="btn" type="button">Duplicate</button>
+                <button class="btn" type="button" disabled aria-describedby="delete-hint">Delete</button>
+                <span class="push muted" style="font-size:12px;">Saved 4 minutes ago</span>
+              </div>
+              <p class="muted" id="delete-hint" style="margin:0;font-size:12px;">Built-in macros cannot be deleted. Duplicate one to make an editable copy.</p>
+            </form>
+          </section>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+</body>
+</html>

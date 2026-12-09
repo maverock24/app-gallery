@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audit log · Switchboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to audit log</a>
+
+  <header class="topbar">
+    <a class="wordmark" href="index.html"><span class="glyph" aria-hidden="true"></span>Switchboard <small>flags</small></a>
+    <span class="plate"><span class="plate-tag">env</span><span class="plate-val">production</span></span>
+    <form class="searchbox" role="search" action="index.html" method="get">
+      <label for="q">find</label>
+      <input id="q" type="search" name="q" placeholder="flag key, owner, tag" autocomplete="off">
+    </form>
+    <span class="spacer"></span>
+    <span class="person"><span class="sig" aria-hidden="true"></span>a.osei · approver</span>
+  </header>
+
+  <div class="shell">
+    <nav class="rail" aria-label="Sections">
+      <div class="rail-title">Drawing set</div>
+      <a href="index.html"><span class="idx">01</span>Flags</a>
+      <a href="flag.html"><span class="idx">02</span>Flag detail</a>
+      <a href="audit.html" aria-current="page"><span class="idx">03</span>Audit log</a>
+      <a href="environments.html"><span class="idx">04</span>Environments</a>
+      <div class="measure rail-measure"><span>7</span><span class="line" aria-hidden="true"></span><span>entries</span></div>
+      <p class="rail-note">Entries are append only and retained <b>24 months</b>. Promotion, rollout, targeting and kill switch events all land here. Nothing can be edited or deleted, including by an Owner.</p>
+    </nav>
+
+    <main class="sheet" id="main">
+      <div class="sec-head">
+        <span class="idx">03</span>
+        <div>
+          <h1>Audit log</h1>
+          <div class="sub">7 entries · 08 Mar 2025 10:05 → 12 Mar 2025 14:22 · newest first · append only</div>
+        </div>
+        <div class="right">
+          <button class="btn" type="button">Verify chain</button>
+          <a class="btn primary" href="index.html">Back to flags</a>
+        </div>
+      </div>
+      <div class="measure">
+        <span>window 5 days</span>
+        <span class="line" aria-hidden="true"></span>
+        <span class="val">7 of 412 entries</span>
+        <span class="line" aria-hidden="true"></span>
+        <span>hash chained</span>
+      </div>
+
+      <div class="msg ok" role="status">
+        <span class="tag">chain</span>
+        <p>Hash chain verified at 14:20. The last entry hashes to <b>9f21ac…c07d</b> and links to the previous block. Export includes the chain so a reviewer can re-verify offline.</p>
+      </div>
+
+      <form class="filters" action="audit.html" method="get" aria-label="Filter audit entries">
+        <div class="field">
+          <label for="a-actor">Actor</label>
+          <select id="a-actor" name="actor">
+            <option selected>Anyone</option>
+            <option>t.lindqvist</option>
+            <option>p.raman</option>
+            <option>e.voss</option>
+            <option>d.okonkwo</option>
+            <option>s.marchetti</option>
+            <option>a.osei</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="a-action">Action</label>
+          <select id="a-action" name="action">
+            <option selected>All actions</option>
+            <option>rollout.update</option>
+            <option>rule.create</option>
+            <option>targeting.update</option>
+            <option>flag.enable</option>
+            <option>flag.create</option>
+            <option>killswitch.engage</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="a-flag">Flag</label>
+          <select id="a-flag" name="flag">
+            <option selected>All flags</option>
+            <option>new_hype_player</option>
+            <option>checkout_v2</option>
+            <option>dark_mode_shell</option>
+            <option>ai_caption_beta</option>
+            <option>search_rerank_v3</option>
+            <option>billing_dunning</option>
+            <option>onboarding_coach</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="a-window">Window</label>
+          <select id="a-window" name="window">
+            <option>Last 24 hours</option>
+            <option selected>08–12 Mar 2025</option>
+            <option>Last 30 days</option>
+            <option>Last 12 months</option>
+          </select>
+        </div>
+        <div class="push"></div>
+        <button class="btn primary" type="submit">Apply</button>
+        <button class="btn" type="reset">Reset</button>
+      </form>
+
+      <section class="panel" aria-labelledby="log-h">
+        <div class="panel-head">
+          <h2 id="log-h"><span class="idx">03.1</span>Entries</h2>
+          <span class="meta">7 shown · before and after as recorded</span>
+        </div>
+        <table class="audit">
+          <caption class="sr">Audit entries with actor, action, flag, before and after state</caption>
+          <thead>
+            <tr>
+              <th scope="col">Time</th>
+              <th scope="col">Actor</th>
+              <th scope="col">Action</th>
+              <th scope="col">Flag</th>
+              <th scope="col">Before</th>
+              <th scope="col">After</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="when">12 Mar 11:02</td>
+              <td class="actor">t.lindqvist</td>
+              <td>rollout.update</td>
+              <td><a href="flag.html">new_hype_player</a></td>
+              <td><pre class="diff"><span class="del">prod.rollout = 10</span>
+<span class="del">guardrail.state = pass</span></pre></td>
+              <td><pre class="diff"><span class="add">prod.rollout = 25</span>
+<span class="add">guardrail.state = watch</span></pre></td>
+            </tr>
+            <tr>
+              <td class="when">12 Mar 10:48</td>
+              <td class="actor">t.lindqvist</td>
+              <td>rule.create</td>
+              <td><a href="flag.html">new_hype_player</a></td>
+              <td><pre class="diff"><span class="del">rules = 3</span>
+<span class="del">rule[04] = none</span></pre></td>
+              <td><pre class="diff"><span class="add">rules = 4</span>
+<span class="add">rule[04] = device.os in (android, ios)</span></pre></td>
+            </tr>
+            <tr>
+              <td class="when">12 Mar 09:14</td>
+              <td class="actor">p.raman</td>
+              <td>flag.enable</td>
+              <td><a href="flag.html">checkout_v2</a></td>
+              <td><pre class="diff"><span class="del">prod.enabled = false</span>
+<span class="del">prod.rollout = 0</span></pre></td>
+              <td><pre class="diff"><span class="add">prod.enabled = true</span>
+<span class="add">prod.rollout = 100</span></pre></td>
+            </tr>
+            <tr>
+              <td class="when">11 Mar 17:40</td>
+              <td class="actor">e.voss</td>
+              <td>rollout.update</td>
+              <td><a href="flag.html">dark_mode_shell</a></td>
+              <td><pre class="diff"><span class="del">stg.rollout = 25</span></pre></td>
+              <td><pre class="diff"><span class="add">stg.rollout = 50</span></pre></td>
+            </tr>
+            <tr>
+              <td class="when">11 Mar 16:02</td>
+              <td class="actor">d.okonkwo</td>
+              <td>killswitch.engage</td>
+              <td><a href="flag.html">ai_caption_beta</a></td>
+              <td><pre class="diff"><span class="del">stg.rollout = 25</span>
+<span class="del">kill = false</span></pre></td>
+              <td><pre class="diff"><span class="add">stg.rollout = 0</span>
+<span class="add">kill = true</span></pre></td>
+            </tr>
+            <tr>
+              <td class="when">10 Mar 16:22</td>
+              <td class="actor">s.marchetti</td>
+              <td>flag.create</td>
+              <td><a href="flag.html">search_rerank_v3</a></td>
+              <td><pre class="diff"><span class="del">key does not exist</span></pre></td>
+              <td><pre class="diff"><span class="add">dev.enabled = true</span>
+<span class="add">dev.rollout = 100</span></pre></td>
+            </tr>
+            <tr>
+              <td class="when">08 Mar 10:05</td>
+              <td class="actor">a.osei</td>
+              <td>targeting.update</td>
+              <td><a href="flag.html">billing_dunning</a></td>
+              <td><pre class="diff"><span class="del">rule = region == "EU"</span></pre></td>
+              <td><pre class="diff"><span class="add">rule = region in ("EU", "UK")</span></pre></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="tbl-foot">
+          <span>7 entries in window</span>
+          <span>·</span>
+          <span>chain head 9f21ac</span>
+          <div class="right">
+            <button class="btn small" type="button">Export JSON</button>
+            <button class="btn small" type="button" disabled aria-describedby="restore-why">Restore entry</button>
+          </div>
+        </div>
+      </section>
+      <p class="errline" id="restore-why" style="margin-top:6px">Restore is disabled for every entry. Audit rows are immutable by design; recover a state by editing the flag, which writes a new entry.</p>
+
+      <section class="panel" aria-labelledby="empty-h" style="margin-top:16px">
+        <div class="panel-head">
+          <h2 id="empty-h"><span class="idx">03.2</span>onboarding_coach · 08–12 Mar</h2>
+          <span class="meta">0 entries</span>
+        </div>
+        <div class="panel-body">
+          <p class="hint" style="margin-bottom:10px">No audit entries match this flag in the selected window. The last recorded change was 06 Mar 14:30, outside the 08–12 Mar filter.</p>
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+            <a class="btn small" href="audit.html#log-h">Widen to 06–12 Mar</a>
+            <button class="btn small" type="button">Clear actor filter</button>
+            <span class="hint" style="margin-left:auto">410 entries outside this view</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="foot">
+        <span>retention 24 months</span>
+        <a href="index.html">flags</a>
+        <a href="flag.html">flag detail</a>
+        <a href="environments.html">environments</a>
+        <span>chain verified 12 Mar 2025 · 14:20</span>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

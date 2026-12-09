@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ticket · Pomelo Support</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="memphis" aria-hidden="true">
+  <span class="shape shape--ring"></span>
+  <span class="shape shape--ring-sm"></span>
+  <span class="shape shape--disc"></span>
+  <span class="shape shape--tri"></span>
+  <span class="shape shape--tri-coral"></span>
+</div>
+
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Pomelo Support</a>
+
+  <form class="topsearch" role="search" action="index.html" method="get">
+    <label class="sr-only" for="global-search">Search tickets, customers and macros</label>
+    <input id="global-search" name="q" type="search" placeholder="Search tickets, customers, macros" value="4821">
+    <span class="kbd">/</span>
+    <button class="go" type="submit">Search</button>
+  </form>
+
+  <div class="topbar-right">
+    <button class="btn primary" type="button">New ticket</button>
+    <button class="icon-btn" type="button" aria-label="Notifications, 4 unread">
+      <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8a5 5 0 0110 0v3l1.6 2.6H3.4L5 11V8z" fill="none" stroke="#1b1b1b" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.2 16a1.9 1.9 0 003.6 0" fill="none" stroke="#1b1b1b" stroke-width="1.8"/></svg>
+      <span class="dot" aria-hidden="true"></span>
+    </button>
+    <button class="agent-chip" type="button">
+      <span class="avatar" aria-hidden="true">RH</span>
+      <span>
+        <span class="who">Rowan Hale</span>
+        <span class="role">Support lead</span>
+      </span>
+    </button>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="rail" aria-label="Queues and records">
+    <span class="rail-label">Queues</span>
+    <nav class="rail-nav" aria-label="Queues">
+      <a class="q-link" href="index.html">
+        <span class="q-mark" aria-hidden="true"></span>
+        <span>All open</span>
+        <span class="q-num">10</span>
+      </a>
+      <a class="q-link" href="index.html?priority=urgent">
+        <span class="q-mark urgent" aria-hidden="true"></span>
+        <span>Urgent</span>
+        <span class="q-num">2</span>
+      </a>
+      <a class="q-link" href="index.html?assignee=none">
+        <span class="q-mark unassigned" aria-hidden="true"></span>
+        <span>Unassigned</span>
+        <span class="q-num">2</span>
+      </a>
+      <a class="q-link" href="index.html?status=pending">
+        <span class="q-mark pending" aria-hidden="true"></span>
+        <span>Pending</span>
+        <span class="q-num">2</span>
+      </a>
+      <a class="q-link" href="index.html?assignee=me">
+        <span class="q-mark mine" aria-hidden="true"></span>
+        <span>Assigned to me</span>
+        <span class="q-num">3</span>
+      </a>
+    </nav>
+
+    <span class="rail-label">Records</span>
+    <nav class="rail-nav" aria-label="Records">
+      <a class="q-link" href="customers.html">
+        <span class="q-mark" aria-hidden="true"></span>
+        <span>Customers</span>
+        <span class="q-num">248</span>
+      </a>
+      <a class="q-link" href="macros.html">
+        <span class="q-mark" aria-hidden="true"></span>
+        <span>Macros</span>
+        <span class="q-num">18</span>
+      </a>
+      <a class="q-link" href="ticket.html" aria-current="page">
+        <span class="q-mark urgent" aria-hidden="true"></span>
+        <span>Open #4821</span>
+      </a>
+    </nav>
+
+    <div class="rail-card">
+      <p class="rail-card-title">This ticket</p>
+      <p class="rail-card-big">22m</p>
+      <p class="rail-card-sub">First response due 10:20</p>
+      <div class="sla-bar" role="img" aria-label="68 percent of the first response window has elapsed"><span style="width:68%;background:#ff6b6b"></span></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="wrap">
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Queue</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <a href="customers.html">Meridian Labs</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <span aria-current="page">#4821</span>
+      </nav>
+
+      <div class="page-head">
+        <div class="grow">
+          <p class="eyebrow">
+            <span class="prio urgent">Urgent</span> · Opened 09:42 by Julian Wei
+          </p>
+          <h1>Checkout fails on Safari 17</h1>
+          <p class="lede">
+            <span class="tag t-coral">billing</span>
+            <span class="tag">safari</span>
+            <span class="tag t-teal">first response due</span>
+            <span class="sla due" style="margin-left:6px;">22m left</span>
+          </p>
+        </div>
+        <div class="page-actions">
+          <button class="btn primary" type="button">Mark resolved</button>
+          <button class="btn" type="button">Snooze 1h</button>
+          <button class="btn" type="button" disabled aria-describedby="merge-hint">Merge ticket</button>
+        </div>
+      </div>
+      <p class="muted" id="merge-hint" style="margin:-12px 0 18px;font-size:12px;">Merging is unavailable while a first response is still due.</p>
+
+      <div class="ticket-grid">
+        <div>
+          <section class="panel" aria-labelledby="thread-title">
+            <div class="panel-head">
+              <h2 id="thread-title">Conversation</h2>
+              <span class="count">3</span>
+              <span class="push muted" style="font-size:12px;">1 internal note</span>
+            </div>
+
+            <div class="thread">
+              <article class="msg">
+                <div class="msg-head">
+                  <span class="avatar" aria-hidden="true">JW</span>
+                  <span class="who">Julian Wei</span>
+                  <span class="role">Customer</span>
+                  <span class="when">09:42</span>
+                </div>
+                <p>Three of our customers hit a blank page at the payment step on Safari 17.2. Chrome and Firefox both complete the order, so it is not their cards.</p>
+                <p>Order ids affected: <b>55810</b>, <b>55814</b> and <b>55820</b>. We are holding our release until this is sorted, so a same-day answer would help.</p>
+                <span class="attachment"><span class="file-ico" aria-hidden="true"></span> safari-console.txt · 14 KB</span>
+              </article>
+
+              <article class="msg reply">
+                <div class="msg-head">
+                  <span class="avatar" aria-hidden="true">RH</span>
+                  <span class="who">Rowan Hale</span>
+                  <span class="role">Agent</span>
+                  <span class="when">09:51</span>
+                </div>
+                <p>Thanks Julian, I can reproduce this on 17.2 only. 17.3 completes fine, which points at the card iframe rather than your integration.</p>
+                <p>Two questions so I can pin it down:</p>
+                <ul class="bullets">
+                  <li>Which build string does the affected machine report?</li>
+                  <li>Did 55820 use a saved card or a new one?</li>
+                </ul>
+                <p>I have also asked engineering whether the 4.8.1 patch covers this.</p>
+              </article>
+
+              <article class="msg">
+                <div class="msg-head">
+                  <span class="avatar" aria-hidden="true">JW</span>
+                  <span class="who">Julian Wei</span>
+                  <span class="role">Customer</span>
+                  <span class="when">10:04</span>
+                </div>
+                <p>Build is 17.2 (20621). A saved card, and the retry link you sent completed 55810 and 55814.</p>
+                <p>55820 still stalls at card validation. Console log attached to the first message, same error at the same line.</p>
+              </article>
+
+              <article class="note">
+                <span class="note-tag">Internal note</span>
+                <div class="msg-head">
+                  <span class="avatar xs" aria-hidden="true">TL</span>
+                  <span class="who">Tobias Lindqvist</span>
+                  <span class="role">Engineering</span>
+                  <span class="when">10:09</span>
+                </div>
+                <p>This is WebKit bug 25418, it only hits the card iframe on 17.2. The 4.8.1 patch is on staging now and QA signs off at 14:00.</p>
+                <p>Do not promise a release time to the customer until QA has signed off. If 55820 is a saved card, ask them to remove and re-add it in the meantime.</p>
+              </article>
+            </div>
+
+            <div class="composer">
+              <div class="composer-tabs" role="tablist" aria-label="Reply mode">
+                <button class="tab" type="button" role="tab" aria-selected="true" aria-controls="composer-body" id="tab-reply">Reply to customer</button>
+                <button class="tab note-tab" type="button" role="tab" aria-selected="false" aria-controls="composer-body" id="tab-note">Internal note</button>
+              </div>
+
+              <form action="ticket.html" method="post">
+                <div id="composer-body" role="tabpanel" aria-labelledby="tab-reply">
+                  <label class="sr-only" for="reply-body">Message body</label>
+                  <textarea id="reply-body" name="body" placeholder="Write to Julian Wei…">Hi Julian, thank you for the build string. We have confirmed this is a WebKit issue in 17.2 and a patch is with QA now. Could you ask the customer on 55820 to remove the saved card and add it again? That clears the validation stall in our test.</textarea>
+                  <p class="field-error" id="reply-error">Reply cannot be empty. Write a message or start from a macro.</p>
+                  <p class="muted" id="reply-status" role="status" style="margin:6px 0 0;font-size:12px;"></p>
+                </div>
+
+                <div class="composer-foot">
+                  <div class="field">
+                    <label for="composer-macro">Start from macro</label>
+                    <select id="composer-macro" name="macro">
+                      <option value="">Choose a macro</option>
+                      <option value="billing-safari">Checkout: Safari workaround</option>
+                      <option value="billing-link">Send a retry link</option>
+                      <option value="status-known">Known issue: engineering confirmed</option>
+                      <option value="close-waiting">Close: waiting on customer</option>
+                    </select>
+                  </div>
+                  <button class="btn" type="button">Attach file</button>
+                  <span class="push"></span>
+                  <button class="btn ghost" type="reset">Discard</button>
+                  <button class="btn primary" type="submit">Send reply</button>
+                </div>
+              </form>
+            </div>
+          </section>
+        </div>
+
+        <div class="side">
+          <section class="side-card" aria-labelledby="cust-title">
+            <h2 id="cust-title">Customer</h2>
+            <div class="customer-head">
+              <span class="avatar" aria-hidden="true">ML</span>
+              <div>
+                <strong>Meridian Labs</strong>
+                <span>Julian Wei · Platform lead</span>
+              </div>
+            </div>
+            <dl class="kv">
+              <dt>Plan</dt><dd><span class="plan enterprise">Enterprise</span></dd>
+              <dt>Seats</dt><dd>240</dd>
+              <dt>MRR</dt><dd>$9,600</dd>
+              <dt>Customer since</dt><dd>Mar 2021</dd>
+              <dt>Open tickets</dt><dd>2</dd>
+              <dt>Health</dt><dd><span class="health"><span class="bar" aria-hidden="true"><span style="width:88%"></span></span>88</span></dd>
+            </dl>
+            <p class="subhead">Other open tickets</p>
+            <ul class="side-list">
+              <li><span class="id">#4810</span><a href="ticket.html">Dark mode contrast on report charts</a></li>
+              <li><span class="id">#4788</span>SSO session expires on mobile <span class="muted">(resolved 2 Dec)</span></li>
+            </ul>
+            <p style="margin:14px 0 0;"><a class="btn sm" href="customers.html">Open account</a></p>
+          </section>
+
+          <section class="side-card" aria-labelledby="fields-title">
+            <h2 id="fields-title">Ticket fields</h2>
+            <form action="ticket.html" method="post" class="status-select">
+              <div class="field">
+                <label for="t-status">Status</label>
+                <select id="t-status" name="status">
+                  <option value="open" selected>Open</option>
+                  <option value="pending">Pending</option>
+                  <option value="resolved">Resolved</option>
+                  <option value="closed">Closed</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="t-priority">Priority</label>
+                <select id="t-priority" name="priority">
+                  <option value="urgent" selected>Urgent</option>
+                  <option value="high">High</option>
+                  <option value="normal">Normal</option>
+                  <option value="low">Low</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="t-assignee">Assignee</label>
+                <select id="t-assignee" name="assignee">
+                  <option value="rh" selected>Rowan Hale</option>
+                  <option value="pr">Priya Raman</option>
+                  <option value="tl">Tobias Lindqvist</option>
+                  <option value="mc">Mei Chen</option>
+                  <option value="ao">Amara Osei</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="t-tags">Tags</label>
+                <input id="t-tags" name="tags" type="text" value="billing, safari">
+              </div>
+              <div class="field">
+                <label for="t-team">Queue</label>
+                <select id="t-team" name="team">
+                  <option>Billing support</option>
+                  <option>Platform</option>
+                  <option>Onboarding</option>
+                </select>
+              </div>
+              <button class="btn primary" type="submit" style="margin-top:4px;">Update ticket</button>
+            </form>
+          </section>
+
+          <section class="side-card" aria-labelledby="activity-title">
+            <h2 id="activity-title">Recent activity</h2>
+            <div class="skeleton" aria-hidden="true">
+              <div class="sk-line"></div>
+              <div class="sk-line"></div>
+              <div class="sk-line short"></div>
+            </div>
+            <p class="skeleton-note" role="status">Loading activity from the audit log…</p>
+          </section>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>

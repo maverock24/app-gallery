@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Folders and rules · Broadsheet Mail</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to folders and rules</a>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="mast-brand">
+        <span class="word">Broad<em>sheet</em></span>
+        <span class="est">Mail<br>Est. 2021</span>
+      </div>
+      <div class="dateline">
+        <span class="vol">Vol. IV · No. 212</span>
+        <b>Tuesday, 8 October 2024</b> · Vaasa
+      </div>
+      <div class="mast-tools">
+        <div class="account"><b>Elias Kempe</b><span>Newsroom · 4 unread</span></div>
+        <button class="reading-btn" type="button" id="reading-mode" aria-pressed="false">
+          <span class="dot" aria-hidden="true"></span>Reading mode
+        </button>
+      </div>
+    </div>
+    <div class="masthead-foot">
+      <div class="navlinks">
+        <a href="index.html">Inbox</a>
+        <a href="message.html">Today's letter</a>
+        <a href="compose.html">Compose</a>
+        <a href="folders.html" aria-current="page">Folders &amp; rules</a>
+      </div>
+      <span class="issue">10 folders · 5 rules · 8 labels</span>
+    </div>
+  </header>
+
+  <div class="shell">
+    <nav class="rail" aria-label="Folders">
+      <a class="compose-btn" href="compose.html">Write a letter</a>
+      <div class="rail-section">
+        <h2>Mailboxes</h2>
+        <ul class="folder-list">
+          <li><a class="folder" href="index.html">Inbox <span class="n">4</span></a></li>
+          <li><a class="folder" href="compose.html">Drafts <span class="n">3</span></a></li>
+          <li><a class="folder dim" href="message.html">Today's letter <span class="n">1</span></a></li>
+          <li><a class="folder" href="folders.html" aria-current="page">Folders &amp; rules</a></li>
+        </ul>
+      </div>
+      <div class="rail-section">
+        <h2>Archive</h2>
+        <ul class="folder-list">
+          <li><span class="folder dim">Sent <span class="n">212</span></span></li>
+          <li><span class="folder dim">Archive <span class="n">1,846</span></span></li>
+          <li><span class="folder dim">Audit <span class="n">128</span></span></li>
+          <li><span class="folder dim">Spiked <span class="n">27</span></span></li>
+        </ul>
+      </div>
+      <div class="rail-note">
+        <b>Retention</b><br>
+        Audit mail is kept for seven years. Wire copy is deleted after 30 days unless starred.
+      </div>
+    </nav>
+
+    <main id="main">
+      <div class="page-head">
+        <div>
+          <h1>Folders and rules</h1>
+          <p class="sub">Tuesday, 8 October · 10 folders · 5 rules · 8 labels · changed 09:12</p>
+        </div>
+        <form class="head-tools" role="search" onsubmit="return false">
+          <label class="sr-only" for="q">Search folders and rules</label>
+          <input id="q" type="search" placeholder="Search folders and rules" style="width:210px">
+          <button class="btn" type="submit">Search</button>
+          <button class="btn" type="button">New folder</button>
+          <button class="btn solid" type="button">New rule</button>
+        </form>
+      </div>
+
+      <div class="folder-cols">
+        <section class="panel" aria-labelledby="tree-h" style="margin-top:14px">
+          <h2 id="tree-h">Folder tree</h2>
+          <ul class="tree">
+            <li>
+              <div class="node active">
+                <span class="name"><a href="index.html">Inbox</a> <span class="n">4</span></span>
+                <button class="linkish" type="button">Edit</button>
+              </div>
+            </li>
+            <li>
+              <div class="node system">
+                <span class="name"><a href="folders.html">Audit</a> <span class="n">128</span></span>
+                <button class="linkish" type="button" disabled title="System label folders cannot be renamed">Edit</button>
+              </div>
+            </li>
+            <li>
+              <div class="node system">
+                <span class="name"><a href="folders.html">Wire</a> <span class="n">58</span></span>
+                <button class="linkish" type="button" disabled title="System label folders cannot be renamed">Edit</button>
+              </div>
+            </li>
+            <li>
+              <div class="node">
+                <span class="name"><a href="compose.html">Drafts</a> <span class="n">3</span></span>
+                <button class="linkish" type="button">Edit</button>
+              </div>
+            </li>
+            <li>
+              <div class="node">
+                <span class="name">Sent <span class="n">212</span></span>
+                <button class="linkish" type="button">Edit</button>
+              </div>
+            </li>
+            <li>
+              <div class="node">
+                <span class="name">Archive <span class="n">1,846</span></span>
+                <button class="linkish" type="button">Edit</button>
+              </div>
+            </li>
+            <li>
+              <div class="node system">
+                <span class="name">2024 <span class="n">312</span></span>
+                <button class="linkish" type="button" disabled title="Year folders are created automatically">Edit</button>
+              </div>
+            </li>
+            <li>
+              <div class="node system">
+                <span class="name">2023 <span class="n">604</span></span>
+                <button class="linkish" type="button" disabled title="Year folders are created automatically">Edit</button>
+              </div>
+            </li>
+            <li>
+              <div class="node">
+                <span class="name">Spiked <span class="n">27</span></span>
+                <button class="linkish" type="button">Edit</button>
+              </div>
+            </li>
+            <li>
+              <div class="node">
+                <span class="name">Clippings <span class="n zero">0</span></span>
+                <button class="linkish" type="button">Edit</button>
+              </div>
+            </li>
+          </ul>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;padding-top:8px;border-top:1px solid var(--rule)">
+            <button class="btn sm" type="button">New folder</button>
+            <button class="btn sm" type="button">Rename</button>
+            <button class="btn sm" type="button" disabled title="Inbox is a system folder and cannot be deleted">Delete folder</button>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="rules-h" style="margin-top:14px">
+          <h2 id="rules-h">Rules · applied in order</h2>
+          <ul class="rule-list">
+            <li>
+              <span class="ord">01</span>
+              <div>
+                <div class="rule-name">Wire copy files itself</div>
+                <div class="rule-when">When <b>From</b> contains “Press Desk” → label <b>Wire</b>, archive after <b>7 days</b>.</div>
+              </div>
+              <div class="rule-act">
+                <label class="switch"><input type="checkbox" checked aria-label="Enable rule 1, wire copy files itself"> On</label>
+                <button class="lnk" type="button">Edit</button>
+                <button class="lnk" type="button">Delete</button>
+              </div>
+            </li>
+            <li>
+              <span class="ord">02</span>
+              <div>
+                <div class="rule-name">Corrections get flagged</div>
+                <div class="rule-when">When <b>Subject</b> contains “corrections” → label <b>Copy desk</b>, star the letter.</div>
+              </div>
+              <div class="rule-act">
+                <label class="switch"><input type="checkbox" checked aria-label="Enable rule 2, corrections get flagged"> On</label>
+                <button class="lnk" type="button">Edit</button>
+                <button class="lnk" type="button">Delete</button>
+              </div>
+            </li>
+            <li>
+              <span class="ord">03</span>
+              <div>
+                <div class="rule-name">Ads go to a quiet folder</div>
+                <div class="rule-when">When <b>From</b> contains “Circulation” → move to <b>Advertising</b> after <b>3 days</b>.</div>
+              </div>
+              <div class="rule-act">
+                <label class="switch"><input type="checkbox" checked aria-label="Enable rule 3, ads go to a quiet folder"> On</label>
+                <button class="lnk" type="button">Edit</button>
+                <button class="lnk" type="button">Delete</button>
+              </div>
+            </li>
+            <li>
+              <span class="ord">04</span>
+              <div>
+                <div class="rule-name">Board and audit mail is kept</div>
+                <div class="rule-when">When <b>Label</b> is “Audit” → never auto-archive, keep for <b>7 years</b>.</div>
+              </div>
+              <div class="rule-act">
+                <label class="switch"><input type="checkbox" checked aria-label="Enable rule 4, board and audit mail is kept"> On</label>
+                <button class="lnk" type="button">Edit</button>
+                <button class="lnk" type="button">Delete</button>
+              </div>
+            </li>
+            <li class="off">
+              <span class="ord">05</span>
+              <div>
+                <div class="rule-name">Old letters expire</div>
+                <div class="rule-when">When <b>Folder</b> is “Letters” → archive after <b>30 days</b>.</div>
+              </div>
+              <div class="rule-act">
+                <label class="switch"><input type="checkbox" aria-label="Enable rule 5, old letters expire"> Off</label>
+                <button class="lnk" type="button">Edit</button>
+                <button class="lnk" type="button">Delete</button>
+              </div>
+            </li>
+          </ul>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;padding-top:8px;border-top:1px solid var(--rule)">
+            <span class="field-label" style="margin:0">4 of 5 rules on</span>
+            <button class="btn sm" type="button">Run rules on inbox</button>
+          </div>
+        </section>
+
+        <div>
+          <section class="panel" aria-labelledby="labels-h" style="margin-top:14px">
+            <h2 id="labels-h">Labels</h2>
+            <ul class="label-list">
+              <li><span><i class="mark red" aria-hidden="true"></i>Audit</span><span class="cnt">128</span></li>
+              <li><span><i class="mark" aria-hidden="true"></i>Copy desk</span><span class="cnt">46</span></li>
+              <li><span><i class="mark hollow" aria-hidden="true"></i>Leader</span><span class="cnt">12</span></li>
+              <li><span><i class="mark" aria-hidden="true"></i>Production</span><span class="cnt">34</span></li>
+              <li><span><i class="mark hollow" aria-hidden="true"></i>Wire</span><span class="cnt">58</span></li>
+              <li><span><i class="mark hollow" aria-hidden="true"></i>Advertising</span><span class="cnt">22</span></li>
+              <li><span><i class="mark" aria-hidden="true"></i>Letters</span><span class="cnt">31</span></li>
+              <li><span><i class="mark hollow" aria-hidden="true"></i>Clippings</span><span class="cnt">0</span></li>
+            </ul>
+            <div style="display:flex;gap:8px;margin-top:10px;padding-top:8px;border-top:1px solid var(--rule)">
+              <button class="btn sm" type="button">New label</button>
+              <button class="btn sm" type="button">Manage colours</button>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="clippings-h">
+            <h2 id="clippings-h">Clippings · empty</h2>
+            <div class="empty">
+              <div class="big">— No clippings —</div>
+              <p>Star a letter and it lands here, or drag one onto Clippings in the folder tree. Nothing has been starred since the archive moved in August.</p>
+              <button class="btn sm" type="button" style="margin-top:8px">Choose letters to clip</button>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <p class="note-line">
+        Rules run in the order shown, top to bottom, on arrival and again at 06:00. A letter that matches no rule stays in the Inbox and counts toward the morning total. Changes are logged in the audit trail.
+      </p>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compose · Korrespond</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the composer</a>
+
+  <header class="topbar">
+    <a class="wordmark" href="index.html">
+      <span class="mark" aria-hidden="true">K</span>
+      <span class="name">Korrespond</span>
+      <span class="org">Nordwerk Group</span>
+    </a>
+    <form class="qform" role="search" action="search.html" method="get">
+      <label class="sr-only" for="globalq">Search mail, people and attachments</label>
+      <input id="globalq" name="q" type="search" placeholder="Search mail, people, attachments" autocomplete="off">
+      <button type="submit" aria-label="Search">
+        <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>
+      </button>
+    </form>
+    <span class="spacer"></span>
+    <button class="tbtn" type="button">↻ Sync</button>
+    <a class="tbtn primary" href="compose.html">+ New message</a>
+    <button class="tbtn" type="button">Rules</button>
+    <span class="who"><span class="av" aria-hidden="true">EB</span> E. Berg</span>
+  </header>
+
+  <div class="shell">
+    <nav class="rail" aria-label="Mail folders">
+      <div class="rail-group">
+        <p class="rail-label">Mail</p>
+        <a class="navrow" href="index.html">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 5.5 8 10l6-4.5"/><rect x="2" y="3" width="12" height="10" rx="1"/></svg>
+          Inbox <span class="count">8</span>
+        </a>
+        <a class="navrow" href="message.html">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 2h6l3 3v9H4z"/><path d="M6 8h5M6 11h5"/></svg>
+          Message <span class="count">1</span>
+        </a>
+        <a class="navrow" href="compose.html" aria-current="page">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 13l1-3 7-7 2 2-7 7z"/><path d="M9.5 4.5 11.5 6.5"/></svg>
+          Compose <span class="count">2</span>
+        </a>
+        <a class="navrow" href="search.html">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>
+          Search <span class="count">12</span>
+        </a>
+      </div>
+      <div class="rail-sep" aria-hidden="true"></div>
+      <div class="rail-group">
+        <p class="rail-label">Folders</p>
+        <a class="navrow" href="index.html?folder=flagged">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 2v12l4-3 4 3V2z"/></svg>
+          Flagged <span class="count">3</span>
+        </a>
+        <a class="navrow" href="index.html?folder=sent">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 8 14 3l-4 10-2-4z"/></svg>
+          Sent <span class="count">214</span>
+        </a>
+        <a class="navrow" href="index.html?folder=archive">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="12" height="3"/><path d="M3 6v7h10V6"/><path d="M6.5 9h3"/></svg>
+          Archive <span class="count">1,284</span>
+        </a>
+        <a class="navrow" href="index.html?folder=junk">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg>
+          Junk <span class="count">2</span>
+        </a>
+        <a class="navrow" href="index.html?folder=trash">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 4h10M6 4V2h4v2M4.5 4l.5 10h6l.5-10"/></svg>
+          Trash <span class="count">96</span>
+        </a>
+      </div>
+      <div class="rail-sep" aria-hidden="true"></div>
+      <div class="rail-group">
+        <p class="rail-label">Labels</p>
+        <a class="navrow" href="search.html?label=action"><span class="dot" aria-hidden="true"></span> Action <span class="count">6</span></a>
+        <a class="navrow" href="search.html?label=legal">Legal <span class="count">4</span></a>
+        <a class="navrow" href="search.html?label=finance">Finance <span class="count">9</span></a>
+        <a class="navrow" href="search.html?label=people">People <span class="count">2</span></a>
+      </div>
+    </nav>
+
+    <main id="main" class="main">
+      <div class="composer">
+        <div class="bar">
+          <h1>New message</h1>
+          <span class="hints">Draft saved 10:06 · unsent</span>
+          <span class="spacer"></span>
+          <button class="tbtn" type="button">Templates</button>
+          <button class="tbtn" type="button">Address book</button>
+        </div>
+
+        <div class="composegrid">
+        <form action="index.html" method="get">
+          <div class="fieldset">
+            <div class="frow">
+              <label for="from">From</label>
+              <select id="from" name="from">
+                <option selected>Elias Berg &lt;e.berg@nordwerk.group&gt;</option>
+                <option>Engineering desk &lt;eng@nordwerk.group&gt;</option>
+              </select>
+            </div>
+
+            <div class="frow">
+              <label for="to">To</label>
+              <div class="with-badge">
+                <input id="to" name="to" class="invalid" type="text" value="procurement@nordwerk"
+                       aria-invalid="true" aria-describedby="to-err" autocomplete="off">
+                <a class="abtn" href="index.html">Pick</a>
+              </div>
+            </div>
+            <div class="errline" id="to-err" role="alert">
+              <b>Error</b>
+              <span><b style="text-transform:none;letter-spacing:0;">procurement@nordwerk</b> is not a valid address — the domain is incomplete. Did you mean <a href="compose.html" style="color:var(--accent);text-decoration:underline;">procurement@nordwerk.group</a>?</span>
+            </div>
+
+            <div class="frow">
+              <label for="cc">Cc</label>
+              <input id="cc" name="cc" type="text" value="a.weber@nordwerk.group">
+            </div>
+            <div class="frow">
+              <label for="bcc">Bcc</label>
+              <input id="bcc" name="bcc" type="text" placeholder="Add blind recipients">
+            </div>
+            <div class="frow">
+              <label for="subject">Subject</label>
+              <input id="subject" name="subject" type="text" value="RFQ 2291 — replacement line, warehouse 2">
+            </div>
+            <div class="frow">
+              <label for="priority">Priority</label>
+              <div class="prio">
+                <select id="priority" name="priority">
+                  <option>Low</option>
+                  <option selected>Normal</option>
+                  <option>High</option>
+                  <option>Urgent — notify on read</option>
+                </select>
+                <label class="hints" for="receipt"><input id="receipt" type="checkbox" checked> Request read receipt</label>
+              </div>
+            </div>
+
+            <div class="bodyfield">
+              <label class="sr-only" for="body">Message body</label>
+              <textarea id="body" name="body" spellcheck="true">Hello Anders,
+
+Following the site visit on 15 November, we would like a quotation for one replacement conveyor line for warehouse 2. The current line was installed in 2016 and has been stopped twice this quarter; the engineering report from T. Okonkwo is attached as line-spec-W2.xlsx.
+
+Scope as discussed:
+
+1. Line length 24 m, three curves, driven roller bed.
+2. Controls compatible with our existing Siemens S7 cabinet, no new PLC.
+3. Installation during the deploy freeze, 20 November to 02 December, nights only.
+4. Spare rollers for two years of wear.
+
+Please quote against RFQ 2291 and confirm the lead time in weeks. Invoice 2024-1187 is already scheduled for payment on 21 November, so the replacement order would sit on a separate purchase order.
+
+We need your price by Friday 22 November to include it in the December budget.
+
+Regards,
+Elias Berg
+Engineering · Nordwerk Group · ext. 2288</textarea>
+            </div>
+
+            <div class="attachlist" aria-labelledby="att-h">
+              <p class="ah" id="att-h">Attachments · 2 · 210 KB total</p>
+              <div class="row">
+                <span class="ftype" aria-hidden="true">PDF</span>
+                <span>RFQ-2291-replacement-line.pdf</span>
+                <span class="sz">148 KB</span>
+                <button class="xbtn rm" type="button" aria-label="Remove RFQ-2291-replacement-line.pdf">✕</button>
+              </div>
+              <div class="row">
+                <span class="ftype" aria-hidden="true">XLS</span>
+                <span>line-spec-W2.xlsx</span>
+                <span class="sz">62 KB</span>
+                <button class="xbtn rm" type="button" aria-label="Remove line-spec-W2.xlsx">✕</button>
+              </div>
+            </div>
+
+            <div class="composefoot">
+              <button class="btn primary" type="submit">Send</button>
+              <button class="btn" type="button">Save draft</button>
+              <button class="btn" type="button">Attach file</button>
+              <button class="btn" type="button" disabled title="No signing certificate is installed for this device">Sign &amp; encrypt</button>
+              <span class="spacer"></span>
+              <button class="btn" type="button">Discard</button>
+            </div>
+            <p class="hints" style="margin-top:7px;">Messages to external addresses are held for review by Legal for up to 30 minutes. The deploy freeze is not a reason to mark this urgent.</p>
+          </div>
+        </form>
+
+        <aside class="sidepanel" aria-label="Sending options">
+          <section>
+            <h2>Sending options</h2>
+            <div class="opt">
+              <label for="classify">Classification</label>
+              <select id="classify" name="classify">
+                <option selected>Internal</option>
+                <option>Confidential</option>
+                <option>Supplier — external</option>
+              </select>
+            </div>
+            <div class="opt">
+              <label for="follow">Follow up</label>
+              <select id="follow" name="follow">
+                <option>No reminder</option>
+                <option selected>Remind me in 3 days</option>
+                <option>Remind me on 22 Nov</option>
+              </select>
+            </div>
+            <label class="optcheck"><input type="checkbox" checked> Keep a copy in Sent</label>
+            <label class="optcheck"><input type="checkbox"> Request delivery receipt</label>
+          </section>
+          <section>
+            <h2>Signature</h2>
+            <p class="sig">Elias Berg<br>Engineering · Nordwerk Group<br>ext. 2288</p>
+            <button class="abtn" type="button" style="margin-top:6px;">Edit signature</button>
+          </section>
+          <section>
+            <h2>Before sending</h2>
+            <ul class="checklist">
+              <li>RFQ number is in the subject</li>
+              <li>Price needed by 22 November</li>
+              <li>Two attachments, 210 KB</li>
+            </ul>
+          </section>
+        </aside>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

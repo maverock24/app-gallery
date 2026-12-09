@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confirm booking — Terva Clinic</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="shell topbar__inner">
+    <a class="brand" href="index.html">
+      <span class="brand__mark" aria-hidden="true">T</span>
+      <span>Terva Clinic<small>Helsinki · physio &amp; wellbeing</small></span>
+    </a>
+    <nav class="topbar__nav" aria-label="Primary">
+      <a href="index.html">Book</a>
+      <a href="bookings.html">My bookings</a>
+    </nav>
+    <a class="account" href="bookings.html">
+      <span class="avatar avatar--sage" aria-hidden="true">IL</span>
+      <span class="name">Ingrid Laine</span>
+    </a>
+  </div>
+</header>
+
+<main class="shell main" id="main">
+  <div class="page-head">
+    <p class="step-count">Step 3 of 3 · confirm</p>
+    <h1>Confirm your booking</h1>
+    <p class="sub">One last check. The time is held for 15 minutes, so nothing else can take it while you finish.</p>
+    <ol class="progress" aria-label="Booking progress">
+      <li><a href="index.html">Service</a></li>
+      <li><a href="slots.html">Time</a></li>
+      <li><a href="confirm.html" aria-current="step">Confirm</a></li>
+    </ol>
+  </div>
+
+  <div class="grid grid--main">
+    <form novalidate aria-labelledby="details-heading">
+      <section class="card">
+        <h2 id="details-heading" style="margin-bottom:6px">Who is the appointment for?</h2>
+        <p class="meta" style="margin-bottom:16px">The practitioner reads these details before the session.</p>
+        <fieldset>
+          <legend class="label">Booked for</legend>
+          <label class="choice" for="for-self">
+            <input type="radio" id="for-self" name="for" value="self" checked>
+            <span>Myself, Ingrid Laine</span>
+          </label>
+          <label class="choice" for="for-other">
+            <input type="radio" id="for-other" name="for" value="other">
+            <span>Someone else</span>
+          </label>
+        </fieldset>
+
+        <div class="field-row" style="margin-top:22px">
+          <div class="field" style="margin-top:0">
+            <label class="label" for="full-name">Full name</label>
+            <input class="input" id="full-name" name="full-name" type="text" autocomplete="name" value="Ingrid Laine">
+          </div>
+          <div class="field" style="margin-top:0">
+            <label class="label" for="email">Email</label>
+            <input class="input" id="email" name="email" type="email" autocomplete="email" value="ingrid.laine@posti.fi" aria-describedby="email-hint">
+            <p class="hint" id="email-hint">Confirmation and a calendar file go here.</p>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label" for="phone">Mobile number</label>
+          <input class="input" id="phone" name="phone" type="tel" autocomplete="tel" value="040 123" aria-invalid="true" aria-describedby="phone-error">
+          <p class="error" id="phone-error" role="alert">
+            <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="#a8503f" stroke-width="1.4"><circle cx="8" cy="8" r="6.4"/><path d="M8 4.6v4.2M8 11.4v.1"/></svg>
+            That number is too short. Give a Finnish mobile, for example 040 123 4567, so the reminder reaches you.
+          </p>
+        </div>
+
+        <div class="field">
+          <label class="label" for="payment">How will you pay?</label>
+          <select class="select" id="payment" name="payment">
+            <option value="card" selected>Card at the clinic</option>
+            <option value="invoice">Invoice to my insurer</option>
+            <option value="cash">Cash at the clinic</option>
+          </select>
+          <p class="hint">We take Visa, Mastercard and Finnish bank cards. Insurer invoicing needs a policy number on arrival.</p>
+        </div>
+      </section>
+
+      <section class="card" style="margin-top:24px">
+        <h2 style="font-size:19px;margin-bottom:6px">Anything the practitioner should know?</h2>
+        <p class="meta" style="margin-bottom:14px">Optional. Two or three lines is plenty.</p>
+        <div class="field" style="margin-top:0">
+          <label class="label" for="notes">Notes for Aino Kallio</label>
+          <textarea class="textarea" id="notes" name="notes" placeholder="For example: right shoulder has ached since the rowing course in April, worse when typing."></textarea>
+          <p class="hint">Visible only to the practitioner and the clinic team. 400 characters.</p>
+        </div>
+
+        <label class="check" for="consent">
+          <input type="checkbox" id="consent" name="consent" aria-describedby="consent-hint">
+          <span>I agree to the cancellation policy and to Terva storing my visit notes in my record.</span>
+        </label>
+        <p class="hint" id="consent-hint" style="margin-left:30px">Required before confirming. Free cancellation until 24 hours before the session.</p>
+
+        <button class="btn btn--block" type="submit" style="margin-top:26px">Confirm booking · 89 €</button>
+        <p class="busy" style="margin-top:16px"><span class="busy__dot" aria-hidden="true"></span> Holding Wednesday 14 May, 10:00 · 04:58 left</p>
+        <p class="tiny" style="margin-top:12px;text-align:center"><a href="slots.html">Pick a different time</a> · <a href="index.html">Change service</a></p>
+      </section>
+    </form>
+
+    <aside>
+      <div class="card card--sticky">
+        <h2 style="font-size:19px;margin-bottom:4px">Your selection</h2>
+        <p class="tiny" style="margin:0 0 18px">Step 3 of 3</p>
+        <div class="summary-who">
+          <div class="date-chip">
+            <strong>14</strong>
+            <span>May</span>
+          </div>
+          <div>
+            <strong>Wednesday 14 May</strong>
+            <p class="tiny" style="margin:2px 0 0">10:00–10:45 · Helsinki time</p>
+          </div>
+        </div>
+        <dl style="margin:14px 0 0">
+          <div class="summary-row"><dt>Service</dt><dd>Physiotherapy assessment</dd></div>
+          <div class="summary-row"><dt>Practitioner</dt><dd>Aino Kallio</dd></div>
+          <div class="summary-row"><dt>Duration</dt><dd>45 minutes</dd></div>
+          <div class="summary-row"><dt>Where</dt><dd>Iso Roobertinkatu 21, 2nd floor</dd></div>
+        </dl>
+        <div class="summary-total"><span>Total</span><span>89 €</span></div>
+        <p class="tiny" style="margin:10px 0 0">Paid at the clinic. No card is stored by the clinic.</p>
+        <hr class="divider">
+        <h3 style="font-size:15px;margin-bottom:8px">What happens next</h3>
+        <p class="tiny" style="margin:0">You get an email with the time and a calendar file. A reminder by SMS the day before. Arrive five minutes early; there is a waiting room on the second floor.</p>
+        <hr class="divider">
+        <div class="notice notice--sand" style="padding:14px 16px">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#7a6a52" stroke-width="1.4" style="flex:none;margin-top:2px"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v.1M12 11v5"/></svg>
+          <span class="tiny">Cancelling after 14 May at 10:00 is charged at half price, 44,50 €.</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="shell footer__inner">
+    <span>Terva Clinic · Iso Roobertinkatu 21, Helsinki · +358 9 612 40 88</span>
+    <nav aria-label="Footer">
+      <a href="index.html">Book a time</a>
+      <a href="bookings.html">My bookings</a>
+      <a href="slots.html">This week’s times</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

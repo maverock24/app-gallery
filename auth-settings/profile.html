@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings: profile · Halo Account</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="orb orb-a" aria-hidden="true"></div>
+<div class="orb orb-b" aria-hidden="true"></div>
+
+<div class="shell">
+  <div class="crumbbar">
+    <span class="dot" aria-hidden="true"></span>
+    <a href="signin.html">Halo</a>
+    <span class="sep" aria-hidden="true">/</span>
+    <span>Northlight Studio</span>
+    <span class="sep" aria-hidden="true">/</span>
+    <span>Settings</span>
+    <div class="right">
+      <span style="color:#7cf9d8;">All systems normal</span>
+      <a class="btn btn-ghost btn-sm" href="signin.html">Sign out</a>
+    </div>
+  </div>
+
+  <div class="glass settings">
+    <aside class="side">
+      <div class="brandline">
+        <span class="mark" role="img" aria-label="Halo">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="2.4"/>
+            <circle cx="12" cy="12" r="2.4" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brandname">Halo<span>Account</span></span>
+      </div>
+
+      <div class="who">
+        <span class="avatar" aria-hidden="true">EK</span>
+        <span>
+          <span class="who-name">Emil Karhu</span>
+          <span class="who-mail">northlight.studio</span>
+        </span>
+      </div>
+
+      <nav class="menu" aria-label="Account settings">
+        <p class="menu-title">Configure</p>
+        <a href="profile.html" aria-current="page">Profile <span class="kbd">P</span></a>
+        <a href="security.html">Security <span class="kbd">S</span></a>
+        <a href="notifications.html">Notifications <span class="kbd">N</span></a>
+        <a href="billing.html">Billing <span class="kbd">B</span></a>
+        <p class="menu-title" style="margin-top:14px;">Session</p>
+        <a href="signin.html">Sign in</a>
+        <a href="verify.html">Two-factor</a>
+      </nav>
+
+      <div class="plan-box">
+        <strong><span class="plan-dot" aria-hidden="true"></span>Studio plan</strong>
+        12 of 15 seats · renews 12 Apr 2025<br>
+        nl_studio_8f21
+      </div>
+    </aside>
+
+    <section class="content">
+      <header class="page-head">
+        <div>
+          <h1>Profile</h1>
+          <p>How you appear to the other eleven people in Northlight Studio. Your name and avatar show on comments, approvals and shared links.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-ghost btn-sm" href="security.html">Account security</a>
+        </div>
+      </header>
+
+      <div class="card" style="display:flex; gap:16px; align-items:center;">
+        <span class="avatar" style="width:56px; height:56px; font-size:16px;" aria-hidden="true">EK</span>
+        <div style="min-width:0;">
+          <h2 style="margin-bottom:2px;">Emil Karhu</h2>
+          <p class="sub" style="margin:0;">Owner · member since 4 Feb 2023 · last active 19 Mar 2025, 09:41</p>
+        </div>
+        <div style="margin-left:auto; display:flex; gap:8px; flex:none;">
+          <button class="btn btn-ghost btn-sm" type="button">Replace photo</button>
+          <button class="btn btn-ghost btn-sm" type="button" disabled title="Default avatars cannot be removed">Remove photo</button>
+        </div>
+      </div>
+
+      <form class="card" style="margin-top:16px;" aria-labelledby="details-title">
+        <h2 id="details-title">Personal details</h2>
+        <p class="sub">Visible to your workspace. The email address is used for sign-in and billing receipts.</p>
+
+        <div class="field-pair">
+          <div class="field">
+            <label for="full-name">Full name</label>
+            <input id="full-name" name="full-name" type="text" value="Emil Karhu" autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="display-name">Display name</label>
+            <input id="display-name" name="display-name" type="text" value="emil" autocomplete="nickname">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="profile-email">Work email</label>
+          <input id="profile-email" name="profile-email" type="email" value="emil.karhu@northlight.studio" autocomplete="email" spellcheck="false">
+          <p class="hint">Changing this address requires confirming both the old and the new mailbox.</p>
+        </div>
+
+        <div class="field-pair">
+          <div class="field">
+            <label for="job-title">Job title</label>
+            <input id="job-title" name="job-title" type="text" value="Design lead">
+          </div>
+          <div class="field">
+            <label for="language">Language</label>
+            <select id="language" name="language">
+              <option value="en-gb" selected>English (UK)</option>
+              <option value="fi">Suomi</option>
+              <option value="sv">Svenska</option>
+              <option value="de">Deutsch</option>
+              <option value="ja">日本語</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-pair">
+          <div class="field">
+            <label for="timezone">Time zone</label>
+            <select id="timezone" name="timezone">
+              <option value="hel">Europe/Helsinki (EET, UTC+2)</option>
+              <option value="lon">Europe/London (GMT, UTC+0)</option>
+              <option value="ber">Europe/Berlin (CET, UTC+1)</option>
+              <option value="nyc">America/New_York (EST, UTC-5)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="phone">Phone for 2FA fallback</label>
+            <input id="phone" name="phone" type="tel" value="+358 40 552 0184" autocomplete="tel">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="bio">Short bio</label>
+          <textarea id="bio" name="bio">Design lead at Northlight Studio. Usually somewhere between a type specimen and a ferry timetable.</textarea>
+          <p class="hint">220 characters maximum. Shown on your workspace profile card.</p>
+        </div>
+
+        <div class="savebar" id="savebar">
+          <span class="state" id="save-state">No unsaved changes</span>
+          <span class="spacer"></span>
+          <button class="btn btn-ghost btn-sm" type="reset">Discard</button>
+          <button class="btn btn-primary btn-sm" type="submit" id="save-profile" disabled>Save changes</button>
+        </div>
+      </form>
+
+      <div class="grid2">
+        <div class="card">
+          <h2>Workspace access</h2>
+          <p class="sub">Your role and seat allocation in Northlight Studio.</p>
+          <table class="tbl">
+            <caption class="sr-only">Workspace access summary</caption>
+            <tbody>
+              <tr><th scope="row">Role</th><td>Owner</td></tr>
+              <tr><th scope="row">Seats</th><td>12 of 15 used</td></tr>
+              <tr><th scope="row">Workspace ID</th><td class="mono">nl_studio_8f21</td></tr>
+              <tr><th scope="row">Region</th><td>EU north-1</td></tr>
+            </tbody>
+          </table>
+          <div class="section-foot">
+            <button class="btn btn-ghost btn-sm" type="button">Invite teammates</button>
+            <button class="btn btn-quiet btn-sm" type="button">Manage seats</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Danger zone</h2>
+          <p class="sub">Leaving is immediate for shared links you created. Owned albums will be transferred to the workspace admin, Ilse Vartiainen.</p>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="btn btn-danger btn-sm" type="button">Leave workspace</button>
+            <button class="btn btn-ghost btn-sm" type="button" disabled title="You are the only owner. Transfer ownership first.">Delete account</button>
+          </div>
+          <p class="hint" style="margin-top:10px;">Account deletion is blocked while you are the sole owner.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+<script src="app.js" defer></script>
+</body>
+</html>

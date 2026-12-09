@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Article · Release process · Wireframe Docs</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="wordmark" href="index.html"><span aria-hidden="true">WD</span>Wireframe Docs</a>
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="index.html">Wireframe Docs</a>
+    <span class="gt" aria-hidden="true">&gt;</span>
+    <span>Product</span>
+    <span class="gt" aria-hidden="true">&gt;</span>
+    <span>Release process</span>
+  </nav>
+  <nav class="views" aria-label="Screens">
+    <a href="index.html">Home</a>
+    <a href="article.html" aria-current="page">Release process</a>
+    <a href="search.html">Search</a>
+    <a href="edit.html">Edit page</a>
+  </nav>
+</header>
+
+<div class="layout with-rail">
+
+  <nav class="tree" aria-label="Page tree">
+    <div class="group">
+      <h2>Product</h2>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="article.html" aria-current="page">Release process</a></li>
+        <li><a href="article.html">Architecture overview</a></li>
+        <li><a href="article.html" class="unfinished">Import pipeline</a></li>
+        <li><a href="article.html">API reference</a></li>
+      </ul>
+    </div>
+    <div class="group">
+      <h2>Handbook</h2>
+      <ul>
+        <li><a href="article.html">Writing style</a></li>
+        <li><a href="article.html">Onboarding</a></li>
+        <li><a href="article.html">Meeting notes</a></li>
+        <li><a href="article.html">Expense policy</a></li>
+      </ul>
+    </div>
+    <p class="note">4 pages are still drafts.</p>
+  </nav>
+
+  <main class="main">
+
+    <h1>Release process</h1>
+    <p class="meta">
+      <span>Product</span>
+      <span>Last edited 11 Sep 2026 by Ines Duarte</span>
+      <span>6 min read</span>
+      <span>Reviewed 28 Aug 2026</span>
+    </p>
+
+    <p class="lede">Every change that reaches the Cellar production environment goes through the same six steps. The steps are short because they are repeated twice a week; anything that takes longer than an hour has been moved out of this page.</p>
+
+    <div class="actions">
+      <a class="btn" href="edit.html">Edit this page</a>
+      <button class="btn btn-quiet" type="button">Copy link</button>
+      <button class="btn btn-quiet" type="button">Watch page</button>
+    </div>
+
+    <section class="section" id="before">
+      <h2>Before you start</h2>
+      <p>You need push access to the release branch and a green build on the commit you picked. If the build is red for a reason unrelated to your change, do not release around it: fix it or wait for the owner of the failing service.</p>
+      <p>The deploy window is 09:00 to 16:00 Helsinki time, Monday to Thursday. Friday releases are cut at 17:00 only when one person has agreed to stay until 19:00, and that person is named in the release note.</p>
+      <div class="dashed">
+        <span class="tag">Being rewritten</span>
+        <h3>Step 3 is out of date</h3>
+        <p>The checks below changed when the import queue moved to the new worker pool in August. Dev Raman is rewriting this section; until then, run the commands in the code block and ask Dev about anything that fails on the queue step.</p>
+      </div>
+    </section>
+
+    <section class="section" id="candidate">
+      <h2>Cut a release candidate</h2>
+      <p>Tag the merge commit, never the branch tip, because the branch may move while the build runs. The tag format is <code>v4.8.0-rc1</code>, and the fourth number only appears when we need a second candidate in the same day.</p>
+      <table>
+        <caption>The six steps and who signs them off</caption>
+        <thead>
+          <tr>
+            <th scope="col">Step</th>
+            <th scope="col">Owner</th>
+            <th scope="col">Time</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1. Pick the commit</td><td>Author</td><td class="num">5 min</td></tr>
+          <tr><td>2. Tag the candidate</td><td>Author</td><td class="num">5 min</td></tr>
+          <tr><td>3. Run the checks</td><td>Dev Raman</td><td class="num">20 min</td></tr>
+          <tr><td>4. Approve the cut</td><td>Ines Duarte</td><td class="num">10 min</td></tr>
+          <tr><td>5. Deploy and watch</td><td>On call</td><td class="num">30 min</td></tr>
+          <tr><td>6. Write the note</td><td>Author</td><td class="num">10 min</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section" id="checks">
+      <h2>Run the checks</h2>
+      <p>The checks run against the tagging machine, not your laptop, because two of them need the production read replica. Ask for a shell on <code>build-2</code> and run them in order.</p>
+      <pre><code><span class="c"># 1. confirm the tag points at the merge commit</span>
+git describe --tags --exact-match
+
+<span class="c"># 2. queue depth must be under 500 before the cut</span>
+queue-stat --region eu-north --window 5m
+
+<span class="c"># 3. the smoke suite covers the import and the label export</span>
+smoke --suite import,labels --target staging</code></pre>
+      <p>If the queue check reports more than 500 waiting items, stop. The import workers will not drain during the deploy and the two failures we had in July both started this way.</p>
+    </section>
+
+    <section class="section" id="rollback">
+      <h2>Rollback drill <span class="mono" style="color:#666">(unfinished)</span></h2>
+      <div class="dashed">
+        <span class="tag">Draft · 2 of 5 steps written</span>
+        <h3>This section is not finished</h3>
+        <p>Only the first two steps of the rollback drill are written down. The remaining three involve the database snapshot and have not been tested since the primary moved in June. Do not follow this section during an incident until it is complete.</p>
+        <ul>
+          <li>Reverse the deploy with the previous tag, as described in step 5.</li>
+          <li>Tell the customer channel within ten minutes of the decision.</li>
+          <li>Snapshot restore: not written.</li>
+          <li>Queue drain: not written.</li>
+          <li>Post-incident note: not written.</li>
+        </ul>
+      </div>
+      <p>Kofi Mensah is collecting the missing steps from the July incident review. The section will be reviewed at the docs meeting on 22 Sep 2026.</p>
+    </section>
+
+    <div class="dashed" style="margin-top:26px">
+      <span class="tag">Missing page</span>
+      <h3>Release notes template</h3>
+      <p>This page links to a template that has not been written yet. Until it exists, copy the note from the 4.7 release and change the four headings by hand.</p>
+      <div class="actions" style="margin:10px 0 0">
+        <a class="btn btn-quiet" href="edit.html">Start the template</a>
+        <a class="btn btn-quiet" href="search.html">Search for 4.7 notes</a>
+      </div>
+    </div>
+
+    <p class="meta" style="margin-top:26px">
+      <span>Was this page useful?</span>
+      <button class="btn btn-quiet" type="button" style="padding:3px 10px">Yes</button>
+      <button class="btn btn-quiet" type="button" style="padding:3px 10px">No</button>
+    </p>
+
+  </main>
+
+  <aside class="rail" aria-labelledby="rail-heading">
+    <h2 id="rail-heading">On this page</h2>
+    <ul>
+      <li><a href="#before" class="current">Before you start</a></li>
+      <li><a href="#candidate">Cut a release candidate</a></li>
+      <li><a href="#checks">Run the checks</a></li>
+      <li><a href="#rollback">Rollback drill</a></li>
+    </ul>
+    <div class="sep" aria-hidden="true"></div>
+    <h2>Page</h2>
+    <ul>
+      <li><a href="edit.html">Edit</a></li>
+      <li><a href="search.html">Search</a></li>
+      <li><a href="index.html">All pages</a></li>
+    </ul>
+    <div class="sep" aria-hidden="true"></div>
+    <p>Owner: Ines Duarte<br>Review due: 22 Sep 2026<br>Draft sections: 1</p>
+  </aside>
+
+</div>
+
+<footer class="footer">
+  <span>Wireframe Docs · Release process</span>
+  <span>Last edited 11 Sep 2026</span>
+  <a href="index.html">Back to home</a>
+</footer>
+
+</body>
+</html>

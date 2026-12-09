@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Event · Customer call · Halberd · Afterglow Schedule</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Afterglow</a>
+
+  <div class="month-switch">
+    <button class="step-btn" type="button" aria-label="Previous event, Office hours">&#8249;</button>
+    <span class="label" aria-live="polite">Wed 16 Sep · 15:30</span>
+    <button class="step-btn" type="button" aria-label="Next event, Lunch and learn">&#8250;</button>
+    <button class="today-btn" type="button">Today</button>
+  </div>
+
+  <nav class="segmented" aria-label="Calendar views">
+    <a href="index.html">Month</a>
+    <a href="day.html">Day</a>
+    <a href="agenda.html">Agenda</a>
+  </nav>
+
+  <div class="top-right">
+    <button class="btn" type="button">Duplicate</button>
+    <button class="avatar-btn" type="button" aria-label="Signed in as Nika Aslanova, open account menu">
+      <span class="avatar" aria-hidden="true">NA</span>
+      Nika
+    </button>
+  </div>
+</header>
+
+<main class="detail-wrap">
+
+  <div style="display:flex;flex-direction:column;gap:18px">
+
+    <section class="panel" aria-labelledby="ev-heading">
+      <div class="event-hero">
+        <nav class="ev-crumbs" aria-label="Breadcrumb">
+          <a href="index.html">September 2026</a>
+          <span aria-hidden="true">/</span>
+          <a href="day.html">Wed 16 Sep</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Customer call · Halberd</span>
+        </nav>
+        <p class="kicker">Gold calendar · customer session</p>
+        <h1 id="ev-heading">Customer call · Halberd</h1>
+        <p class="whenline">Wed 16 Sep 2026 · 15:30 – 16:15 · 45 minutes</p>
+        <p class="where">Room 3, Kalevankatu 12 · plus video bridge</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" type="button">Edit event</button>
+          <a class="btn btn-ghost" href="day.html" style="text-decoration:none">Back to Wednesday</a>
+          <button class="btn btn-ghost" type="button" disabled title="Reminder already sent today at 09:00">Send reminder</button>
+          <button class="btn btn-danger" type="button">Delete</button>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Attendees · 6</h2>
+        <ul class="attendee-list">
+          <li class="attendee">
+            <span class="chip-ava" aria-hidden="true">NA</span>
+            <span>
+              <span class="name">Nika Aslanova · organiser</span>
+              <span class="mail">nika@afterglow.studio</span>
+            </span>
+            <span class="rsvp yes">Accepted</span>
+          </li>
+          <li class="attendee">
+            <span class="chip-ava" aria-hidden="true">KM</span>
+            <span>
+              <span class="name">Kofi Mensah · research</span>
+              <span class="mail">kofi@afterglow.studio</span>
+            </span>
+            <span class="rsvp yes">Accepted</span>
+          </li>
+          <li class="attendee">
+            <span class="chip-ava" aria-hidden="true">DR</span>
+            <span>
+              <span class="name">Dev Raman · platform</span>
+              <span class="mail">dev@afterglow.studio</span>
+            </span>
+            <span class="rsvp yes">Accepted</span>
+          </li>
+          <li class="attendee">
+            <span class="chip-ava" aria-hidden="true">ID</span>
+            <span>
+              <span class="name">Ines Duarte · product</span>
+              <span class="mail">ines@afterglow.studio</span>
+            </span>
+            <span class="rsvp wait">No reply</span>
+          </li>
+          <li class="attendee">
+            <span class="chip-ava" aria-hidden="true">TL</span>
+            <span>
+              <span class="name">Tuuli Lehtonen · Halberd</span>
+              <span class="mail">tuuli@halberd.se</span>
+            </span>
+            <span class="rsvp yes">Accepted</span>
+          </li>
+          <li class="attendee">
+            <span class="chip-ava" aria-hidden="true">JP</span>
+            <span>
+              <span class="name">Jules Perrin · Halberd</span>
+              <span class="mail">jules@halberd.se</span>
+            </span>
+            <span class="rsvp no">Declined</span>
+          </li>
+        </ul>
+        <p class="hint">Jules declined at 10:42 and asked for the notes afterwards.</p>
+      </div>
+
+      <div class="section">
+        <h2>Agenda notes</h2>
+        <div class="prose">
+          <p>Third session with the Halberd rollout team. They are partway through migrating two regional archives, and the blocker they raised last week is still open.</p>
+          <ul>
+            <li>15:30 · Recap of the import warnings from 9 Sep (Kofi, 5 min)</li>
+            <li>15:35 · Halberd's archive mapping, walk through the two failing folders (Tuuli, 15 min)</li>
+            <li>15:50 · Our fix in 4.7 and the 4.8 release date (Dev, 10 min)</li>
+            <li>16:00 · Renewal timing and the training session for their three admins (Ines, 10 min)</li>
+            <li>16:10 · Next steps and who owns the migration checklist (Nika, 5 min)</li>
+          </ul>
+          <p>Keep it short. They have a hard stop at 16:15 because of a train.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Change the time</h2>
+        <div class="two-col">
+          <div class="field">
+            <label class="lbl" for="start-time">Starts</label>
+            <input id="start-time" name="start" type="time" value="15:30">
+          </div>
+          <div class="field field-error">
+            <label class="lbl" for="end-time">Ends</label>
+            <input id="end-time" name="end" type="time" value="15:15" aria-invalid="true" aria-describedby="end-error">
+            <p class="error-msg" id="end-error">End time must be after the start time. Set it to 16:15 or later.</p>
+          </div>
+        </div>
+        <div class="field">
+          <label class="lbl" for="location">Location</label>
+          <input id="location" name="location" type="text" value="Room 3, Kalevankatu 12">
+        </div>
+        <div class="field">
+          <label class="lbl" for="notes">Note to the team</label>
+          <textarea id="notes" name="notes">Halberd will join the bridge five minutes before. Room 3 is booked until 16:30.</textarea>
+        </div>
+        <div class="inline-actions">
+          <button class="btn btn-primary" type="button">Save changes</button>
+          <button class="btn btn-ghost" type="button">Cancel</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="history-heading">
+      <div class="panel-head">
+        <h2 id="history-heading">Change history</h2>
+        <span class="count">3 edits</span>
+      </div>
+      <ul class="rows">
+        <li class="row">
+          <span class="time">14:02</span>
+          <span class="bar gold"></span>
+          <span>
+            <h3>Kofi Mensah moved the call 30 minutes later</h3>
+            <span class="meta">Rooms were swapped after the Halberd train booking changed</span>
+          </span>
+          <span class="dur">today</span>
+        </li>
+        <li class="row">
+          <span class="time">09:00</span>
+          <span class="bar"></span>
+          <span>
+            <h3>Reminder sent to 6 attendees</h3>
+            <span class="meta">Automatic reminder, 6 hours before the start</span>
+          </span>
+          <span class="dur">today</span>
+        </li>
+        <li class="row">
+          <span class="time">11:18</span>
+          <span class="bar pink"></span>
+          <span>
+            <h3>Jules Perrin declined</h3>
+            <span class="meta">Asked for the written notes instead</span>
+          </span>
+          <span class="dur">today</span>
+        </li>
+      </ul>
+    </section>
+
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:18px">
+
+    <aside class="panel" aria-labelledby="facts-heading">
+      <div class="panel-head">
+        <h2 id="facts-heading">Details</h2>
+      </div>
+      <div class="section" style="border-top:0">
+        <table class="kv">
+          <caption class="sr-only">Event facts</caption>
+          <tbody>
+            <tr><th scope="row">Calendar</th><td>Gold · customer</td></tr>
+            <tr><th scope="row">Organiser</th><td>Nika Aslanova</td></tr>
+            <tr><th scope="row">Duration</th><td>45 min</td></tr>
+            <tr><th scope="row">Repeats</th><td>Does not repeat</td></tr>
+            <tr><th scope="row">Visibility</th><td>Team</td></tr>
+            <tr><th scope="row">Video bridge</th><td>afterglow.studio/r3</td></tr>
+          </tbody>
+        </table>
+        <div class="divider"></div>
+        <label class="lbl" for="guest-add">Add a guest</label>
+        <input id="guest-add" name="guest" type="text" placeholder="name@halberd.se">
+        <div class="inline-actions">
+          <button class="btn" type="button">Invite</button>
+          <button class="btn btn-ghost" type="button">Copy link</button>
+        </div>
+      </div>
+    </aside>
+
+    <aside class="panel" aria-labelledby="side-cal">
+      <div class="panel-head">
+        <h2 id="side-cal">September</h2>
+        <a class="more" href="index.html">Month grid</a>
+      </div>
+      <div class="mini-cal">
+        <span class="h">M</span><span class="h">T</span><span class="h">W</span><span class="h">T</span><span class="h">F</span><span class="h">S</span><span class="h">S</span>
+        <span></span><span class="on">1</span><span>2</span><span class="on">3</span><span>4</span><span>5</span><span>6</span>
+        <span class="on">7</span><span class="on">8</span><span>9</span><span class="on">10</span><span>11</span><span>12</span><span>13</span>
+        <span class="on">14</span><span>15</span><span class="today">16</span><span class="on">17</span><span class="on">18</span><span>19</span><span>20</span>
+        <span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span>
+        <span class="on">28</span><span class="on">29</span><span class="on">30</span><span></span><span></span><span></span><span></span>
+      </div>
+    </aside>
+
+    <aside class="panel" aria-labelledby="related-heading">
+      <div class="panel-head">
+        <h2 id="related-heading">Also this week</h2>
+        <span class="count">2</span>
+      </div>
+      <ul class="rows">
+        <li class="row">
+          <span class="time">Thu 17</span>
+          <span class="bar"></span>
+          <span><h3><a href="event.html">Lunch &amp; learn: motion tokens</a></h3><span class="meta">Internal, no Halberd guests</span></span>
+          <span class="dur">12:00</span>
+        </li>
+        <li class="row">
+          <span class="time">Fri 18</span>
+          <span class="bar gold"></span>
+          <span><h3><a href="event.html">Release cut 4.8</a></h3><span class="meta">Migration fix ships to both archives</span></span>
+          <span class="dur">17:00</span>
+        </li>
+      </ul>
+      <div style="padding:0 14px 14px">
+        <a class="btn btn-ghost" href="agenda.html" style="text-decoration:none">See the rest of the week</a>
+      </div>
+    </aside>
+
+  </div>
+
+</main>
+
+<footer class="footer-note">Afterglow Schedule · event 4 of 16 in September 2026</footer>
+
+</body>
+</html>

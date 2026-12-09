@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reports · Hype Moderation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to reports</a>
+
+  <header class="hud-top">
+    <a class="logo" href="index.html"><span class="spark" aria-hidden="true"></span>HYPE<b>MOD</b></a>
+    <nav class="tabs" aria-label="Sections">
+      <a href="index.html">Queue <b>6</b></a>
+      <a href="item.html">Review</a>
+      <a href="reports.html" aria-current="page">Reports <b>8</b></a>
+      <a href="policies.html">Policies <b>7</b></a>
+    </nav>
+    <span class="spacer"></span>
+    <div class="keys" role="group" aria-label="Keyboard shortcuts">
+      <span><kbd>A</kbd>approve</span>
+      <span><kbd>R</kbd>remove</span>
+      <span><kbd>J</kbd>next</span>
+      <span><kbd>?</kbd>help</span>
+    </div>
+  </header>
+
+  <div class="strip">
+    <span class="pill-live">LIVE</span>
+    <span>window 06–12 mar 2025</span>
+    <span class="on">in view 8 reports</span>
+    <span class="warn">5 open</span>
+    <span class="spacer"></span>
+    <span>last sync 14:22:07</span>
+  </div>
+
+  <main class="wrap" id="main">
+    <div class="page-head">
+      <div>
+        <h1>Reports</h1>
+        <div class="sub">8 reports in view · 5 open · 2 upheld · 1 rejected · window 06–12 Mar 2025</div>
+      </div>
+      <div class="right">
+        <button class="btn ghost" type="button">Export CSV</button>
+        <a class="btn cyan" href="index.html">Back to queue</a>
+      </div>
+    </div>
+
+    <div class="kpis">
+      <div class="kpi mag">
+        <div class="k">Open reports</div>
+        <div class="v num">05</div>
+        <div class="d">oldest 1h 24m</div>
+      </div>
+      <div class="kpi cyan">
+        <div class="k">Upheld</div>
+        <div class="v num">02</div>
+        <div class="d">removal rate 25%</div>
+      </div>
+      <div class="kpi">
+        <div class="k">Rejected</div>
+        <div class="v num">01</div>
+        <div class="d">1 overturned on appeal</div>
+      </div>
+      <div class="kpi amber">
+        <div class="k">Reports 12 Mar</div>
+        <div class="v num">08</div>
+        <div class="d">-33% vs 11 Mar</div>
+      </div>
+    </div>
+
+    <section class="panel" aria-labelledby="trend-h" style="margin-bottom:14px">
+      <div class="panel-head">
+        <h2 id="trend-h">Report volume, 7 days</h2>
+        <span class="meta">06–12 Mar 2025 · 61 reports, 36 removed</span>
+      </div>
+      <div class="chart">
+        <svg viewBox="0 0 700 140" role="img" aria-label="Line chart of reports and removals from 6 to 12 March 2025. Reports peak at 12 on 11 March; removals peak at 8 on the same day.">
+          <g stroke="#241e38" stroke-width="1" aria-hidden="true">
+            <line x1="40" y1="20" x2="660" y2="20"></line>
+            <line x1="40" y1="50" x2="660" y2="50"></line>
+            <line x1="40" y1="80" x2="660" y2="80"></line>
+            <line x1="40" y1="110" x2="660" y2="110"></line>
+          </g>
+          <g fill="#6f6790" font-family="ui-monospace, monospace" font-size="9" aria-hidden="true">
+            <text x="8" y="23">12</text>
+            <text x="8" y="53">8</text>
+            <text x="8" y="83">4</text>
+            <text x="8" y="113">0</text>
+            <text x="34" y="132">06</text>
+            <text x="138" y="132">07</text>
+            <text x="242" y="132">08</text>
+            <text x="345" y="132">09</text>
+            <text x="448" y="132">10</text>
+            <text x="552" y="132">11</text>
+            <text x="652" y="132">12</text>
+          </g>
+          <polyline points="40,65 143,42 247,57 350,27 453,50 557,20 660,50"
+                    fill="none" stroke="#ff2d95" stroke-width="2" aria-hidden="true"></polyline>
+          <polyline points="40,87 143,72 247,80 350,57 453,72 557,50 660,80"
+                    fill="none" stroke="#22e0ff" stroke-width="1.5" stroke-dasharray="5 4" aria-hidden="true"></polyline>
+          <g fill="#ff2d95" aria-hidden="true">
+            <circle cx="40" cy="65" r="2.5"></circle>
+            <circle cx="143" cy="42" r="2.5"></circle>
+            <circle cx="247" cy="57" r="2.5"></circle>
+            <circle cx="350" cy="27" r="2.5"></circle>
+            <circle cx="453" cy="50" r="2.5"></circle>
+            <circle cx="557" cy="20" r="2.5"></circle>
+            <circle cx="660" cy="50" r="2.5"></circle>
+          </g>
+          <g fill="#22e0ff" aria-hidden="true">
+            <circle cx="40" cy="87" r="2"></circle>
+            <circle cx="143" cy="72" r="2"></circle>
+            <circle cx="247" cy="80" r="2"></circle>
+            <circle cx="350" cy="57" r="2"></circle>
+            <circle cx="453" cy="72" r="2"></circle>
+            <circle cx="557" cy="50" r="2"></circle>
+            <circle cx="660" cy="80" r="2"></circle>
+          </g>
+        </svg>
+      </div>
+      <div class="legend">
+        <span><i style="background:#ff2d95" aria-hidden="true"></i>Reports received</span>
+        <span><i style="background:#22e0ff" aria-hidden="true"></i>Removed</span>
+        <span style="margin-left:auto">peak 11 Mar · 12 reports, 8 removed</span>
+      </div>
+    </section>
+
+    <form class="filters" action="reports.html" method="get" aria-label="Filter reports">
+      <div class="f wide">
+        <label for="r-q">Report ID or handle</label>
+        <input id="r-q" type="search" name="q" placeholder="rpt-90112, @nova_vxl, …" autocomplete="off">
+      </div>
+      <div class="f">
+        <label for="r-status">Status</label>
+        <select id="r-status" name="status">
+          <option selected>All statuses</option>
+          <option>Open</option>
+          <option>Upheld</option>
+          <option>Rejected</option>
+        </select>
+      </div>
+      <div class="f">
+        <label for="r-reason">Reason</label>
+        <select id="r-reason" name="reason">
+          <option selected>All reasons</option>
+          <option>Harassment</option>
+          <option>Hate speech</option>
+          <option>Medical misinformation</option>
+          <option>Spam</option>
+          <option>Copyright</option>
+          <option>Nudity</option>
+        </select>
+      </div>
+      <div class="f">
+        <label for="r-mod">Moderator</label>
+        <select id="r-mod" name="mod">
+          <option selected>Anyone</option>
+          <option>mira.k</option>
+          <option>dele.adeyemi</option>
+          <option>unassigned</option>
+        </select>
+      </div>
+      <div class="f">
+        <label for="r-range">Window</label>
+        <select id="r-range" name="range">
+          <option>Last 24 hours</option>
+          <option selected>06–12 Mar 2025</option>
+          <option>Last 30 days</option>
+        </select>
+      </div>
+      <div class="push"></div>
+      <button class="btn primary" type="submit">Apply</button>
+      <button class="btn ghost" type="reset">Reset</button>
+    </form>
+
+    <div class="tbl-wrap">
+      <table class="hud-table">
+        <caption class="sr">Reports in the selected window, newest first</caption>
+        <thead>
+          <tr>
+            <th scope="col">Report</th>
+            <th scope="col">Item</th>
+            <th scope="col">Target</th>
+            <th scope="col">Reason</th>
+            <th scope="col">Reporter</th>
+            <th scope="col">Status</th>
+            <th scope="col">Resolver</th>
+            <th scope="col" class="right">Time</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="id">RPT-90112</td>
+            <td class="id"><a href="item.html">HYPE-4821</a></td>
+            <td>@nova_vxl</td>
+            <td>Harassment</td>
+            <td>@juno.dev</td>
+            <td><span class="state open">Open</span></td>
+            <td>—</td>
+            <td class="right num">12 Mar 14:02</td>
+          </tr>
+          <tr>
+            <td class="id">RPT-90108</td>
+            <td class="id"><a href="item.html">HYPE-4821</a></td>
+            <td>@nova_vxl</td>
+            <td>Harassment</td>
+            <td>@mikael_v</td>
+            <td><span class="state open">Open</span></td>
+            <td>—</td>
+            <td class="right num">12 Mar 14:05</td>
+          </tr>
+          <tr>
+            <td class="id">RPT-90101</td>
+            <td class="id"><a href="item.html">HYPE-4804</a></td>
+            <td>@_tesseract</td>
+            <td>Nudity</td>
+            <td>@glasswing</td>
+            <td><span class="state open">Open</span></td>
+            <td>—</td>
+            <td class="right num">12 Mar 14:11</td>
+          </tr>
+          <tr>
+            <td class="id">RPT-90097</td>
+            <td class="id"><a href="item.html">HYPE-4815</a></td>
+            <td>@k0betv</td>
+            <td>Medical misinformation</td>
+            <td>@ok.vera</td>
+            <td><span class="state open">Open</span></td>
+            <td>—</td>
+            <td class="right num">12 Mar 13:12</td>
+          </tr>
+          <tr>
+            <td class="id">RPT-90093</td>
+            <td class="id"><a href="item.html">HYPE-4812</a></td>
+            <td>@lowtide_ae</td>
+            <td>Copyright</td>
+            <td>Meridian Records</td>
+            <td><span class="state open">Open</span></td>
+            <td>—</td>
+            <td class="right num">12 Mar 12:58</td>
+          </tr>
+          <tr>
+            <td class="id">RPT-90088</td>
+            <td class="id"><a href="item.html">HYPE-4808</a></td>
+            <td>@nova_vxl</td>
+            <td>Hate speech</td>
+            <td>@sanna_k_</td>
+            <td><span class="state upheld">Upheld</span></td>
+            <td>mira.k</td>
+            <td class="right num">12 Mar 13:47</td>
+          </tr>
+          <tr>
+            <td class="id">RPT-90084</td>
+            <td class="id">HYPE-4799</td>
+            <td>@grimehaus</td>
+            <td>Spam</td>
+            <td>@hex.ade</td>
+            <td><span class="state rejected">Rejected</span></td>
+            <td>dele.adeyemi</td>
+            <td class="right num">12 Mar 11:20</td>
+          </tr>
+          <tr>
+            <td class="id">RPT-90079</td>
+            <td class="id">HYPE-4795</td>
+            <td>@_tesseract</td>
+            <td>Harassment</td>
+            <td>@derekhale</td>
+            <td><span class="state upheld">Upheld</span></td>
+            <td>mira.k</td>
+            <td class="right num">12 Mar 09:04</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="pager">
+        <span class="num">1–8 of 8</span>
+        <span>·</span>
+        <span>settled in 11m median</span>
+        <div class="pages">
+          <button class="pg" type="button" disabled aria-label="Previous page">‹</button>
+          <button class="pg" type="button" aria-current="true" aria-label="Page 1">1</button>
+          <button class="pg" type="button" disabled aria-label="Next page">›</button>
+        </div>
+      </div>
+    </div>
+    <p class="hint" style="margin-top:10px">HYPE-4799 was rejected by dele.adeyemi at 11:20 after a spam report on a giveaway caption. The author appealed the same day and the appeal was closed without a reversal, so the rejection stands in this window.</p>
+
+    <div class="foot">
+      <span>window 06–12 mar 2025</span>
+      <a href="index.html">Queue</a>
+      <a href="item.html">Review item</a>
+      <a href="policies.html">Policies</a>
+      <span>report intake 1,204/day</span>
+    </div>
+  </main>
+</body>
+</html>

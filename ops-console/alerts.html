@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alert rules · Sentinel Ops</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <nav class="rail" aria-label="Sentinel screens">
+    <div class="rail-mark" aria-hidden="true">◆</div>
+    <a href="index.html" aria-label="Fleet overview" title="Fleet overview">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+    </a>
+    <a href="service.html" aria-label="Service detail" title="Service detail">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></svg>
+    </a>
+    <a href="incident.html" aria-label="Incident timeline" title="Incident timeline">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.5 21 19.5H3z"/><path d="M12 9.5v4.5"/><path d="M12 17h.01"/></svg>
+    </a>
+    <a href="alerts.html" aria-current="page" aria-label="Alert rules" title="Alert rules">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 15V10a6 6 0 1 0-12 0v5l-2 3h16z"/><path d="M10 21h4"/></svg>
+    </a>
+    <div class="rail-foot" aria-hidden="true">v3</div>
+  </nav>
+  <header class="cmdbar">
+    <span class="brand">SENTINEL <span>OPS</span></span>
+    <span class="sep" aria-hidden="true"></span>
+    <div class="field">
+      <label for="env">env</label>
+      <select id="env" aria-label="Environment">
+        <option selected>prod · eu-north-1</option>
+        <option>prod · us-east-1</option>
+        <option>staging · eu-north-1</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="range">range</label>
+      <select id="range" aria-label="Time range">
+        <option>Last 15m</option>
+        <option selected>Last 1h</option>
+        <option>Last 6h</option>
+        <option>Last 24h</option>
+      </select>
+    </div>
+    <div class="search">
+      <label class="sr-only" for="q">Search services, incidents and alert rules</label>
+      <input id="q" type="search" name="q" placeholder="Search services, incidents, rules" autocomplete="off">
+    </div>
+    <button class="btn ghost" type="button" aria-label="Open command palette">⌘K</button>
+    <span class="spacer"></span>
+    <div class="clock" aria-label="Current time">14:32:08 <b>UTC</b></div>
+    <div class="who"><span class="av" aria-hidden="true">AF</span><span>ana.ferreira</span></div>
+    <a class="btn ghost" href="alerts.html#editor">Alert policy</a>
+  </header>
+  <main id="main" class="main">
+    <div class="page-hd">
+      <h1>Alert rules<span class="sub">7 rules · 2 firing · 1 silenced</span></h1>
+      <span class="spacer"></span>
+      <span class="stamp">evaluated every 30 s · 14:32:00 UTC</span>
+      <button class="btn" type="button" disabled title="YAML import is disabled for tenant kestrel-prod">Import YAML</button>
+      <a class="btn primary" href="#editor">New rule</a>
+    </div>
+
+    <form class="panel" action="alerts.html" method="get" aria-label="Filter alert rules">
+      <div class="panel-bd" style="display:flex;gap:8px;align-items:flex-end">
+        <div style="flex:1">
+          <label class="lbl" for="rule-q">Search rules</label>
+          <input id="rule-q" name="q" type="search" placeholder="name, expression or owner" style="width:100%">
+        </div>
+        <div>
+          <label class="lbl" for="sev">Severity</label>
+          <select id="sev" name="sev"><option value="">Any</option><option>SEV-1</option><option>SEV-2</option><option>SEV-3</option></select>
+        </div>
+        <div>
+          <label class="lbl" for="state">State</label>
+          <select id="state" name="state"><option value="">Any</option><option>Firing</option><option>OK</option><option>Silenced</option></select>
+        </div>
+        <div>
+          <label class="lbl" for="group">Service group</label>
+          <select id="group" name="group"><option>All services</option><option>payments</option><option>platform</option><option>data</option></select>
+        </div>
+        <button class="btn" type="submit">Apply</button>
+        <a class="btn ghost" href="alerts.html">Reset</a>
+      </div>
+    </form>
+
+    <section class="panel" aria-labelledby="rules-h">
+      <div class="panel-hd">
+        <h2 id="rules-h">Rules</h2>
+        <div class="tools"><span class="stamp">owner on-call rotation</span><button class="btn sm" type="button">Bulk enable</button></div>
+      </div>
+      <table class="table">
+        <caption>Alert rules evaluated against prod metrics, newest first</caption>
+        <thead>
+          <tr>
+            <th scope="col">On</th>
+            <th scope="col">Rule</th>
+            <th scope="col">Expression</th>
+            <th scope="col">Severity</th>
+            <th scope="col">Window</th>
+            <th scope="col">State</th>
+            <th scope="col">Owner</th>
+            <th scope="col" class="num">Updated</th>
+            <th scope="col">Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><button class="switch" type="button" role="switch" aria-checked="true" aria-label="Enable rule ALT-1041 payments-gateway 5xx ratio"></button></td>
+            <td><span class="rule-name">ALT-1041</span> <span class="dim">payments-gateway 5xx ratio</span></td>
+            <td><code class="rule-expr">rate(http_5xx[5m]) > 0.01</code></td>
+            <td><span class="pill crit bare">SEV-1</span></td>
+            <td class="mono dim">2m</td>
+            <td><span class="pill crit">firing</span></td>
+            <td>Marcus Webb</td>
+            <td class="num dim">14:31</td>
+            <td><button class="btn sm" type="button" data-rule="ALT-1041">Edit</button></td>
+          </tr>
+          <tr>
+            <td><button class="switch" type="button" role="switch" aria-checked="true" aria-label="Enable rule ALT-1038 checkout-api p95 latency"></button></td>
+            <td><span class="rule-name">ALT-1038</span> <span class="dim">checkout-api p95 latency</span></td>
+            <td><code class="rule-expr">p95(http_request_ms[5m]) > 400</code></td>
+            <td><span class="pill warn bare">SEV-2</span></td>
+            <td class="mono dim">5m</td>
+            <td><span class="pill ok">ok</span></td>
+            <td>Ana Ferreira</td>
+            <td class="num dim">14:12</td>
+            <td><button class="btn sm" type="button" data-rule="ALT-1038">Edit</button></td>
+          </tr>
+          <tr>
+            <td><button class="switch" type="button" role="switch" aria-checked="true" aria-label="Enable rule ALT-1022 ledger-db replica lag"></button></td>
+            <td><span class="rule-name">ALT-1022</span> <span class="dim">ledger-db replica lag</span></td>
+            <td><code class="rule-expr">pg_replica_lag_seconds > 8</code></td>
+            <td><span class="pill crit bare">SEV-1</span></td>
+            <td class="mono dim">1m</td>
+            <td><span class="pill ok">ok</span></td>
+            <td>Lena Okafor</td>
+            <td class="num dim">13:48</td>
+            <td><button class="btn sm" type="button" data-rule="ALT-1022">Edit</button></td>
+          </tr>
+          <tr>
+            <td><button class="switch" type="button" role="switch" aria-checked="true" aria-label="Enable rule ALT-1015 media-resizer queue depth"></button></td>
+            <td><span class="rule-name">ALT-1015</span> <span class="dim">media-resizer queue depth</span></td>
+            <td><code class="rule-expr">queue_depth > 5000</code></td>
+            <td><span class="pill info bare">SEV-3</span></td>
+            <td class="mono dim">10m</td>
+            <td><span class="pill warn">firing</span></td>
+            <td>Lena Okafor</td>
+            <td class="num dim">13:19</td>
+            <td><button class="btn sm" type="button" data-rule="ALT-1015">Edit</button></td>
+          </tr>
+          <tr>
+            <td><button class="switch" type="button" role="switch" aria-checked="false" aria-label="Enable rule ALT-1009 auth-service error budget"></button></td>
+            <td><span class="rule-name">ALT-1009</span> <span class="dim">auth-service error budget</span></td>
+            <td><code class="rule-expr">burn_rate(7d) > 2</code></td>
+            <td><span class="pill info bare">SEV-3</span></td>
+            <td class="mono dim">30m</td>
+            <td><span class="pill mute">silenced</span></td>
+            <td>Tomás Vela</td>
+            <td class="num dim">12:04</td>
+            <td><button class="btn sm" type="button" data-rule="ALT-1009">Edit</button></td>
+          </tr>
+          <tr>
+            <td><button class="switch" type="button" role="switch" aria-checked="true" aria-label="Enable rule ALT-0994 notification-worker heartbeat"></button></td>
+            <td><span class="rule-name">ALT-0994</span> <span class="dim">notification-worker heartbeat</span></td>
+            <td><code class="rule-expr">absent(heartbeat, 3m)</code></td>
+            <td><span class="pill crit bare">SEV-1</span></td>
+            <td class="mono dim">3m</td>
+            <td><span class="pill ok">ok</span></td>
+            <td>Lena Okafor</td>
+            <td class="num dim">09:37</td>
+            <td><button class="btn sm" type="button" data-rule="ALT-0994">Edit</button></td>
+          </tr>
+          <tr>
+            <td><button class="switch" type="button" role="switch" aria-checked="true" aria-label="Enable rule ALT-1002 event-bus consumer lag"></button></td>
+            <td><span class="rule-name">ALT-1002</span> <span class="dim">event-bus consumer lag</span></td>
+            <td><code class="rule-expr">consumer_lag_seconds > 30</code></td>
+            <td><span class="pill warn bare">SEV-2</span></td>
+            <td class="mono dim">5m</td>
+            <td><span class="pill ok">ok</span></td>
+            <td>Marcus Webb</td>
+            <td class="num dim">2025-03-10</td>
+            <td><button class="btn sm" type="button" data-rule="ALT-1002">Edit</button></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="panel-ft"><span>7 of 7 rules</span><span class="spacer"></span><span class="dim">page budget 4 / 10 used today</span></div>
+    </section>
+
+    <div class="cols" style="grid-template-columns:1.25fr 1fr">
+      <section class="panel" id="editor" aria-labelledby="editor-h">
+        <div class="panel-hd"><h2 id="editor-h">Rule editor</h2><span class="pill info bare">ALT-1041</span></div>
+        <form class="panel-bd form" action="#editor" method="post" novalidate>
+          <div>
+            <label class="lbl" for="rule-name">Rule name</label>
+            <input id="rule-name" name="name" type="text" value="payments-gateway 5xx ratio" style="width:100%">
+          </div>
+          <div>
+            <label class="lbl" for="expr">Expression</label>
+            <textarea id="expr" name="expr" rows="2" style="width:100%">rate(http_5xx[5m]) &gt; 0.01</textarea>
+            <p class="hint">PromQL subset. Must return a scalar per service.</p>
+          </div>
+          <div class="form-row two">
+            <div>
+              <label class="lbl" for="threshold">Threshold (%)</label>
+              <input id="threshold" name="threshold" type="text" value="0.01" aria-invalid="true" aria-describedby="thr-err" style="width:100%">
+            </div>
+            <div>
+              <label class="lbl" for="win">For</label>
+              <select id="win" name="window" style="width:100%">
+                <option>1m</option>
+                <option selected>2m</option>
+                <option>5m</option>
+                <option>10m</option>
+                <option>30m</option>
+              </select>
+            </div>
+          </div>
+          <p class="field-error" id="thr-err">
+            <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor"></circle><path d="M8 4.5v4.2M8 11.2v.3" stroke="currentColor"></path></svg>
+            <span>Threshold must be a percentage between 0.1 and 5.0, for example 1.0.</span>
+          </p>
+          <div class="form-row two">
+            <div>
+              <label class="lbl" for="rsev">Severity</label>
+              <select id="rsev" name="severity" style="width:100%">
+                <option selected>SEV-1</option>
+                <option>SEV-2</option>
+                <option>SEV-3</option>
+              </select>
+            </div>
+            <div>
+              <label class="lbl" for="chan">Channel</label>
+              <input id="chan" name="channel" type="text" value="#inc-payments" style="width:100%">
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid var(--line);padding-top:8px">
+            <span><span class="lbl" style="margin:0">Page on-call</span><span class="hint">via sentinel-pager</span></span>
+            <button class="switch" type="button" role="switch" aria-checked="true" aria-label="Page on-call when this rule fires"></button>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+            <span><span class="lbl" style="margin:0">Auto-silence after mitigation</span><span class="hint">30 minutes</span></span>
+            <button class="switch" type="button" role="switch" aria-checked="false" aria-label="Auto-silence this rule for 30 minutes after a mitigation"></button>
+          </div>
+          <div class="actions">
+            <button class="btn primary" type="submit">Save rule</button>
+            <button class="btn" type="button">Test rule</button>
+            <button class="btn danger" type="button" disabled title="Built-in rules cannot be deleted">Delete</button>
+          </div>
+          <p class="stamp">Built-in rule · last edited 2025-02-27 by Marcus Webb</p>
+        </form>
+      </section>
+
+      <div class="stack">
+        <section class="panel" aria-labelledby="silence-h">
+          <div class="panel-hd"><h2 id="silence-h">Silences</h2><button class="btn sm" type="button">New silence</button></div>
+          <div class="panel-bd">
+            <div class="dep" style="grid-template-columns:1fr auto auto;border:1px solid var(--line);border-radius:3px">
+              <span><span class="rule-name">ALT-1009</span> auth-service error budget<br><span class="dim" style="font-size:10px">reason: known burn during reindex · by Tomás Vela</span></span>
+              <span class="mono dim" style="font-size:10px">until 16:00</span>
+              <button class="btn sm" type="button">End</button>
+            </div>
+          </div>
+          <div class="panel-ft"><span class="dim">1 active silence · escalations still page on-call</span></div>
+        </section>
+
+        <section class="panel" aria-labelledby="mw-h">
+          <div class="panel-hd"><h2 id="mw-h">Maintenance windows</h2><span class="stamp">next 7 days</span></div>
+          <div class="panel-bd">
+            <div class="empty">
+              <strong>No scheduled maintenance</strong>
+              Silences created for deploys are listed above. Windows inherit the change freeze that ends today at 16:00 UTC.
+            </div>
+            <button class="btn" type="button" style="margin-top:8px">Schedule window</button>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="hist-h">
+          <div class="panel-hd"><h2 id="hist-h">Rule history</h2><span class="stamp">last 24h</span></div>
+          <div>
+            <div class="dep"><span class="mono">ALT-1041</span><span class="lat">14:02</span><span class="pill crit">fired</span></div>
+            <div class="dep"><span class="mono">ALT-1015</span><span class="lat">13:19</span><span class="pill warn">fired</span></div>
+            <div class="dep"><span class="mono">ALT-1009</span><span class="lat">12:04</span><span class="pill mute">silenced</span></div>
+            <div class="dep"><span class="mono">ALT-0994</span><span class="lat">09:37</span><span class="pill ok">recovered</span></div>
+          </div>
+        </section>
+      </div>
+    </div>
+    <p class="stamp">Sentinel Ops · tenant kestrel-prod · data sampled 2025-03-11 14:32:08 UTC · retention 30d</p>
+  </main>
+</body>
+</html>
